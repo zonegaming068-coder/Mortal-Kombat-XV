@@ -1,0 +1,1248 @@
+{
+  "ivan": {
+    "source": "ivan_s_casino_inferno_death_spritesheet.png",
+    "frames": 45,
+    "durationMs": 2100,
+    "sourceCells": [
+      {
+        "frame": 0,
+        "sourceBox": [
+          0,
+          0,
+          152,
+          263
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          88,
+          89,
+          221,
+          304
+        ]
+      },
+      {
+        "frame": 1,
+        "sourceBox": [
+          152,
+          0,
+          317,
+          263
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          69,
+          99,
+          224,
+          304
+        ]
+      },
+      {
+        "frame": 2,
+        "sourceBox": [
+          317,
+          0,
+          483,
+          263
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          68,
+          96,
+          224,
+          304
+        ]
+      },
+      {
+        "frame": 3,
+        "sourceBox": [
+          483,
+          0,
+          652,
+          263
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          79,
+          104,
+          254,
+          304
+        ]
+      },
+      {
+        "frame": 4,
+        "sourceBox": [
+          652,
+          0,
+          813,
+          263
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          83,
+          105,
+          250,
+          304
+        ]
+      },
+      {
+        "frame": 5,
+        "sourceBox": [
+          813,
+          0,
+          974,
+          263
+        ],
+        "sourceAlphaTouchesCell": true,
+        "outputBox": [
+          85,
+          112,
+          251,
+          304
+        ]
+      },
+      {
+        "frame": 6,
+        "sourceBox": [
+          974,
+          0,
+          1131,
+          263
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          72,
+          51,
+          247,
+          304
+        ]
+      },
+      {
+        "frame": 7,
+        "sourceBox": [
+          1131,
+          0,
+          1287,
+          263
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          80,
+          51,
+          247,
+          304
+        ]
+      },
+      {
+        "frame": 8,
+        "sourceBox": [
+          1287,
+          0,
+          1448,
+          263
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          85,
+          51,
+          241,
+          304
+        ]
+      },
+      {
+        "frame": 9,
+        "sourceBox": [
+          0,
+          263,
+          158,
+          518
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          81,
+          54,
+          228,
+          303
+        ]
+      },
+      {
+        "frame": 10,
+        "sourceBox": [
+          158,
+          263,
+          317,
+          518
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          72,
+          57,
+          221,
+          303
+        ]
+      },
+      {
+        "frame": 11,
+        "sourceBox": [
+          317,
+          263,
+          477,
+          518
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          72,
+          59,
+          222,
+          303
+        ]
+      },
+      {
+        "frame": 12,
+        "sourceBox": [
+          477,
+          263,
+          641,
+          518
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          70,
+          60,
+          239,
+          304
+        ]
+      },
+      {
+        "frame": 13,
+        "sourceBox": [
+          641,
+          263,
+          804,
+          518
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          70,
+          60,
+          236,
+          304
+        ]
+      },
+      {
+        "frame": 14,
+        "sourceBox": [
+          804,
+          263,
+          965,
+          518
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          77,
+          61,
+          240,
+          304
+        ]
+      },
+      {
+        "frame": 15,
+        "sourceBox": [
+          965,
+          263,
+          1126,
+          518
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          91,
+          61,
+          247,
+          304
+        ]
+      },
+      {
+        "frame": 16,
+        "sourceBox": [
+          1126,
+          263,
+          1287,
+          518
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          102,
+          62,
+          244,
+          304
+        ]
+      },
+      {
+        "frame": 17,
+        "sourceBox": [
+          1287,
+          263,
+          1448,
+          518
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          98,
+          61,
+          238,
+          304
+        ]
+      },
+      {
+        "frame": 18,
+        "sourceBox": [
+          0,
+          518,
+          161,
+          790
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          84,
+          68,
+          230,
+          304
+        ]
+      },
+      {
+        "frame": 19,
+        "sourceBox": [
+          161,
+          518,
+          320,
+          790
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          79,
+          68,
+          226,
+          303
+        ]
+      },
+      {
+        "frame": 20,
+        "sourceBox": [
+          320,
+          518,
+          480,
+          790
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          72,
+          70,
+          222,
+          303
+        ]
+      },
+      {
+        "frame": 21,
+        "sourceBox": [
+          480,
+          518,
+          644,
+          790
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          70,
+          71,
+          227,
+          303
+        ]
+      },
+      {
+        "frame": 22,
+        "sourceBox": [
+          644,
+          518,
+          804,
+          790
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          78,
+          71,
+          245,
+          303
+        ]
+      },
+      {
+        "frame": 23,
+        "sourceBox": [
+          804,
+          518,
+          967,
+          790
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          83,
+          160,
+          251,
+          302
+        ]
+      },
+      {
+        "frame": 24,
+        "sourceBox": [
+          967,
+          518,
+          1128,
+          790
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          84,
+          184,
+          250,
+          303
+        ]
+      },
+      {
+        "frame": 25,
+        "sourceBox": [
+          1128,
+          518,
+          1287,
+          790
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          87,
+          209,
+          249,
+          302
+        ]
+      },
+      {
+        "frame": 26,
+        "sourceBox": [
+          1287,
+          518,
+          1448,
+          790
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          86,
+          226,
+          244,
+          302
+        ]
+      },
+      {
+        "frame": 27,
+        "sourceBox": [
+          0,
+          790,
+          161,
+          965
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          76,
+          216,
+          234,
+          304
+        ]
+      },
+      {
+        "frame": 28,
+        "sourceBox": [
+          161,
+          790,
+          316,
+          965
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          75,
+          218,
+          234,
+          303
+        ]
+      },
+      {
+        "frame": 29,
+        "sourceBox": [
+          316,
+          790,
+          480,
+          965
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          70,
+          225,
+          237,
+          303
+        ]
+      },
+      {
+        "frame": 30,
+        "sourceBox": [
+          480,
+          790,
+          644,
+          965
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          70,
+          235,
+          239,
+          302
+        ]
+      },
+      {
+        "frame": 31,
+        "sourceBox": [
+          644,
+          790,
+          804,
+          965
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          76,
+          240,
+          245,
+          303
+        ]
+      },
+      {
+        "frame": 32,
+        "sourceBox": [
+          804,
+          790,
+          966,
+          965
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          84,
+          243,
+          250,
+          304
+        ]
+      },
+      {
+        "frame": 33,
+        "sourceBox": [
+          966,
+          790,
+          1128,
+          965
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          88,
+          255,
+          251,
+          304
+        ]
+      },
+      {
+        "frame": 34,
+        "sourceBox": [
+          1128,
+          790,
+          1287,
+          965
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          86,
+          254,
+          248,
+          303
+        ]
+      },
+      {
+        "frame": 35,
+        "sourceBox": [
+          1287,
+          790,
+          1448,
+          965
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          85,
+          254,
+          243,
+          303
+        ]
+      },
+      {
+        "frame": 36,
+        "sourceBox": [
+          0,
+          965,
+          161,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          76,
+          257,
+          236,
+          303
+        ]
+      },
+      {
+        "frame": 37,
+        "sourceBox": [
+          161,
+          965,
+          319,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          74,
+          260,
+          237,
+          304
+        ]
+      },
+      {
+        "frame": 38,
+        "sourceBox": [
+          319,
+          965,
+          483,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          70,
+          260,
+          241,
+          304
+        ]
+      },
+      {
+        "frame": 39,
+        "sourceBox": [
+          483,
+          965,
+          644,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          76,
+          263,
+          243,
+          304
+        ]
+      },
+      {
+        "frame": 40,
+        "sourceBox": [
+          644,
+          965,
+          804,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          80,
+          260,
+          247,
+          304
+        ]
+      },
+      {
+        "frame": 41,
+        "sourceBox": [
+          804,
+          965,
+          967,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          81,
+          260,
+          250,
+          305
+        ]
+      },
+      {
+        "frame": 42,
+        "sourceBox": [
+          967,
+          965,
+          1129,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          85,
+          262,
+          250,
+          304
+        ]
+      },
+      {
+        "frame": 43,
+        "sourceBox": [
+          1129,
+          965,
+          1288,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          84,
+          262,
+          249,
+          304
+        ]
+      },
+      {
+        "frame": 44,
+        "sourceBox": [
+          1288,
+          965,
+          1448,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          82,
+          262,
+          245,
+          304
+        ]
+      }
+    ]
+  },
+  "blagovesta": {
+    "source": "blagovesta_s_violet_heartbreak_sprite_sheet.png",
+    "frames": 32,
+    "durationMs": 2000,
+    "sourceCells": [
+      {
+        "frame": 0,
+        "sourceBox": [
+          0,
+          0,
+          181,
+          350
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          117,
+          88,
+          225,
+          305
+        ]
+      },
+      {
+        "frame": 1,
+        "sourceBox": [
+          181,
+          0,
+          362,
+          350
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          121,
+          89,
+          235,
+          304
+        ]
+      },
+      {
+        "frame": 2,
+        "sourceBox": [
+          362,
+          0,
+          543,
+          350
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          117,
+          80,
+          237,
+          303
+        ]
+      },
+      {
+        "frame": 3,
+        "sourceBox": [
+          543,
+          0,
+          724,
+          350
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          116,
+          78,
+          231,
+          304
+        ]
+      },
+      {
+        "frame": 4,
+        "sourceBox": [
+          724,
+          0,
+          905,
+          350
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          114,
+          80,
+          224,
+          304
+        ]
+      },
+      {
+        "frame": 5,
+        "sourceBox": [
+          905,
+          0,
+          1086,
+          350
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          101,
+          81,
+          211,
+          302
+        ]
+      },
+      {
+        "frame": 6,
+        "sourceBox": [
+          1086,
+          0,
+          1267,
+          350
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          87,
+          88,
+          215,
+          297
+        ]
+      },
+      {
+        "frame": 7,
+        "sourceBox": [
+          1267,
+          0,
+          1448,
+          350
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          84,
+          108,
+          222,
+          266
+        ]
+      },
+      {
+        "frame": 8,
+        "sourceBox": [
+          0,
+          350,
+          181,
+          565
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          95,
+          124,
+          232,
+          248
+        ]
+      },
+      {
+        "frame": 9,
+        "sourceBox": [
+          181,
+          350,
+          362,
+          565
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          98,
+          124,
+          234,
+          249
+        ]
+      },
+      {
+        "frame": 10,
+        "sourceBox": [
+          362,
+          350,
+          543,
+          565
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          95,
+          125,
+          231,
+          249
+        ]
+      },
+      {
+        "frame": 11,
+        "sourceBox": [
+          543,
+          350,
+          724,
+          565
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          92,
+          124,
+          228,
+          250
+        ]
+      },
+      {
+        "frame": 12,
+        "sourceBox": [
+          724,
+          350,
+          905,
+          565
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          89,
+          124,
+          228,
+          249
+        ]
+      },
+      {
+        "frame": 13,
+        "sourceBox": [
+          905,
+          350,
+          1086,
+          565
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          86,
+          124,
+          226,
+          250
+        ]
+      },
+      {
+        "frame": 14,
+        "sourceBox": [
+          1086,
+          350,
+          1266,
+          565
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          84,
+          124,
+          226,
+          243
+        ]
+      },
+      {
+        "frame": 15,
+        "sourceBox": [
+          1266,
+          350,
+          1448,
+          565
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          82,
+          124,
+          226,
+          240
+        ]
+      },
+      {
+        "frame": 16,
+        "sourceBox": [
+          0,
+          565,
+          182,
+          800
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          93,
+          128,
+          239,
+          246
+        ]
+      },
+      {
+        "frame": 17,
+        "sourceBox": [
+          182,
+          565,
+          362,
+          800
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          94,
+          135,
+          237,
+          253
+        ]
+      },
+      {
+        "frame": 18,
+        "sourceBox": [
+          362,
+          565,
+          543,
+          800
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          93,
+          131,
+          236,
+          265
+        ]
+      },
+      {
+        "frame": 19,
+        "sourceBox": [
+          543,
+          565,
+          724,
+          800
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          90,
+          132,
+          230,
+          271
+        ]
+      },
+      {
+        "frame": 20,
+        "sourceBox": [
+          724,
+          565,
+          905,
+          800
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          88,
+          146,
+          224,
+          282
+        ]
+      },
+      {
+        "frame": 21,
+        "sourceBox": [
+          905,
+          565,
+          1080,
+          800
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          85,
+          161,
+          227,
+          289
+        ]
+      },
+      {
+        "frame": 22,
+        "sourceBox": [
+          1080,
+          565,
+          1263,
+          800
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          81,
+          170,
+          227,
+          296
+        ]
+      },
+      {
+        "frame": 23,
+        "sourceBox": [
+          1263,
+          565,
+          1448,
+          800
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          80,
+          178,
+          227,
+          304
+        ]
+      },
+      {
+        "frame": 24,
+        "sourceBox": [
+          0,
+          800,
+          181,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          93,
+          180,
+          238,
+          303
+        ]
+      },
+      {
+        "frame": 25,
+        "sourceBox": [
+          181,
+          800,
+          362,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          94,
+          194,
+          237,
+          304
+        ]
+      },
+      {
+        "frame": 26,
+        "sourceBox": [
+          362,
+          800,
+          543,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          93,
+          220,
+          236,
+          304
+        ]
+      },
+      {
+        "frame": 27,
+        "sourceBox": [
+          543,
+          800,
+          724,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          91,
+          233,
+          233,
+          303
+        ]
+      },
+      {
+        "frame": 28,
+        "sourceBox": [
+          724,
+          800,
+          905,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          87,
+          264,
+          230,
+          302
+        ]
+      },
+      {
+        "frame": 29,
+        "sourceBox": [
+          905,
+          800,
+          1086,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          85,
+          275,
+          228,
+          303
+        ]
+      },
+      {
+        "frame": 30,
+        "sourceBox": [
+          1086,
+          800,
+          1266,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          83,
+          276,
+          226,
+          303
+        ]
+      },
+      {
+        "frame": 31,
+        "sourceBox": [
+          1266,
+          800,
+          1448,
+          1086
+        ],
+        "sourceAlphaTouchesCell": false,
+        "outputBox": [
+          82,
+          278,
+          226,
+          303
+        ]
+      }
+    ]
+  }
+}

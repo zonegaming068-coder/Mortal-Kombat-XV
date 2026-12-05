@@ -1,0 +1,9 @@
+{
+  "version": "6.5",
+  "title": "Edge Cleanup",
+  "notes": [
+    "Cleared near-transparent residue below alpha threshold 10 across all PNG sprite sheets.",
+    "Recolored semi-transparent edge pixels using nearest opaque neighbor to reduce color fringing on light and dark backgrounds.",
+    "Verified 53 sprite sheets, 2152 total frames, 0 empty fighter frames, 0 edge-touching frames."
+  ]
+}

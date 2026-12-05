@@ -1,0 +1,264 @@
+{
+  "idle": {
+    "frames": 24,
+    "fps": 20,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 24,
+    "method": "native generated alpha source, no interframe blending"
+  },
+  "walk": {
+    "frames": 24,
+    "fps": 24,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 24,
+    "method": "native generated alpha source, no interframe blending"
+  },
+  "jump": {
+    "frames": 24,
+    "fps": 24,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 24,
+    "method": "native generated alpha source, no interframe blending"
+  },
+  "crouch": {
+    "frames": 18,
+    "fps": 18,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 18,
+    "method": "independent generated poses, conservative alpha cleanup and whole-cell resize; no interframe blending",
+    "entryFrames": 6,
+    "holdStart": 6,
+    "holdEnd": 17,
+    "releaseMs": 200,
+    "holdPingPong": true
+  },
+  "block": {
+    "frames": 18,
+    "fps": 18,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 18,
+    "method": "independent generated poses, conservative alpha cleanup and whole-cell resize; no interframe blending",
+    "entryFrames": 6,
+    "holdStart": 6,
+    "holdEnd": 17,
+    "releaseMs": 200,
+    "holdPingPong": true
+  },
+  "light": {
+    "frames": 22,
+    "fps": 58,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 22,
+    "method": "approved generated alpha sheet, independent source poses, whole-cell scaled and anchored, no blending",
+    "durationMs": 380
+  },
+  "heavy": {
+    "frames": 24,
+    "fps": 36,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 24,
+    "method": "independent generated poses, conservative alpha cleanup and whole-cell resize; no interframe blending",
+    "durationMs": 660
+  },
+  "kick": {
+    "frames": 24,
+    "fps": 32,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 24,
+    "method": "independent generated poses, conservative alpha cleanup and whole-cell resize; no interframe blending",
+    "durationMs": 750
+  },
+  "special": {
+    "frames": 24,
+    "fps": 23,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 24,
+    "method": "independent generated poses, conservative alpha cleanup and whole-cell resize; no interframe blending",
+    "durationMs": 1050
+  },
+  "dash": {
+    "frames": 24,
+    "fps": 34,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 24,
+    "durationMs": 700,
+    "method": "Rechoreographed from existing independently drawn poses; no new illustrations, blending, or extra cutout."
+  },
+  "grab": {
+    "frames": 24,
+    "fps": 27,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 14,
+    "method": "re-choreographed from previously generated independent RGBA poses, rigid whole-body rotation for recoil/collapse only, no frame blending; not newly drawn",
+    "durationMs": 880
+  },
+  "ultimate": {
+    "frames": 36,
+    "fps": 24,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 30,
+    "durationMs": 1500,
+    "method": "Rechoreographed from existing independently drawn poses; no new illustrations, blending, or extra cutout."
+  },
+  "awakening": {
+    "frames": 36,
+    "fps": 24,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 12,
+    "durationMs": 1500,
+    "method": "Rechoreographed from existing independently drawn poses; no new illustrations, blending, or extra cutout."
+  },
+  "lastbreath": {
+    "frames": 36,
+    "fps": 24,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 28,
+    "durationMs": 1500,
+    "method": "Rechoreographed from existing independently drawn poses; no new illustrations, blending, or extra cutout."
+  },
+  "hit": {
+    "frames": 31,
+    "fps": 60,
+    "columns": 8,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 31,
+    "durationMs": 250,
+    "method": "new generated artwork, isolated connected foreground, uniform scale; death adds 12 procedural aftermath frames"
+  },
+  "death": {
+    "frames": 45,
+    "fps": 21,
+    "columns": 8,
+    "frameWidth": 320,
+    "frameHeight": 320,
+    "sourceFrames": 45,
+    "durationMs": 2100,
+    "displaySize": 400,
+    "footOrigin": 0.95,
+    "method": "new generated jackpot/heart transformation art; source row segmentation, fixed scale and ground anchor, low alpha residue removed"
+  },
+  "victory": {
+    "frames": 48,
+    "fps": 20,
+    "columns": 8,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 2400,
+    "holdStart": 24,
+    "holdEnd": 47,
+    "holdPingPong": true,
+    "method": "original fighter art with new card fan, throw and catch choreography"
+  },
+  "execution": {
+    "frames": 25,
+    "fps": 20,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 24,
+    "method": "original cast poses, character-specific release synchronized to 650ms projectile"
+  },
+  "fall": {
+    "frames": 32,
+    "fps": 24,
+    "columns": 8,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1350,
+    "method": "Separate nonfatal collapse / reversed recovery from previous pre-transformation art"
+  },
+  "rise": {
+    "frames": 32,
+    "fps": 24,
+    "columns": 8,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1350,
+    "method": "Separate nonfatal collapse / reversed recovery from previous pre-transformation art"
+  },
+  "selection": {
+    "frames": 24,
+    "fps": 20,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 24,
+    "method": "Dedicated selection preview using approved idle poses"
+  },
+  "retreat": {
+    "frames": 48,
+    "fps": 30,
+    "columns": 8,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1600,
+    "method": "original human sprites; independent signature effects and extracted black rabbit transformation"
+  },
+  "fatality": {
+    "frames": 72,
+    "fps": 24,
+    "columns": 8,
+    "frameWidth": 320,
+    "frameHeight": 320,
+    "durationMs": 3000,
+    "displaySize": 400,
+    "footOrigin": 0.95,
+    "method": "Original Ivan recoil poses transform into a full violet heart; dedicated pink charge and pulsation phase; pink crystalline shatter and persistent ground remains.",
+    "phases": {
+      "transform": [
+        0,
+        23
+      ],
+      "pinkCharge": [
+        24,
+        43
+      ],
+      "shatter": [
+        44,
+        67
+      ],
+      "remains": [
+        68,
+        71
+      ]
+    }
+  },
+  "daze": {
+    "frames": 14,
+    "fps": 12,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "method": "original fall poses, upright stagger ping-pong; no costume replacement"
+  }
+}

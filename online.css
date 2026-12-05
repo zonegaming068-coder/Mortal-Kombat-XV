@@ -1,0 +1,83 @@
+/* Online Kombat — scoped lobby presentation. */
+#online-panel{position:fixed;inset:0;z-index:70;display:grid;place-items:center;overflow:auto;padding:clamp(8px,2vw,24px);background:radial-gradient(ellipse at 50% 20%,#42101f88,transparent 70%),#070509f2;color:#f8e6cb;overscroll-behavior:contain}
+#online-panel[hidden],#online-bar[hidden],#online-panel [hidden],#online-bar [hidden]{display:none!important}
+#online-panel .online-shell{position:relative;width:min(100%,900px);max-height:100%;overflow:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;min-height:0;background:linear-gradient(145deg,#211017,#0e0b10 55%);border:1px solid #9c6c42;box-shadow:0 0 70px #9b163342,inset 0 0 50px #10050b;padding:clamp(14px,2.5vw,30px);text-align:left;isolation:isolate}
+#online-panel .online-shell:before{content:"";position:absolute;inset:0 0 auto;height:3px;background:linear-gradient(90deg,transparent,#f0be75,#9e2a35,#f0be75,transparent);pointer-events:none}
+#online-panel .online-heading{display:flex;align-items:center;gap:14px;border-bottom:1px solid #56343a;padding-bottom:14px;margin-bottom:16px}
+#online-panel .online-mark{display:grid;place-items:center;flex:none;width:46px;height:46px;border:1px solid #b88b53;transform:rotate(45deg);font:bold 24px Georgia;color:#d9ad70;background:radial-gradient(#4a1421,#150b10);box-shadow:0 0 18px #ba303d44;margin:5px 8px 5px 5px}
+#online-panel h2{font:700 clamp(23px,4vw,40px)/1 Georgia,serif;letter-spacing:.08em;color:#f8dfb0;margin:4px 0 0;text-shadow:0 2px 15px #b54e3170}
+#online-panel .online-kicker,#online-panel .online-card-index,#online-panel .online-section-title{font-size:10px;font-weight:750;letter-spacing:.16em;color:#c49b72;text-transform:uppercase}
+#online-panel .online-heading #online-close{margin-left:auto;flex:none;background:transparent;font-size:11px;min-height:40px;border-color:#6b4344;color:#d7bca4}
+#online-panel button,#online-bar button{color:#fce5c3;background:#29151d;border:1px solid #83534a;padding:10px 14px;font-weight:750;cursor:pointer;font-family:inherit;letter-spacing:.08em;transition:background .15s,border-color .15s,filter .15s}
+#online-panel button:focus-visible,#online-panel input:focus-visible,#online-panel select:focus-visible{outline:2px solid #f5c77d;outline-offset:2px}
+#online-panel button:disabled{cursor:default;opacity:.64;filter:none}
+#online-panel .online-primary{background:linear-gradient(105deg,#912936,#591522);border-color:#d3a064;min-height:44px;color:#fff1d7;font-size:13px;box-shadow:inset 0 0 18px #c7493430}
+#online-panel .online-primary span{float:right;color:#ffd18b}
+#online-panel .online-hero-line{text-align:center;padding:8px 0 20px}
+#online-panel .online-hero-line>span{font-size:10px;letter-spacing:.22em;color:#ba8b68}
+#online-panel h3{font:700 clamp(18px,2.5vw,27px)/1.15 Georgia,serif;letter-spacing:.06em;margin:8px 0;color:#f6deb5}
+#online-panel .online-hero-line h3{font-size:clamp(24px,4vw,38px);margin:6px 0}
+#online-panel p{font-size:13px;line-height:1.35;margin:5px 0;color:#c6aca0}
+#online-panel .online-entry-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+#online-panel .online-option{position:relative;display:flex;flex-direction:column;align-items:flex-start;min-width:0;border:1px solid #624039;padding:22px;overflow:hidden;background:linear-gradient(115deg,#32151f,#160e13 75%)}
+#online-panel .online-join-card{background:linear-gradient(115deg,#2b2119,#171014 75%)}
+#online-panel .online-option:after{content:"";position:absolute;right:-35px;top:20px;width:100px;height:100px;border:1px solid #9d725c28;transform:rotate(45deg);pointer-events:none}
+#online-panel .online-symbol{font-size:35px;line-height:1;color:#c18d56;margin:10px 0 4px}
+#online-panel .online-option p{margin-bottom:20px;flex:1}
+#online-panel #online-create{width:100%;text-align:left}
+#online-panel .online-join-row{display:flex;width:100%;gap:8px}
+#online-panel #online-join-code{min-width:0;flex:1;width:100%;background:#0d090e;color:#fce2b4;border:1px solid #926747;padding:8px;text-align:center;font:700 19px/1.1 system-ui;letter-spacing:.12em;border-radius:0}
+#online-panel #online-join{flex:none}
+#online-panel .online-footer-note{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;font-size:9px;letter-spacing:.13em;color:#a88a77;padding:16px 0 2px}
+#online-panel .online-footer-note i{width:4px;height:4px;transform:rotate(45deg);background:#a9774c}
+#online-panel .online-room-head{display:flex;align-items:center;justify-content:space-between;gap:12px;background:#100a10;border:1px solid #5f3b39;padding:10px 14px;margin-bottom:12px}
+#online-panel .online-room-caption{font-size:11px;color:#d7bdb0;margin-top:3px}
+#online-panel .online-code-wrap{display:flex;align-items:center;gap:12px;min-width:0}
+#online-code{font:700 clamp(24px,4.5vw,36px)/1 system-ui;letter-spacing:.13em;font-variant-numeric:tabular-nums;color:#ffd28b}
+#online-panel #online-copy{font-size:10px;min-height:40px;white-space:nowrap}
+#online-panel #online-room-count{font-size:10px;font-weight:700;letter-spacing:.1em;color:#c49b72;text-align:right}
+#online-panel .online-versus{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;margin-bottom:15px}
+#online-panel .online-player{background:linear-gradient(110deg,#28131b,#130d13);border:1px solid #60403e;padding:12px 14px;min-width:0;display:grid;gap:5px}
+#online-panel .online-player:last-child{text-align:right;background:linear-gradient(250deg,#28131b,#130d13)}
+#online-panel .online-player strong{font:700 clamp(14px,2.2vw,21px)/1.1 Georgia;color:#f6dfbc;overflow-wrap:anywhere}
+#online-panel .online-player small{font-size:10px;font-weight:700;letter-spacing:.08em;color:#bda392}
+#online-panel .online-player[data-state="ready"]{border-color:#8da568;background:linear-gradient(110deg,#252a1d,#151016)}
+#online-panel .online-player[data-state="ready"] small{color:#b4d58f}
+#online-panel .online-player[data-state="empty"]{opacity:.7;border-style:dashed}
+#online-panel .online-vs{font:italic bold 26px Georgia;color:#d59c6a;text-shadow:0 0 14px #df333c77}
+#online-panel .online-setup{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;align-items:start}
+#online-panel .online-section-title{display:block;margin-bottom:8px}
+#online-panel .online-fighter-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+#online-panel .online-fighter{position:relative;height:clamp(86px,13vw,128px);padding:0;overflow:hidden;min-width:0;background:#160d14;border:1px solid #62413e;isolation:isolate}
+#online-panel .online-fighter img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;opacity:.72;z-index:-1}
+#online-panel .online-fighter span{position:absolute;inset:auto 0 0;padding:12px 2px 6px;background:linear-gradient(transparent,#09070bf5 55%);font-size:clamp(8px,1.2vw,12px);letter-spacing:0;white-space:nowrap}
+#online-panel .online-fighter[aria-pressed="true"]{border:2px solid #f1bf79;box-shadow:0 0 16px #dc8b4644}
+#online-panel .online-fighter[aria-pressed="true"] img{opacity:1}
+#online-panel .online-fighter[aria-pressed="true"]:after{content:"✓";position:absolute;top:3px;right:3px;background:#e6b878;color:#1e0e12;padding:2px 5px;font-size:11px}
+#online-panel .online-arena-preview{height:clamp(86px,13vw,128px);display:flex;align-items:flex-end;padding:7px;background:linear-gradient(0deg,#080509c9,transparent 85%),url('assets/arenas/casino.png') center/cover;border:1px solid #83584a}
+#online-panel .online-arena-preview[data-arena="1"]{background-image:linear-gradient(0deg,#080509c9,transparent 85%),url('assets/arenas/cathedral.png')}
+#online-panel .online-arena-preview[data-arena="2"]{background-image:linear-gradient(0deg,#080509c9,transparent 85%),url('assets/arenas/terrace.png')}
+#online-panel #online-arena{width:100%;background:#110b12e8;color:#f9e2bf;border:1px solid #b18259;font-size:14px;padding:8px;min-height:36px}
+#online-panel #online-arena-note{font-size:11px;margin:5px 0 0}
+#online-panel #online-ready{display:block;width:100%;margin:12px 0 0;min-height:48px;font-size:16px;letter-spacing:.16em}
+#online-panel #online-ready:disabled{opacity:.85;background:#34241f;border-color:#9a7858}
+#online-panel .online-status-line{display:flex;align-items:center;gap:9px;margin-top:14px;border-top:1px solid #56343a;padding-top:10px;min-height:30px}
+#online-panel #online-status{font-size:12px;line-height:1.35;color:#e8c593;margin:0;overflow-wrap:anywhere}
+#online-panel .online-status-dot{width:7px;height:7px;flex:none;background:#d4a36a;transform:rotate(45deg);box-shadow:0 0 8px #dd9a62}
+#online-panel .online-sr{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;border:0}
+#online-panel #online-hero:focus-visible{position:static!important;width:100%;height:auto;clip-path:none;margin-bottom:5px}
+#online-bar{position:fixed;z-index:30;top:env(safe-area-inset-top,0px);left:50%;transform:translateX(-50%);background:#120811ed;border:1px solid #79513e;padding:4px 7px;display:flex;align-items:center;gap:6px;color:#ffe8c6;font-size:11px;white-space:nowrap}
+#online-bar button{padding:4px 7px;font-size:10px}#online-open{color:#ffe1a4;border-color:#b7814d}
+@media(max-width:560px) and (min-height:461px){#online-panel .online-entry-grid,#online-panel .online-setup{grid-template-columns:1fr}#online-panel .online-heading{gap:6px}#online-panel .online-heading #online-close span{display:none}#online-panel .online-mark{width:30px;height:30px;font-size:18px}#online-panel .online-room-head{flex-wrap:wrap}#online-panel .online-room-head #online-room-count{margin-left:auto}#online-panel .online-fighter{height:104px}#online-panel .online-arena-preview{height:90px}}
+@media(max-height:460px){#online-panel{padding:4px max(6px,env(safe-area-inset-right)) 4px max(6px,env(safe-area-inset-left))}#online-panel .online-shell{padding:8px 13px;max-height:100%;width:min(100%,820px)}#online-panel .online-heading{margin-bottom:7px;padding-bottom:6px;gap:8px}#online-panel h2{font-size:22px;margin-top:2px}#online-panel .online-mark{width:25px;height:25px;font-size:14px;margin:3px 6px}#online-panel .online-kicker{font-size:9px}#online-panel .online-heading #online-close{min-height:32px;padding:6px 9px}#online-panel .online-hero-line{padding:2px 0 8px}#online-panel .online-hero-line h3{font-size:22px;margin:3px 0}#online-panel .online-option{padding:10px 14px}#online-panel .online-symbol{font-size:23px;margin:4px 0 0}#online-panel .online-option h3{font-size:19px;margin:4px 0}#online-panel .online-option p{margin:3px 0 9px}#online-panel .online-footer-note{padding:6px 0 0}#online-panel .online-room-head{padding:5px 10px;margin-bottom:6px}#online-code{font-size:25px}#online-panel #online-copy{min-height:32px;padding:5px 9px}#online-panel .online-versus{gap:7px;margin-bottom:6px}#online-panel .online-player{padding:5px 10px;gap:3px}#online-panel .online-player strong{font-size:15px}#online-panel .online-player small{font-size:9px}#online-panel .online-section-title{margin-bottom:4px;font-size:9px}#online-panel .online-setup{gap:12px}#online-panel .online-fighter,#online-panel .online-arena-preview{height:clamp(60px,20dvh,94px)}#online-panel #online-arena{font-size:12px;min-height:30px;padding:5px}#online-panel #online-ready{margin-top:6px;min-height:40px;padding:6px 10px;font-size:14px}#online-panel .online-status-line{margin-top:6px;padding-top:5px;min-height:18px}#online-panel #online-status{font-size:11px}#online-panel #online-arena-note{font-size:10px;margin:3px 0 0}}
+@media(prefers-reduced-motion:reduce){#online-panel button{transition:none}}
+
+#online-panel .online-fighter-grid.roster-mk{grid-template-columns:repeat(7,minmax(0,1fr));grid-template-rows:repeat(5,minmax(0,1fr));gap:3px;aspect-ratio:7/5;max-height:270px}
+#online-panel .roster-mk .online-fighter,#online-panel .roster-mk .mystery-fighter{height:100%;width:100%;min-width:0;min-height:0;padding:0;position:relative;overflow:hidden;border-radius:0}
+#online-panel .roster-mk .mystery-fighter b{font-size:clamp(10px,2vw,23px);margin:0}
+#online-panel .roster-mk span{font-size:clamp(4px,.63vw,9px);padding:1px 0;letter-spacing:0;line-height:1.1}
+#online-panel .roster-mk .toma-featured{border:2px solid #ffe4a2;box-shadow:0 0 10px #e4b45e}
+#online-panel .roster-mk .toma-featured:after{font-size:8px;padding:0 2px}
+@media(max-height:460px){#online-panel .online-fighter-grid.roster-mk{max-height:155px;aspect-ratio:7/3;gap:2px}}
+
+.mystery-fighter:has(.locked-portrait){position:relative;overflow:hidden}.mystery-fighter .locked-portrait{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.85}.mystery-fighter:has(.locked-portrait) span{position:absolute;inset:auto 0 0;z-index:1;text-align:center;background:#100a12c9;color:#ffe6d4;font-size:clamp(5px,.66vw,10px);padding:2px 0}

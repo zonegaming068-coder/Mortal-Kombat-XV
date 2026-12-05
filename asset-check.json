@@ -1,0 +1,290 @@
+[
+  {
+    "fighter": "ivan",
+    "clip": "idle",
+    "slots": 24,
+    "unique": 24,
+    "method": "native generated alpha source, no interframe blending",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "walk",
+    "slots": 24,
+    "unique": 24,
+    "method": "native generated alpha source, no interframe blending",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "jump",
+    "slots": 24,
+    "unique": 24,
+    "method": "native generated alpha source, no interframe blending",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "crouch",
+    "slots": 48,
+    "unique": 13,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "block",
+    "slots": 48,
+    "unique": 13,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "light",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "heavy",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "kick",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "special",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "dash",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "grab",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "ultimate",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "awakening",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "lastbreath",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "hit",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "death",
+    "slots": 48,
+    "unique": 48,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "victory",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "ivan",
+    "clip": "execution",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "idle",
+    "slots": 24,
+    "unique": 24,
+    "method": "native generated alpha source, no interframe blending",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "walk",
+    "slots": 24,
+    "unique": 24,
+    "method": "native generated alpha source, no interframe blending",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "jump",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "crouch",
+    "slots": 48,
+    "unique": 13,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "block",
+    "slots": 48,
+    "unique": 13,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "light",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "heavy",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "kick",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "special",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "dash",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "grab",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "ultimate",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "awakening",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "lastbreath",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "hit",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "death",
+    "slots": 48,
+    "unique": 48,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "victory",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  },
+  {
+    "fighter": "blagovesta",
+    "clip": "execution",
+    "slots": 48,
+    "unique": 47,
+    "method": "articulated alpha sprite with 48 sampled rig poses, not 48 original drawings",
+    "transparent_edges": true
+  }
+]

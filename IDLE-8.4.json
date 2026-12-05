@@ -1,0 +1,242 @@
+[
+  {
+    "frame": 0,
+    "bbox": [
+      83,
+      20,
+      174,
+      244
+    ],
+    "removedAlphaPixels": 7196
+  },
+  {
+    "frame": 1,
+    "bbox": [
+      84,
+      19,
+      174,
+      244
+    ],
+    "removedAlphaPixels": 6645
+  },
+  {
+    "frame": 2,
+    "bbox": [
+      84,
+      20,
+      174,
+      244
+    ],
+    "removedAlphaPixels": 7108
+  },
+  {
+    "frame": 3,
+    "bbox": [
+      84,
+      20,
+      174,
+      244
+    ],
+    "removedAlphaPixels": 6606
+  },
+  {
+    "frame": 4,
+    "bbox": [
+      84,
+      20,
+      175,
+      244
+    ],
+    "removedAlphaPixels": 6299
+  },
+  {
+    "frame": 5,
+    "bbox": [
+      83,
+      20,
+      174,
+      244
+    ],
+    "removedAlphaPixels": 7044
+  },
+  {
+    "frame": 6,
+    "bbox": [
+      84,
+      18,
+      174,
+      244
+    ],
+    "removedAlphaPixels": 7865
+  },
+  {
+    "frame": 7,
+    "bbox": [
+      84,
+      18,
+      174,
+      244
+    ],
+    "removedAlphaPixels": 8975
+  },
+  {
+    "frame": 8,
+    "bbox": [
+      84,
+      18,
+      174,
+      243
+    ],
+    "removedAlphaPixels": 8914
+  },
+  {
+    "frame": 9,
+    "bbox": [
+      83,
+      18,
+      175,
+      244
+    ],
+    "removedAlphaPixels": 10196
+  },
+  {
+    "frame": 10,
+    "bbox": [
+      84,
+      18,
+      177,
+      244
+    ],
+    "removedAlphaPixels": 9804
+  },
+  {
+    "frame": 11,
+    "bbox": [
+      84,
+      17,
+      178,
+      244
+    ],
+    "removedAlphaPixels": 10414
+  },
+  {
+    "frame": 12,
+    "bbox": [
+      84,
+      16,
+      178,
+      244
+    ],
+    "removedAlphaPixels": 10327
+  },
+  {
+    "frame": 13,
+    "bbox": [
+      84,
+      17,
+      179,
+      244
+    ],
+    "removedAlphaPixels": 10229
+  },
+  {
+    "frame": 14,
+    "bbox": [
+      84,
+      18,
+      180,
+      244
+    ],
+    "removedAlphaPixels": 9822
+  },
+  {
+    "frame": 15,
+    "bbox": [
+      84,
+      19,
+      180,
+      243
+    ],
+    "removedAlphaPixels": 8857
+  },
+  {
+    "frame": 16,
+    "bbox": [
+      84,
+      19,
+      179,
+      243
+    ],
+    "removedAlphaPixels": 8412
+  },
+  {
+    "frame": 17,
+    "bbox": [
+      84,
+      20,
+      177,
+      244
+    ],
+    "removedAlphaPixels": 8056
+  },
+  {
+    "frame": 18,
+    "bbox": [
+      84,
+      20,
+      174,
+      243
+    ],
+    "removedAlphaPixels": 7859
+  },
+  {
+    "frame": 19,
+    "bbox": [
+      83,
+      21,
+      174,
+      244
+    ],
+    "removedAlphaPixels": 7770
+  },
+  {
+    "frame": 20,
+    "bbox": [
+      84,
+      21,
+      175,
+      244
+    ],
+    "removedAlphaPixels": 7280
+  },
+  {
+    "frame": 21,
+    "bbox": [
+      84,
+      21,
+      175,
+      243
+    ],
+    "removedAlphaPixels": 6801
+  },
+  {
+    "frame": 22,
+    "bbox": [
+      83,
+      21,
+      174,
+      243
+    ],
+    "removedAlphaPixels": 7025
+  },
+  {
+    "frame": 23,
+    "bbox": [
+      83,
+      21,
+      174,
+      244
+    ],
+    "removedAlphaPixels": 7613
+  }
+]

@@ -1,0 +1,332 @@
+[
+  {
+    "file": "awakening.png",
+    "clearedLowAlpha": 2413010,
+    "semiPixels": 81131,
+    "folder": "ivan"
+  },
+  {
+    "file": "block.png",
+    "clearedLowAlpha": 2436934,
+    "semiPixels": 85088,
+    "folder": "ivan"
+  },
+  {
+    "file": "crouch.png",
+    "clearedLowAlpha": 2591328,
+    "semiPixels": 71636,
+    "folder": "ivan"
+  },
+  {
+    "file": "dash.png",
+    "clearedLowAlpha": 2459593,
+    "semiPixels": 81864,
+    "folder": "ivan"
+  },
+  {
+    "file": "death.png",
+    "clearedLowAlpha": 2445413,
+    "semiPixels": 73303,
+    "folder": "ivan"
+  },
+  {
+    "file": "execution.png",
+    "clearedLowAlpha": 2421286,
+    "semiPixels": 81102,
+    "folder": "ivan"
+  },
+  {
+    "file": "full-body.png",
+    "clearedLowAlpha": 19475,
+    "semiPixels": 1357,
+    "folder": "ivan"
+  },
+  {
+    "file": "grab.png",
+    "clearedLowAlpha": 2449860,
+    "semiPixels": 77460,
+    "folder": "ivan"
+  },
+  {
+    "file": "heavy.png",
+    "clearedLowAlpha": 2421318,
+    "semiPixels": 81147,
+    "folder": "ivan"
+  },
+  {
+    "file": "hit.png",
+    "clearedLowAlpha": 2459072,
+    "semiPixels": 71338,
+    "folder": "ivan"
+  },
+  {
+    "file": "idle.png",
+    "clearedLowAlpha": 1215953,
+    "semiPixels": 27970,
+    "folder": "ivan"
+  },
+  {
+    "file": "jump.png",
+    "clearedLowAlpha": 1301481,
+    "semiPixels": 32175,
+    "folder": "ivan"
+  },
+  {
+    "file": "kick.png",
+    "clearedLowAlpha": 2424836,
+    "semiPixels": 86986,
+    "folder": "ivan"
+  },
+  {
+    "file": "lastbreath.png",
+    "clearedLowAlpha": 2543549,
+    "semiPixels": 62197,
+    "folder": "ivan"
+  },
+  {
+    "file": "light.png",
+    "clearedLowAlpha": 2421545,
+    "semiPixels": 80527,
+    "folder": "ivan"
+  },
+  {
+    "file": "special.png",
+    "clearedLowAlpha": 2421603,
+    "semiPixels": 80499,
+    "folder": "ivan"
+  },
+  {
+    "file": "ultimate.png",
+    "clearedLowAlpha": 2409069,
+    "semiPixels": 82063,
+    "folder": "ivan"
+  },
+  {
+    "file": "victory.png",
+    "clearedLowAlpha": 2420681,
+    "semiPixels": 81795,
+    "folder": "ivan"
+  },
+  {
+    "file": "walk.png",
+    "clearedLowAlpha": 1262898,
+    "semiPixels": 26589,
+    "folder": "ivan"
+  },
+  {
+    "file": "awakening.png",
+    "clearedLowAlpha": 2696689,
+    "semiPixels": 107572,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "block.png",
+    "clearedLowAlpha": 2676125,
+    "semiPixels": 119282,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "crouch.png",
+    "clearedLowAlpha": 2779780,
+    "semiPixels": 92951,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "dash.png",
+    "clearedLowAlpha": 2694388,
+    "semiPixels": 110124,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "death.png",
+    "clearedLowAlpha": 2689446,
+    "semiPixels": 107174,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "execution.png",
+    "clearedLowAlpha": 2686793,
+    "semiPixels": 110289,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "full-body.png",
+    "clearedLowAlpha": 25414,
+    "semiPixels": 1313,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "grab.png",
+    "clearedLowAlpha": 2687859,
+    "semiPixels": 110436,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "heavy.png",
+    "clearedLowAlpha": 2687055,
+    "semiPixels": 110339,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "hit.png",
+    "clearedLowAlpha": 2696639,
+    "semiPixels": 104830,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "idle.png",
+    "clearedLowAlpha": 1351198,
+    "semiPixels": 47289,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "jump.png",
+    "clearedLowAlpha": 2699200,
+    "semiPixels": 111447,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "kick.png",
+    "clearedLowAlpha": 2698450,
+    "semiPixels": 108045,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "lastbreath.png",
+    "clearedLowAlpha": 2747386,
+    "semiPixels": 92962,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "light.png",
+    "clearedLowAlpha": 2686773,
+    "semiPixels": 109880,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "special.png",
+    "clearedLowAlpha": 2686751,
+    "semiPixels": 109861,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "ultimate.png",
+    "clearedLowAlpha": 2694134,
+    "semiPixels": 108536,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "victory.png",
+    "clearedLowAlpha": 2686724,
+    "semiPixels": 110597,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "walk.png",
+    "clearedLowAlpha": 1396649,
+    "semiPixels": 33062,
+    "folder": "blagovesta"
+  },
+  {
+    "file": "block_shield.png",
+    "clearedLowAlpha": 350246,
+    "semiPixels": 167342,
+    "folder": "vfx"
+  },
+  {
+    "file": "fire.png",
+    "clearedLowAlpha": 378606,
+    "semiPixels": 97850,
+    "folder": "vfx"
+  },
+  {
+    "file": "ground_impact.png",
+    "clearedLowAlpha": 480611,
+    "semiPixels": 41766,
+    "folder": "vfx"
+  },
+  {
+    "file": "hit_impact.png",
+    "clearedLowAlpha": 468052,
+    "semiPixels": 53882,
+    "folder": "vfx"
+  },
+  {
+    "file": "lightning.png",
+    "clearedLowAlpha": 465611,
+    "semiPixels": 49725,
+    "folder": "vfx"
+  },
+  {
+    "file": "purple_awakening_aura.png",
+    "clearedLowAlpha": 307465,
+    "semiPixels": 203061,
+    "folder": "vfx"
+  },
+  {
+    "file": "purple_explosion.png",
+    "clearedLowAlpha": 468052,
+    "semiPixels": 53882,
+    "folder": "vfx"
+  },
+  {
+    "file": "purple_heart_projectile.png",
+    "clearedLowAlpha": 358662,
+    "semiPixels": 150067,
+    "folder": "vfx"
+  },
+  {
+    "file": "purple_portal.png",
+    "clearedLowAlpha": 335781,
+    "semiPixels": 183158,
+    "folder": "vfx"
+  },
+  {
+    "file": "purple_slash.png",
+    "clearedLowAlpha": 457603,
+    "semiPixels": 57566,
+    "folder": "vfx"
+  },
+  {
+    "file": "red_awakening_aura.png",
+    "clearedLowAlpha": 307465,
+    "semiPixels": 203061,
+    "folder": "vfx"
+  },
+  {
+    "file": "red_card_projectile.png",
+    "clearedLowAlpha": 401027,
+    "semiPixels": 89240,
+    "folder": "vfx"
+  },
+  {
+    "file": "red_explosion.png",
+    "clearedLowAlpha": 468052,
+    "semiPixels": 53882,
+    "folder": "vfx"
+  },
+  {
+    "file": "red_portal.png",
+    "clearedLowAlpha": 335781,
+    "semiPixels": 183158,
+    "folder": "vfx"
+  },
+  {
+    "file": "red_slash.png",
+    "clearedLowAlpha": 457603,
+    "semiPixels": 57566,
+    "folder": "vfx"
+  },
+  {
+    "file": "roulette.png",
+    "clearedLowAlpha": 201440,
+    "semiPixels": 133538,
+    "folder": "vfx"
+  },
+  {
+    "file": "smoke.png",
+    "clearedLowAlpha": 404866,
+    "semiPixels": 119422,
+    "folder": "vfx"
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "ivan/hit": {
+    "frames": 31,
+    "newSourcePoses": 31,
+    "rejectedBoundaryFrames": [
+      31
+    ],
+    "sourceCellDimensions": [
+      110.875,
+      110.875
+    ],
+    "costumeVariant": false
+  },
+  "ivan/death": {
+    "frames": 44,
+    "newSourcePoses": 32,
+    "rejectedBoundaryFrames": [],
+    "sourceCellDimensions": [
+      110.875,
+      110.875
+    ],
+    "costumeVariant": false
+  },
+  "blagovesta/hit": {
+    "frames": 32,
+    "newSourcePoses": 32,
+    "rejectedBoundaryFrames": [],
+    "sourceCellDimensions": [
+      221.75,
+      221.75
+    ],
+    "costumeVariant": true
+  },
+  "blagovesta/death": {
+    "frames": 42,
+    "newSourcePoses": 30,
+    "rejectedBoundaryFrames": [
+      24,
+      25
+    ],
+    "sourceCellDimensions": [
+      110.875,
+      110.875
+    ],
+    "costumeVariant": true
+  }
+}

@@ -1,0 +1,170 @@
+{
+  "red_card_projectile": {
+    "frames": 32,
+    "fps": 32,
+    "columns": 8,
+    "frameWidth": 192,
+    "frameHeight": 192,
+    "method": "360-degree card spin or textured flame and cards vortex"
+  },
+  "purple_heart_projectile": {
+    "frames": 32,
+    "fps": 32,
+    "columns": 8,
+    "frameWidth": 192,
+    "frameHeight": 192,
+    "method": "Dedicated supersampled raster loop, ornate engraved casino card or original illustrated crystal heart, with distinct magic trails and textured flame for fatal card"
+  },
+  "red_explosion": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "purple_explosion": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "hit_impact": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "block_shield": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "red_awakening_aura": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "purple_awakening_aura": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "fire": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "smoke": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "lightning": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "red_portal": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "purple_portal": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "roulette": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "ground_impact": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "red_slash": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "purple_slash": {
+    "frameWidth": 128,
+    "frameHeight": 128,
+    "frames": 32,
+    "columns": 8,
+    "fps": 32,
+    "source": "procedural raster artwork"
+  },
+  "fatal_heart": {
+    "frames": 32,
+    "fps": 32,
+    "columns": 8,
+    "frameWidth": 192,
+    "frameHeight": 192,
+    "method": "Dedicated supersampled raster loop, ornate engraved casino card or original illustrated crystal heart, with distinct magic trails and textured flame for fatal card"
+  },
+  "fatal_card": {
+    "frames": 32,
+    "fps": 32,
+    "columns": 8,
+    "frameWidth": 192,
+    "frameHeight": 192,
+    "method": "360-degree card spin or textured flame and cards vortex"
+  },
+  "red_grade": {
+    "frames": 60,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 192,
+    "frameHeight": 192,
+    "method": "Procedural transparent grade VFX with animated sparks, trails and paper orbit"
+  },
+  "fatal_grade": {
+    "frames": 60,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 192,
+    "frameHeight": 192,
+    "method": "Procedural transparent grade VFX with animated sparks, trails and paper orbit"
+  }
+}

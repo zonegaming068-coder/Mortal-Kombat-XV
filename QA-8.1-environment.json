@@ -1,0 +1,44 @@
+{
+  "banner-red": {
+    "frames": 32,
+    "unique": 32,
+    "empty": 0,
+    "edgeFrames": 0
+  },
+  "banner-violet": {
+    "frames": 32,
+    "unique": 32,
+    "empty": 0,
+    "edgeFrames": 0
+  },
+  "banner-blue": {
+    "frames": 32,
+    "unique": 32,
+    "empty": 0,
+    "edgeFrames": 0
+  },
+  "flame-gold": {
+    "frames": 32,
+    "unique": 32,
+    "empty": 0,
+    "edgeFrames": 0
+  },
+  "flame-violet": {
+    "frames": 32,
+    "unique": 32,
+    "empty": 0,
+    "edgeFrames": 0
+  },
+  "flame-blue": {
+    "frames": 32,
+    "unique": 32,
+    "empty": 0,
+    "edgeFrames": 0
+  },
+  "lobby-motion": {
+    "frames": 16,
+    "unique": 16,
+    "empty": 0,
+    "edgeFrames": 16
+  }
+}

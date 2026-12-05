@@ -1,0 +1,1009 @@
+{
+  "ivan/light": {
+    "source": "ivan_s_casino_baron_light_attack_combo.png",
+    "excludedSourceFramesZeroBased": [
+      12,
+      13
+    ],
+    "frames": 22,
+    "distinct": 22,
+    "details": [
+      {
+        "sourceFrame": 0,
+        "bounds": [
+          70,
+          39,
+          180,
+          245
+        ],
+        "scale": 0.87,
+        "offset": [
+          -7,
+          27
+        ]
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": [
+          68,
+          40,
+          175,
+          244
+        ],
+        "scale": 0.87,
+        "offset": [
+          -7,
+          27
+        ]
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": [
+          66,
+          44,
+          178,
+          245
+        ],
+        "scale": 0.87,
+        "offset": [
+          4,
+          28
+        ]
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": [
+          64,
+          50,
+          185,
+          245
+        ],
+        "scale": 0.87,
+        "offset": [
+          16,
+          28
+        ]
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": [
+          61,
+          54,
+          192,
+          245
+        ],
+        "scale": 0.87,
+        "offset": [
+          28,
+          28
+        ]
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": [
+          55,
+          56,
+          199,
+          245
+        ],
+        "scale": 0.87,
+        "offset": [
+          38,
+          28
+        ]
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": [
+          54,
+          58,
+          202,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          12,
+          31
+        ]
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": [
+          53,
+          59,
+          203,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          11,
+          31
+        ]
+      },
+      {
+        "sourceFrame": 8,
+        "bounds": [
+          50,
+          60,
+          207,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          19,
+          31
+        ]
+      },
+      {
+        "sourceFrame": 9,
+        "bounds": [
+          50,
+          59,
+          244,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          30,
+          31
+        ]
+      },
+      {
+        "sourceFrame": 10,
+        "bounds": [
+          50,
+          61,
+          250,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          42,
+          31
+        ]
+      },
+      {
+        "sourceFrame": 11,
+        "bounds": [
+          39,
+          62,
+          250,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          39,
+          31
+        ]
+      },
+      {
+        "sourceFrame": 14,
+        "bounds": [
+          49,
+          59,
+          216,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          34,
+          33
+        ]
+      },
+      {
+        "sourceFrame": 15,
+        "bounds": [
+          53,
+          54,
+          207,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          31,
+          33
+        ]
+      },
+      {
+        "sourceFrame": 16,
+        "bounds": [
+          57,
+          53,
+          203,
+          245
+        ],
+        "scale": 0.87,
+        "offset": [
+          33,
+          33
+        ]
+      },
+      {
+        "sourceFrame": 17,
+        "bounds": [
+          59,
+          50,
+          200,
+          245
+        ],
+        "scale": 0.87,
+        "offset": [
+          32,
+          33
+        ]
+      },
+      {
+        "sourceFrame": 18,
+        "bounds": [
+          58,
+          46,
+          197,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          3,
+          32
+        ]
+      },
+      {
+        "sourceFrame": 19,
+        "bounds": [
+          60,
+          46,
+          186,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          1,
+          32
+        ]
+      },
+      {
+        "sourceFrame": 20,
+        "bounds": [
+          68,
+          40,
+          182,
+          247
+        ],
+        "scale": 0.87,
+        "offset": [
+          6,
+          32
+        ]
+      },
+      {
+        "sourceFrame": 21,
+        "bounds": [
+          71,
+          38,
+          183,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          14,
+          31
+        ]
+      },
+      {
+        "sourceFrame": 22,
+        "bounds": [
+          71,
+          38,
+          180,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          17,
+          31
+        ]
+      },
+      {
+        "sourceFrame": 23,
+        "bounds": [
+          73,
+          39,
+          180,
+          246
+        ],
+        "scale": 0.87,
+        "offset": [
+          20,
+          31
+        ]
+      }
+    ]
+  },
+  "blagovesta/light": {
+    "source": "blagovesta_s_violet_bunny_enchantress_attack.png",
+    "excludedSourceFramesZeroBased": [],
+    "frames": 24,
+    "distinct": 24,
+    "details": [
+      {
+        "sourceFrame": 0,
+        "bounds": [
+          84,
+          32,
+          164,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          6,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": [
+          82,
+          32,
+          169,
+          244
+        ],
+        "scale": 0.88,
+        "offset": [
+          8,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": [
+          79,
+          35,
+          176,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          14,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": [
+          77,
+          37,
+          179,
+          244
+        ],
+        "scale": 0.88,
+        "offset": [
+          13,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": [
+          69,
+          40,
+          197,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          25,
+          26
+        ]
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": [
+          43,
+          39,
+          207,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          26,
+          26
+        ]
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": [
+          25,
+          42,
+          212,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          25,
+          29
+        ]
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": [
+          29,
+          39,
+          216,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          29,
+          29
+        ]
+      },
+      {
+        "sourceFrame": 8,
+        "bounds": [
+          36,
+          47,
+          230,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          34,
+          29
+        ]
+      },
+      {
+        "sourceFrame": 9,
+        "bounds": [
+          27,
+          53,
+          250,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          26,
+          30
+        ]
+      },
+      {
+        "sourceFrame": 10,
+        "bounds": [
+          41,
+          53,
+          250,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          25,
+          30
+        ]
+      },
+      {
+        "sourceFrame": 11,
+        "bounds": [
+          34,
+          36,
+          250,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          25,
+          30
+        ]
+      },
+      {
+        "sourceFrame": 12,
+        "bounds": [
+          35,
+          34,
+          250,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          25,
+          30
+        ]
+      },
+      {
+        "sourceFrame": 13,
+        "bounds": [
+          39,
+          45,
+          250,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          39,
+          30
+        ]
+      },
+      {
+        "sourceFrame": 14,
+        "bounds": [
+          79,
+          46,
+          235,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          50,
+          30
+        ]
+      },
+      {
+        "sourceFrame": 15,
+        "bounds": [
+          79,
+          47,
+          208,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          44,
+          30
+        ]
+      },
+      {
+        "sourceFrame": 16,
+        "bounds": [
+          85,
+          42,
+          201,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          36,
+          29
+        ]
+      },
+      {
+        "sourceFrame": 17,
+        "bounds": [
+          86,
+          35,
+          195,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          31,
+          28
+        ]
+      },
+      {
+        "sourceFrame": 18,
+        "bounds": [
+          83,
+          33,
+          190,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          25,
+          27
+        ]
+      },
+      {
+        "sourceFrame": 19,
+        "bounds": [
+          90,
+          32,
+          184,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          25,
+          27
+        ]
+      },
+      {
+        "sourceFrame": 20,
+        "bounds": [
+          91,
+          30,
+          179,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          26,
+          27
+        ]
+      },
+      {
+        "sourceFrame": 21,
+        "bounds": [
+          94,
+          30,
+          178,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          28,
+          27
+        ]
+      },
+      {
+        "sourceFrame": 22,
+        "bounds": [
+          94,
+          32,
+          177,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          28,
+          27
+        ]
+      },
+      {
+        "sourceFrame": 23,
+        "bounds": [
+          96,
+          32,
+          175,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          30,
+          27
+        ]
+      }
+    ]
+  },
+  "blagovesta/walk": {
+    "source": "blagovesta_s_enchanted_bunny_walk_cycle.png",
+    "excludedSourceFramesZeroBased": [],
+    "frames": 24,
+    "distinct": 24,
+    "details": [
+      {
+        "sourceFrame": 0,
+        "bounds": [
+          89,
+          22,
+          162,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          -12,
+          22
+        ]
+      },
+      {
+        "sourceFrame": 1,
+        "bounds": [
+          85,
+          26,
+          159,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -13,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 2,
+        "bounds": [
+          83,
+          25,
+          158,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          -14,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 3,
+        "bounds": [
+          77,
+          28,
+          160,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -15,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 4,
+        "bounds": [
+          66,
+          27,
+          160,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          -16,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 5,
+        "bounds": [
+          53,
+          25,
+          166,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -17,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 6,
+        "bounds": [
+          50,
+          27,
+          173,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -17,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 7,
+        "bounds": [
+          49,
+          29,
+          171,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          -17,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 8,
+        "bounds": [
+          46,
+          29,
+          168,
+          247
+        ],
+        "scale": 0.88,
+        "offset": [
+          -19,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 9,
+        "bounds": [
+          52,
+          27,
+          166,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -15,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 10,
+        "bounds": [
+          65,
+          28,
+          169,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -15,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 11,
+        "bounds": [
+          59,
+          26,
+          170,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -21,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 12,
+        "bounds": [
+          69,
+          27,
+          169,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -17,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 13,
+        "bounds": [
+          76,
+          28,
+          164,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          -16,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 14,
+        "bounds": [
+          74,
+          28,
+          160,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          -18,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 15,
+        "bounds": [
+          73,
+          27,
+          156,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          -19,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 16,
+        "bounds": [
+          68,
+          27,
+          156,
+          245
+        ],
+        "scale": 0.88,
+        "offset": [
+          -21,
+          25
+        ]
+      },
+      {
+        "sourceFrame": 17,
+        "bounds": [
+          54,
+          27,
+          162,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -19,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 18,
+        "bounds": [
+          56,
+          27,
+          168,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -15,
+          23
+        ]
+      },
+      {
+        "sourceFrame": 19,
+        "bounds": [
+          67,
+          27,
+          166,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -14,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 20,
+        "bounds": [
+          76,
+          27,
+          157,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -15,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 21,
+        "bounds": [
+          84,
+          27,
+          158,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -14,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 22,
+        "bounds": [
+          86,
+          28,
+          159,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -13,
+          24
+        ]
+      },
+      {
+        "sourceFrame": 23,
+        "bounds": [
+          85,
+          26,
+          158,
+          246
+        ],
+        "scale": 0.88,
+        "offset": [
+          -14,
+          23
+        ]
+      }
+    ]
+  }
+}

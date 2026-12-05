@@ -1,0 +1,386 @@
+{
+  "sheets": 59,
+  "fighterFrames": 1193,
+  "vfxFrames": 544,
+  "emptyFighterFrames": 0,
+  "edgePixelsFrames": 0,
+  "clips": {
+    "ivan/idle": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/walk": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/jump": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/crouch": {
+      "frames": 18,
+      "uniqueWithinClip": 18,
+      "empty": 0,
+      "edgeFrames": 0,
+      "holdFrames": 12,
+      "uniqueHoldFrames": 12,
+      "holdBaselines": [
+        244
+      ]
+    },
+    "ivan/block": {
+      "frames": 18,
+      "uniqueWithinClip": 18,
+      "empty": 0,
+      "edgeFrames": 0,
+      "holdFrames": 12,
+      "uniqueHoldFrames": 12,
+      "holdBaselines": [
+        244
+      ]
+    },
+    "ivan/light": {
+      "frames": 22,
+      "uniqueWithinClip": 22,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/heavy": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/kick": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/special": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/dash": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/grab": {
+      "frames": 24,
+      "uniqueWithinClip": 14,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/ultimate": {
+      "frames": 36,
+      "uniqueWithinClip": 30,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/awakening": {
+      "frames": 36,
+      "uniqueWithinClip": 12,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/lastbreath": {
+      "frames": 36,
+      "uniqueWithinClip": 28,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/hit": {
+      "frames": 31,
+      "uniqueWithinClip": 31,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/death": {
+      "frames": 45,
+      "uniqueWithinClip": 45,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/victory": {
+      "frames": 36,
+      "uniqueWithinClip": 10,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/execution": {
+      "frames": 36,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/fall": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/rise": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "ivan/selection": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/idle": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/walk": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/jump": {
+      "frames": 48,
+      "uniqueWithinClip": 47,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/crouch": {
+      "frames": 16,
+      "uniqueWithinClip": 16,
+      "empty": 0,
+      "edgeFrames": 0,
+      "holdFrames": 9,
+      "uniqueHoldFrames": 9,
+      "holdBaselines": [
+        244
+      ]
+    },
+    "blagovesta/block": {
+      "frames": 19,
+      "uniqueWithinClip": 19,
+      "empty": 0,
+      "edgeFrames": 0,
+      "holdFrames": 13,
+      "uniqueHoldFrames": 13,
+      "holdBaselines": [
+        244
+      ]
+    },
+    "blagovesta/light": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/heavy": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/kick": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/special": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/dash": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/grab": {
+      "frames": 24,
+      "uniqueWithinClip": 14,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/ultimate": {
+      "frames": 36,
+      "uniqueWithinClip": 27,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/awakening": {
+      "frames": 36,
+      "uniqueWithinClip": 9,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/lastbreath": {
+      "frames": 36,
+      "uniqueWithinClip": 28,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/hit": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/death": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/victory": {
+      "frames": 36,
+      "uniqueWithinClip": 9,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/execution": {
+      "frames": 36,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/fall": {
+      "frames": 28,
+      "uniqueWithinClip": 19,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/rise": {
+      "frames": 28,
+      "uniqueWithinClip": 19,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "blagovesta/selection": {
+      "frames": 24,
+      "uniqueWithinClip": 24,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/red_card_projectile": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/purple_heart_projectile": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/red_explosion": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/purple_explosion": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/hit_impact": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/block_shield": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/red_awakening_aura": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/purple_awakening_aura": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/fire": {
+      "frames": 32,
+      "uniqueWithinClip": 16,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/smoke": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/lightning": {
+      "frames": 32,
+      "uniqueWithinClip": 21,
+      "empty": 12,
+      "edgeFrames": 0
+    },
+    "vfx/red_portal": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/purple_portal": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/roulette": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/ground_impact": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 0,
+      "edgeFrames": 0
+    },
+    "vfx/red_slash": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 1,
+      "edgeFrames": 0
+    },
+    "vfx/purple_slash": {
+      "frames": 32,
+      "uniqueWithinClip": 32,
+      "empty": 1,
+      "edgeFrames": 0
+    }
+  },
+  "browser": "Not covered by asset audit; see TEST-8.0.txt",
+  "phaser": "Not verified",
+  "directionalVariantFrames": 45
+}

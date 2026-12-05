@@ -1,0 +1,326 @@
+{
+  "ivan": {
+    "idle": {
+      "frameSlots": 24,
+      "uniquePixelFrames": 24,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "walk": {
+      "frameSlots": 24,
+      "uniquePixelFrames": 24,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "jump": {
+      "frameSlots": 24,
+      "uniquePixelFrames": 24,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "crouch": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 13,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "block": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 13,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "light": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "heavy": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "kick": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "special": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "dash": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "grab": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "ultimate": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "awakening": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "lastbreath": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "hit": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "death": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 48,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "victory": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "execution": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    }
+  },
+  "blagovesta": {
+    "idle": {
+      "frameSlots": 24,
+      "uniquePixelFrames": 24,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "walk": {
+      "frameSlots": 24,
+      "uniquePixelFrames": 24,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "jump": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "crouch": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 13,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "block": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 13,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "light": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "heavy": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "kick": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "special": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "dash": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "grab": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "ultimate": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "awakening": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "lastbreath": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "hit": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "death": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 48,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "victory": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "execution": {
+      "frameSlots": 48,
+      "uniquePixelFrames": 47,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    }
+  },
+  "vfx": {
+    "red_card_projectile": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "purple_heart_projectile": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "red_explosion": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "purple_explosion": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "hit_impact": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "block_shield": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "red_awakening_aura": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "purple_awakening_aura": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "fire": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 16,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "smoke": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "lightning": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 21,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 12
+    },
+    "red_portal": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "purple_portal": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "roulette": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "ground_impact": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 0
+    },
+    "red_slash": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 1
+    },
+    "purple_slash": {
+      "frameSlots": 32,
+      "uniquePixelFrames": 32,
+      "nontransparentOuterEdges": 0,
+      "fullyTransparentFrames": 1
+    }
+  }
+}

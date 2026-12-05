@@ -1,0 +1,51 @@
+{
+  "banner-red": {
+    "frames": 32,
+    "fps": 16,
+    "columns": 8,
+    "frameWidth": 208,
+    "frameHeight": 304
+  },
+  "banner-violet": {
+    "frames": 32,
+    "fps": 16,
+    "columns": 8,
+    "frameWidth": 208,
+    "frameHeight": 304
+  },
+  "banner-blue": {
+    "frames": 32,
+    "fps": 16,
+    "columns": 8,
+    "frameWidth": 208,
+    "frameHeight": 304
+  },
+  "flame-gold": {
+    "frames": 32,
+    "fps": 20,
+    "columns": 8,
+    "frameWidth": 128,
+    "frameHeight": 160
+  },
+  "flame-violet": {
+    "frames": 32,
+    "fps": 20,
+    "columns": 8,
+    "frameWidth": 128,
+    "frameHeight": 160
+  },
+  "flame-blue": {
+    "frames": 32,
+    "fps": 20,
+    "columns": 8,
+    "frameWidth": 128,
+    "frameHeight": 160
+  },
+  "lobby-motion": {
+    "frames": 16,
+    "fps": 8,
+    "columns": 4,
+    "frameWidth": 960,
+    "frameHeight": 540
+  }
+}

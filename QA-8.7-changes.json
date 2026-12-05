@@ -1,0 +1,26 @@
+{
+  "animations": {
+    "victory": {
+      "source": "bunny_fighter_violet_heart_victory_sprite_sheet.png",
+      "source_edge_contact": [
+        16,
+        20
+      ]
+    },
+    "fall": {
+      "source": "blagovesta_s_magical_knockdown_sequence.png",
+      "source_edge_contact": []
+    },
+    "rise": {
+      "source": "bunny_fighter_rises_through_violet_magic.png",
+      "source_edge_contact": [
+        0,
+        21,
+        22,
+        23
+      ]
+    }
+  },
+  "ivanVictoryRestoredFrom": "8.4",
+  "menu": "generated concept art cropped into five assets; no locked/fake roster; live HTML controls and animated background"
+}

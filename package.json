@@ -1,0 +1,31 @@
+{
+  "name": "roda-kombat",
+  "version": "10.7.28",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "test": "node tests/current-roster.mjs",
+    "start": "node online-server.mjs",
+    "test:online": "node tests/online-test.mjs",
+    "build:netlify": "node tools/netlify-build.mjs",
+    "test:netlify": "node tests/netlify-test.mjs",
+    "test:transport": "node tests/transport-test.mjs",
+    "test:legacy": "node tests/smoke-test.cjs && node tests/toma-extra.cjs && node tests/combat-evolution.cjs && node tests/fatal-blow.cjs",
+    "test:georgi": "node tests/georgi-10721.mjs",
+    "test:hristian": "node tests/hristian-10724.mjs",
+    "test:evelina": "node tests/evelina-10725.mjs",
+    "test:ivana": "node tests/ivana-10726.mjs",
+    "test:yanita": "node tests/yanita-10728.mjs"
+  },
+  "dependencies": {
+    "phaser": "3.90.0",
+    "@netlify/server": "*",
+    "ws": "^8.18.3"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
