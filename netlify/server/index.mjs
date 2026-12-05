@@ -4,13 +4,13 @@ const timer=setInterval(()=>step(),1000/60);timer.unref?.();
 const json=(data,status=200)=>new Response(JSON.stringify(data),{status,headers:{'Content-Type':'application/json; charset=utf-8','Cache-Control':'no-store','X-Content-Type-Options':'nosniff'}});
 export default async function handler(req,context){
   const url=new URL(req.url);
-  if(url.pathname==='/api/room/health' && req.method==='GET')return json({ok:true,version:'10.6.3',transport:'websocket-or-http'});
+  if(url.pathname==='/api/room/health' && req.method==='GET')return json({ok:true,version:'10.7.28-latency.1',transport:'websocket-or-http'});
   if(url.pathname==='/api/room/socket'){
     if(req.headers.get('upgrade')?.toLowerCase()!=='websocket')return json({error:'WebSocket upgrade required'},426);
     const origin=req.headers.get('origin');if(origin&&origin!==(context?.url?.origin||url.origin))return json({error:'Origin denied'},403);
     const {upgradeWebSocket}=await import('@netlify/server');const {socket,response}=upgradeWebSocket(req,{idleTimeout:20});attachSocket(socket);return response;
   }
-  if(!/^\/api\/room\/(create|join|ready|poll|rematch|leave)$/.test(url.pathname))return json({error:'Not found'},404);
+  if(!/^\/api\/room\/(create|join|ready|prepared|poll|rematch|leave)$/.test(url.pathname))return json({error:'Not found'},404);
   if(req.method!=='POST')return json({error:'POST only'},405);
   const origin=req.headers.get('origin');
   if(origin && origin!==(context?.url?.origin||url.origin))return json({error:'Origin denied'},403);

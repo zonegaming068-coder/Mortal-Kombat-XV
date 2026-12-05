@@ -13,7 +13,7 @@ export function attachSocket(socket,{auto=true,now=Date.now}={}){
   if(!session)throw Error('Authentication required');lastIn=now();
   if(m.type==='input'){action('poll',{...session,held:m.held,edges:m.edges,reset:m.reset});return;}
   if(m.type==='ping'){send({type:'pong',id:m.id});return;}
-  if(m.type==='command'&&['ready','rematch','leave'].includes(m.action)){try{action(m.action,{...m.body,...session});send({type:'reply',id:m.id,ok:true});push();}catch(e){send({type:'reply',id:m.id,error:e.message});}return;}
+  if(m.type==='command'&&['ready','prepared','rematch','leave'].includes(m.action)){try{action(m.action,{...m.body,...session});send({type:'reply',id:m.id,ok:true});push();}catch(e){send({type:'reply',id:m.id,error:e.message});}return;}
   throw Error('Invalid packet');
  }catch(e){send({type:'error',error:e.message});if(!session){socket.close(1008,'Authentication failed');cleanup();}}}
  socket.addEventListener('message',receive);socket.addEventListener('close',cleanup);socket.addEventListener('error',cleanup);
