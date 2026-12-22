@@ -1,0 +1,289 @@
+{
+  "walk": {
+    "frames": 60,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 16,
+    "method": "Original Toma artwork; alpha-aware bidirectional optical-flow interpolation; original timing retained."
+  },
+  "jump": {
+    "frames": 60,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "sourceFrames": 16,
+    "method": "Original Toma artwork; alpha-aware bidirectional optical-flow interpolation; original timing retained."
+  },
+  "crouch": {
+    "frames": 60,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "holdStart": 30,
+    "holdEnd": 36,
+    "releaseMs": 200,
+    "holdPingPong": true,
+    "sourceFrames": 16,
+    "method": "Original Toma artwork; alpha-aware bidirectional optical-flow interpolation; original timing retained."
+  },
+  "block": {
+    "frames": 60,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "holdStart": 30,
+    "holdEnd": 36,
+    "releaseMs": 200,
+    "holdPingPong": true,
+    "sourceFrames": 16,
+    "method": "Original Toma artwork; alpha-aware bidirectional optical-flow interpolation; original timing retained."
+  },
+  "idle": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 24,
+    "method": "24 original poses + alpha-aware bidirectional optical-flow interpolation; soft fringe cleanup"
+  },
+  "selection": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 32,
+    "method": "Approved new artwork; uniformly scaled, ground aligned, repeated source poses on existing 60 Hz timeline (no optical interpolation)."
+  },
+  "light": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 24,
+    "method": "Original Toma artwork; alpha-aware bidirectional optical-flow interpolation; original timing retained."
+  },
+  "heavy": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 24,
+    "method": "Original Toma artwork; alpha-aware bidirectional optical-flow interpolation; original timing retained."
+  },
+  "special": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 24,
+    "method": "Original Toma artwork; alpha-aware bidirectional optical-flow interpolation; original timing retained."
+  },
+  "execution": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 24,
+    "method": "Original Toma artwork; alpha-aware bidirectional optical-flow interpolation; original timing retained."
+  },
+  "kick": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 24,
+    "method": "24 original poses + alpha-aware bidirectional optical-flow interpolation; soft fringe cleanup"
+  },
+  "grab": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 24,
+    "method": "24 original poses + alpha-aware bidirectional optical-flow interpolation; soft fringe cleanup"
+  },
+  "dash": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 24,
+    "method": "24 original poses + alpha-aware bidirectional optical-flow interpolation; soft fringe cleanup"
+  },
+  "retreat": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 32,
+    "method": "Approved new artwork; uniformly scaled, ground aligned, repeated source poses on existing 60 Hz timeline (no optical interpolation)."
+  },
+  "ultimate": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1500,
+    "sourceFrames": 24,
+    "method": "24 original poses + alpha-aware bidirectional optical-flow interpolation; soft fringe cleanup"
+  },
+  "awakening": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1500,
+    "sourceFrames": 24,
+    "method": "24 original poses + alpha-aware bidirectional optical-flow interpolation; soft fringe cleanup"
+  },
+  "lastbreath": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1500,
+    "sourceFrames": 24,
+    "method": "24 original poses + alpha-aware bidirectional optical-flow interpolation; soft fringe cleanup"
+  },
+  "victory": {
+    "frames": 96,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "holdStart": 80,
+    "holdEnd": 92,
+    "holdPingPong": true,
+    "durationMs": 1600,
+    "sourceFrames": 24,
+    "method": "Restored approved first A+ Victory source; sampled frames and grade-only hold."
+  },
+  "fall": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 16,
+    "method": "Approved new artwork; uniformly scaled, ground aligned, repeated source poses on existing 60 Hz timeline (no optical interpolation)."
+  },
+  "rise": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 16,
+    "method": "Approved new artwork; uniformly scaled, ground aligned, repeated source poses on existing 60 Hz timeline (no optical interpolation)."
+  },
+  "death": {
+    "frames": 180,
+    "fps": 60,
+    "columns": 14,
+    "frameWidth": 288,
+    "frameHeight": 288,
+    "durationMs": 3000,
+    "displaySize": 400,
+    "footOrigin": 0.95,
+    "method": "Original Toma artwork; alpha-aware bidirectional optical-flow interpolation; original timing retained.",
+    "phases": {
+      "transform": [
+        0,
+        71
+      ],
+      "paper": [
+        72,
+        119
+      ],
+      "burn": [
+        120,
+        176
+      ],
+      "remains": [
+        177,
+        179
+      ]
+    },
+    "sourceFrames": 60
+  },
+  "fatality": {
+    "frames": 180,
+    "fps": 60,
+    "columns": 14,
+    "frameWidth": 288,
+    "frameHeight": 288,
+    "durationMs": 3000,
+    "displaySize": 400,
+    "footOrigin": 0.95,
+    "method": "Original Toma artwork; alpha-aware bidirectional optical-flow interpolation; original timing retained.",
+    "phases": {
+      "transform": [
+        0,
+        71
+      ],
+      "paper": [
+        72,
+        119
+      ],
+      "burn": [
+        120,
+        176
+      ],
+      "remains": [
+        177,
+        179
+      ]
+    },
+    "sourceFrames": 60
+  },
+  "hit": {
+    "frames": 30,
+    "fps": 60,
+    "columns": 6,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 500,
+    "sourceFrames": 12,
+    "method": "Approved new artwork; uniformly scaled, ground aligned, repeated source poses on existing 60 Hz timeline (no optical interpolation)."
+  },
+  "daze": {
+    "frames": 72,
+    "fps": 60,
+    "columns": 12,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "durationMs": 1200,
+    "sourceFrames": 8,
+    "method": "Original Toma stagger poses; alpha-aware optical flow and intermediate resampling; seamless ping-pong loop."
+  }
+}

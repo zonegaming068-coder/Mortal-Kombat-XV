@@ -1,0 +1,20 @@
+RODA-KOMBAT 10.6.0 — ULTRA LOW LATENCY BETA
+
+1. Разархивирай ZIP в нова папка. Отвори я във VS Code. Node.js 24+ за Netlify.
+2. В Terminal:
+   npm install
+   npx netlify-cli@latest link --name mkxv
+   npx netlify-cli@latest status
+   npx netlify-cli@latest deploy --prod
+   Ако папката е свързана с грешен сайт, първо npx netlify-cli@latest unlink.
+3. Провери https://mkxv.netlify.app/api/room/health — version: 10.6.0.
+4. Презареди страницата и на двете устройства. Създай нова стая и натиснете READY.
+   LIVE = WebSocket, HTTP = резервна комуникация. В горния десен индикатор има ping и FPS.
+   Ако остава HTTP, провери Server logs / Network > WS в браузъра. Очакван WebSocket URL:
+   wss://mkxv.netlify.app/api/room/socket
+5. При локално стартиране npm install, npm start, http://localhost:8000.
+   Netlify CLI 27.17+; не използвай Netlify Drop. Netlify Server Early Access и Node 24+ са необходими.
+
+Промени: 60 Hz сървърна симулация (както преди), цел 30 Hz WebSocket snapshot поток, незабавно изпращане на променени входове, delta snapshots, визуално изглаждане и ограничено локално предвиждане на хоризонтално движение, ping/FPS, автоматичен HTTP fallback и повторно свързване. Не е rollback netcode. При HTTP fallback атаките запазват предишното мрежово закъснение. Няма гаранция за конкретен ping. Франкфурт, една инстанция и максимум 24 стаи както преди. Стаите са в RAM и се губят при рестарт/деплой; повторното свързване работи докато стаята е жива. Лимитите на Netlify остават приложими.
+
+Тестове: npm test; npm run test:online; npm run build:netlify; npm run test:netlify; node tests/lobby-test.mjs; npm run test:transport. Всички преминаха в Node 22. WebSocket протоколът е тестван със симулиран транспорт и два реални клиентски скрипта; npm registry е недостъпен в тестовата среда, затова реалната Netlify WebSocket upgrade функция и локалният ws пакет не са изпълнени. Не е публикувано в Netlify и не е тествано между физически телефони. Потребителят трябва да инсталира зависимостите преди deploy. @netlify/server е с диапазон * поради непотвърдена версия на пакета; инсталираната версия може да се фиксира чрез package-lock.json.

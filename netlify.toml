@@ -1,0 +1,10 @@
+[build]
+  command = "npm run build:netlify"
+  publish = "netlify-public"
+[build.environment]
+  NODE_VERSION = "24"
+[server]
+  path = "/api/room/*"
+  region = "fra"
+[server.scale]
+  max = 1

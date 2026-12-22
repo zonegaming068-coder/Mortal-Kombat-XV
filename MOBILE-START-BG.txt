@@ -1,0 +1,37 @@
+RODA-KOMBAT 10.4.2 — MOBILE EDITION
+
+Бърз тест на iPhone / Android в една и съща Wi-Fi мрежа:
+1. Разархивирай ZIP на Mac.
+2. Отвори Terminal в разархивираната папка (с index.html).
+3. Изпълни: python3 -m http.server 8000 --bind 0.0.0.0
+4. В друг Terminal: ipconfig getifaddr en0
+   Ако няма адрес, виж Wi-Fi IP в System Settings > Network > Wi-Fi > Details.
+5. На телефона отвори Safari / Chrome: http://АДРЕСЪТ-НА-MAC:8000/index.html
+   Например http://192.168.1.23:8000/index.html (замени с истинския IP).
+6. Завърти телефона хоризонтално и избери герой. Mac трябва да остане включен,
+   със стартиран сървър; разреши достъп през локалната мрежа при въпрос от firewall.
+   Не отваряй порта към публичния интернет.
+
+Инсталиране за игра без включен Mac:
+Качи съдържанието на MOBILE-WEB пакета на статичен HTTPS хостинг (index.html в root).
+Отвори HTTPS адреса на телефона. Изчакай зареждането, натисни SAVE OFFLINE и изчакай
+Offline ready. На iPhone: Safari > Share > Add to Home Screen. На Android: Chrome >
+Install app / Add to Home screen. Пусни от иконата. Offline кешът може да бъде изчистен
+от операционната система при липса на място. Това не е IPA или APK.
+
+Обикновеният HTTP адрес в локалната мрежа не е secure context за service worker:
+офлайн инсталацията не работи там. Възпроизвеждането на играта по мрежата е възможно.
+Пълният ZIP поддържа старото PC управление. Мобилният WEB ZIP използва само намалените
+графични ресурси; не съдържа оригиналната HD графика или Phaser режима.
+
+Управление: стрелки + BLOCK, LIGHT, HEAVY, KICK, SPECIAL, DASH, ULT, GRAB, BOOST,
+BREAK, ESCAPE, FATAL, PAUSE. Задръж надолу и натисни HEAVY за uppercut; надолу+LIGHT
+за нисък удар; надолу+KICK за sweep. HP и CPU BLOCK се показват в Training.
+FATAL се отключва при <=30% HP. PAUSE отваря менюто. NEXT се показва след мача.
+Вибрация, Bluetooth gamepad, ръчни графични настройки, APK/IPA не са добавени.
+
+Тестове: npm test в пълния проект; Chromium mobile emulation с директно заредени
+ресурси — multi-touch uppercut, Fatal Blow, ротация/пауза, избор на герой.
+Локалната HTTP навигация в тестовата среда е блокирана, затова реалното мрежово
+зареждане, service worker offline cache и инсталацията не са потвърдени.
+Не е тествано на физически iPhone/Android; стабилни 60 FPS не са гарантирани.

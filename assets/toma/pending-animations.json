@@ -1,0 +1,37 @@
+{
+  "walk": {
+    "frames": 16,
+    "fps": 16.666666666666668,
+    "columns": 4,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "approved": true
+  },
+  "jump": {
+    "frames": 16,
+    "fps": 12.5,
+    "columns": 4,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "approved": true,
+    "note": "Original GIF frame canvas retained; transparency depends on source."
+  },
+  "crouch": {
+    "frames": 16,
+    "fps": 11.11111111111111,
+    "columns": 4,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "approved": true,
+    "note": "Original GIF frame canvas retained; transparency depends on source."
+  },
+  "block": {
+    "frames": 16,
+    "fps": 7.142857142857143,
+    "columns": 4,
+    "frameWidth": 256,
+    "frameHeight": 256,
+    "approved": true,
+    "note": "Original GIF frame canvas retained; transparency depends on source."
+  }
+}

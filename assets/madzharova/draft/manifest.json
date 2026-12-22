@@ -1,0 +1,479 @@
+{
+  "fighter": "Madzharova",
+  "playable": false,
+  "assets": {
+    "idle": {
+      "source": "madzharova_s_chemistry_idle_animation_sprite_sheet.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "status": "draft; requires individual frame validation and runtime registration",
+      "assets": {
+        "path": "assets/madzharova/draft/idle.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/idle.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "selection": {
+      "source": "madzharova_s_glowing_alchemy_animation_sprite_shee.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "status": "draft; requires individual frame validation and runtime registration",
+      "assets": {
+        "path": "assets/madzharova/draft/selection.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/selection.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "walk": {
+      "source": "madzharova_s_enchanted_walking_cycle.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "status": "draft; requires individual frame validation and runtime registration",
+      "assets": {
+        "path": "assets/madzharova/draft/walk.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/walk.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "hit": {
+      "source": "madzharova_s_chemical_hit_reaction_sprite_sheet.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "status": "draft; requires individual frame validation and runtime registration",
+      "assets": {
+        "path": "assets/madzharova/draft/hit.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/hit.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "fall": {
+      "source": "madzharova_s_glowing_chemistry_mishap_sprite_sheet.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "status": "draft; requires individual frame validation and runtime registration",
+      "assets": {
+        "path": "assets/madzharova/draft/fall.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/fall.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "rise": {
+      "source": "a_wide_composite_image_with_four_separate_sprite_s.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "visibleFrames": 32,
+      "status": "separate draft from composite; 256px cells resampled from ~110px originals; not registered in combat",
+      "assets": {
+        "path": "assets/madzharova/draft/rise.png",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/rise.png",
+        "size": [
+          1536,
+          768
+        ]
+      }
+    },
+    "death": {
+      "source": "a_wide_composite_image_with_four_separate_sprite_s.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "visibleFrames": 32,
+      "status": "separate draft from composite; 256px cells resampled from ~110px originals; not registered in combat",
+      "assets": {
+        "path": "assets/madzharova/draft/death.png",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/death.png",
+        "size": [
+          1536,
+          768
+        ]
+      }
+    },
+    "victory": {
+      "source": "madzharova_s_alchemical_victory_sprite_sheet.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "status": "draft; requires individual frame validation and runtime registration",
+      "assets": {
+        "path": "assets/madzharova/draft/victory.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/victory.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "light": {
+      "source": "madzharova_s_neon_chemistry_attack_sprite_sheet.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "status": "draft; requires individual frame validation and runtime registration",
+      "assets": {
+        "path": "assets/madzharova/draft/light.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/light.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "heavy": {
+      "source": "madzharova_s_neon_alchemy_attack_sprite_sheet.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "status": "draft; requires individual frame validation and runtime registration",
+      "assets": {
+        "path": "assets/madzharova/draft/heavy.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/heavy.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "jump": {
+      "source": "a_clean_transparent_background_sprite_sheet_an_8.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "visibleFrames": 32,
+      "status": "draft; individual frame boundaries and playback require validation",
+      "assets": {
+        "path": "assets/madzharova/draft/jump.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/jump.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "kick": {
+      "source": "a_clean_transparent_background_sprite_sheet_image.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "visibleFrames": 32,
+      "status": "draft; individual frame boundaries and playback require validation",
+      "assets": {
+        "path": "assets/madzharova/draft/kick.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/kick.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "block": {
+      "source": "a_clean_transparent_background_sprite_sheet_image.png",
+      "nominalColumns": 8,
+      "nominalRows": 3,
+      "visibleFrames": 24,
+      "status": "draft; individual frame boundaries and playback require validation; 24 visible frames, blank fourth row, unequal row spacing",
+      "assets": {
+        "path": "assets/madzharova/draft/block.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/block.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "crouch": {
+      "source": "a_clean_high_quality_sprite_sheet_on_a_transparen.png",
+      "nominalColumns": 6,
+      "nominalRows": 2,
+      "visibleFrames": 12,
+      "status": "individual replacement; frame boundary and gameplay validation pending",
+      "assets": {
+        "path": "assets/madzharova/draft/crouch.png",
+        "size": [
+          2172,
+          724
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/crouch.png",
+        "size": [
+          1566,
+          522
+        ]
+      }
+    },
+    "dash": {
+      "source": "a_clean_png_sprite_sheet_style_image_a_wide_tran.png",
+      "nominalColumns": 8,
+      "nominalRows": 2,
+      "visibleFrames": 16,
+      "status": "individual replacement; frame boundary and gameplay validation pending",
+      "assets": {
+        "path": "assets/madzharova/draft/dash.png",
+        "size": [
+          2176,
+          724
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/dash.png",
+        "size": [
+          1568,
+          522
+        ]
+      }
+    },
+    "retreat": {
+      "source": "a_high_detail_image_sprite_sheet_on_a_transparent.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "visibleFrames": 32,
+      "status": "individual replacement; frame boundary and gameplay validation pending",
+      "assets": {
+        "path": "assets/madzharova/draft/retreat.png",
+        "size": [
+          1776,
+          888
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/retreat.png",
+        "size": [
+          1280,
+          640
+        ]
+      }
+    },
+    "uppercut": {
+      "source": "a_clean_transparent_png_sprite_sheet_a_single_pan.png",
+      "nominalColumns": 8,
+      "nominalRows": 2,
+      "visibleFrames": 16,
+      "status": "individual replacement; frame boundary and gameplay validation pending",
+      "assets": {
+        "path": "assets/madzharova/draft/uppercut.png",
+        "size": [
+          2176,
+          724
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/uppercut.png",
+        "size": [
+          1568,
+          522
+        ]
+      }
+    },
+    "daze": {
+      "source": "a_clean_high_resolution_sprite_sheet_transparent.png",
+      "nominalColumns": 6,
+      "nominalRows": 4,
+      "visibleFrames": 24,
+      "status": "individual replacement; frame boundary and gameplay validation pending",
+      "assets": {
+        "path": "assets/madzharova/draft/daze.png",
+        "size": [
+          2172,
+          724
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/daze.png",
+        "size": [
+          1566,
+          520
+        ]
+      }
+    },
+    "portrait": {
+      "source": "922FE14A-0D4A-4428-ABB7-71F5C0599035.jpeg",
+      "nominalColumns": 1,
+      "nominalRows": 1,
+      "status": "portrait crop; pending runtime registration",
+      "assets": {
+        "path": "assets/madzharova/draft/portrait.png",
+        "size": [
+          512,
+          512
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/portrait.png",
+        "size": [
+          256,
+          256
+        ]
+      }
+    },
+    "special": {
+      "source": "a_clean_transparent_background_sprite_sheet_compos.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "status": "individual generated sheet; frame boundaries and runtime unvalidated",
+      "assets": {
+        "path": "assets/madzharova/draft/special.png",
+        "size": [
+          1774,
+          887
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/special.png",
+        "size": [
+          1328,
+          664
+        ]
+      }
+    },
+    "projectile": {
+      "source": "procedural green molecular orb",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "status": "32 distinct frames; effect only; pending runtime registration",
+      "assets": {
+        "path": "assets/madzharova/draft/projectile.png",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/projectile.png",
+        "size": [
+          1024,
+          512
+        ]
+      }
+    },
+    "execution": {
+      "source": "a_wide_composite_image_with_four_separate_sprite_s.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "visibleFrames": 32,
+      "status": "separate draft from composite; 256px cells resampled from ~110px originals; not registered in combat",
+      "assets": {
+        "path": "assets/madzharova/draft/execution.png",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/execution.png",
+        "size": [
+          1536,
+          768
+        ]
+      }
+    },
+    "fatal_blow": {
+      "source": "a_wide_composite_image_with_four_separate_sprite_s.png",
+      "nominalColumns": 8,
+      "nominalRows": 4,
+      "visibleFrames": 32,
+      "status": "separate draft from composite; 256px cells resampled from ~110px originals; not registered in combat",
+      "assets": {
+        "path": "assets/madzharova/draft/fatal_blow.png",
+        "size": [
+          2048,
+          1024
+        ]
+      },
+      "mobile-assets": {
+        "path": "mobile-assets/madzharova/draft/fatal_blow.png",
+        "size": [
+          1536,
+          768
+        ]
+      }
+    }
+  },
+  "notes": "Original approved sheets staged only. Rise and death need background cleanup; irregular rows and frame overlap must be checked before use."
+}

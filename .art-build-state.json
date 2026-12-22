@@ -1,0 +1,3890 @@
+{
+  "assets/andreeva/block.png": {
+    "hash": "bcc09c87fcc7504ddd2dd01bfbd1415cb59a4e0efc81a9cb449c6f45e895ae47",
+    "quality": 75
+  },
+  "assets/andreeva/crouch.png": {
+    "hash": "306f1d95df7f989200e1768712af301734e363efa3ce2058050f9c1058a3f276",
+    "quality": 75
+  },
+  "assets/andreeva/dash.png": {
+    "hash": "f92ac024e27b88259818827eaabf766deb07f9bff1c536dbb7037f19c5e19bc8",
+    "quality": 75
+  },
+  "assets/andreeva/daze.png": {
+    "hash": "882e99495f9efcd26fa65a5267fff7a921d849528a44694afe24b42978632b68",
+    "quality": 75
+  },
+  "assets/andreeva/death.png": {
+    "hash": "342e8bd6003e2de316d4015c2a0201dd1a861cc507d7dd5e5b8fc2c3155a6c2a",
+    "quality": 75
+  },
+  "assets/andreeva/execution.png": {
+    "hash": "e6423ac76558a14ec9ddb1901cdb7590201a3d6b671b81f55724a9b553efa464",
+    "quality": 75
+  },
+  "assets/andreeva/fall.png": {
+    "hash": "deec147b2bac6c32a4338dd1499430a61f25661b328f553b94fdf04c3ed7bba5",
+    "quality": 75
+  },
+  "assets/andreeva/fatality.png": {
+    "hash": "2609c630752d99ffe64b092374cceee3f2d954df3f6a959a063bf1514a2b1bd9",
+    "quality": 75
+  },
+  "assets/andreeva/grab.png": {
+    "hash": "15c0e7131b56ca18daa76ec7fd7dd366dbbfa1f7be23d1f810c0eed86e6592ac",
+    "quality": 75
+  },
+  "assets/andreeva/heavy.png": {
+    "hash": "c49ac4e2771e3a1a000440f284e0248d59b625edd0573f882741215d1fb873eb",
+    "quality": 75
+  },
+  "assets/andreeva/hit.png": {
+    "hash": "40c09b1b044a2a1d30b413f191a09a77cfbc1a411821f36711f9a1e9f27ce793",
+    "quality": 75
+  },
+  "assets/andreeva/idle.png": {
+    "hash": "7813ef68ac713070e31f66761b109edfa7471d88b5a1556b3ef7ae761359763f",
+    "quality": 75
+  },
+  "assets/andreeva/jump.png": {
+    "hash": "89edcf9db7a108223b56d8517f1b7da88aa5809c9a44d208e8de6c267b939daa",
+    "quality": 75
+  },
+  "assets/andreeva/kick.png": {
+    "hash": "dd4b7c3f9c257902f2808761d4da1ac3ddeb250a7424fbda213989e8635535e6",
+    "quality": 75
+  },
+  "assets/andreeva/light.png": {
+    "hash": "15c0e7131b56ca18daa76ec7fd7dd366dbbfa1f7be23d1f810c0eed86e6592ac",
+    "quality": 75
+  },
+  "assets/andreeva/projectile.png": {
+    "hash": "77913d1163f451e18d9fcd5e2d51d4aebc2088ca550a43a478d48c9bec107915",
+    "quality": 75
+  },
+  "assets/andreeva/retreat.png": {
+    "hash": "a551425818b8b0edd36150fb0a4a32d629e0760f08bffe896edbb1b603eb35eb",
+    "quality": 75
+  },
+  "assets/andreeva/rise.png": {
+    "hash": "dfe51b18e7fa8c3486753ddf29548b6a49cfe5707c0f396a0717591e9040cd4c",
+    "quality": 75
+  },
+  "assets/andreeva/selection.png": {
+    "hash": "8d015a60695f0fc855fcbc6fc019bdb28a61f748c09da4702a25dd4141a68834",
+    "quality": 75
+  },
+  "assets/andreeva/special.png": {
+    "hash": "1789b8ab5694a112ec930242f269e9724dfdb975314b256947fa6e3ea3cfee47",
+    "quality": 75
+  },
+  "assets/andreeva/ultimate.png": {
+    "hash": "22ff69236bad14b2045da202b9fc6c0b9d569c591cd569a7f64459b78edd2d03",
+    "quality": 75
+  },
+  "assets/andreeva/uppercut.png": {
+    "hash": "da8ddbc7036964d66b5889da19cb6e677d18b35b5e4d93e679caf0974e1a0b34",
+    "quality": 75
+  },
+  "assets/andreeva/victory.png": {
+    "hash": "3b46bbf9f90f1da9036fc1a8178e8e3318d737eb54c56fb6e796e6bfde0a56e9",
+    "quality": 75
+  },
+  "assets/andreeva/walk.png": {
+    "hash": "53a5025c9d1556a0a7dd183414a9b93e4fa8090ea626b7c8598c01a446ffc738",
+    "quality": 75
+  },
+  "assets/arenas/casino-motion.png": {
+    "hash": "05beb39bab925682c76f07258160ab290caff5c1972a1ad21457e9b3bbf29fde",
+    "quality": 75
+  },
+  "assets/arenas/casino.png": {
+    "hash": "8028f6edfa30adf53060af57682b6c52163b0ee24639d10b72b7221b9c0a4209",
+    "quality": 75
+  },
+  "assets/arenas/cathedral-motion.png": {
+    "hash": "a14cf115e3855069858754c581bd016903d94c09a8d004567146d7c12f8d95ab",
+    "quality": 75
+  },
+  "assets/arenas/cathedral.png": {
+    "hash": "e27ed7c1beadd240e9e5769e7ed645e8a55259140e5b8f9d5e1e537ce98c0ea9",
+    "quality": 75
+  },
+  "assets/arenas/rain-motion.png": {
+    "hash": "d751ae070ebd58d56e7a900e634bfd776acd81690e3ee1cc3494153c25b1324f",
+    "quality": 75
+  },
+  "assets/arenas/terrace-motion.png": {
+    "hash": "faff1d77a21c33ffdf4051b273fb88511ceea51e8b5e39abd7121242e35555dc",
+    "quality": 75
+  },
+  "assets/arenas/terrace.png": {
+    "hash": "2352ed19dff99ff7f50288e2fbce2a999d466cebed92a76cd49c32a4d148f73e",
+    "quality": 75
+  },
+  "assets/blagovesta/awakening.png": {
+    "hash": "8beb423deced52d9591efdfb256c6bb177ba6892c91b9ec826472a5584b3af32",
+    "quality": 75
+  },
+  "assets/blagovesta/block.png": {
+    "hash": "397327504b6c45a7b0873f6f70088694e4d5054a2748582640af70b8b43d52fc",
+    "quality": 75
+  },
+  "assets/blagovesta/crouch.png": {
+    "hash": "41517eb3cf61a43ada9ab59acb24254834049e546b3a867e2b3e40d5d9ecdc13",
+    "quality": 75
+  },
+  "assets/blagovesta/dash.png": {
+    "hash": "dd5baced34f5929dc132ca998a3d4067e33503fa0ca9bda0c21e4e6bea53ee6a",
+    "quality": 75
+  },
+  "assets/blagovesta/daze.png": {
+    "hash": "46d71f747b35418afbdbb713d7347ffacae6e231155bc51e4abf8e999b59a30e",
+    "quality": 75
+  },
+  "assets/blagovesta/death.png": {
+    "hash": "0d5a11289c505de40ad5274c8fad46fef6c87f51d10ff002c5406b7ae7662fde",
+    "quality": 75
+  },
+  "assets/blagovesta/execution.png": {
+    "hash": "beaf9ab6d04af3eb31bb1464cb0344c6b5399947906d3afb6af78685b9f1168d",
+    "quality": 75
+  },
+  "assets/blagovesta/fall.png": {
+    "hash": "3ada5451b33c36e4175fcf9ed47f188fc787575d92ce05f22b943d068e33031f",
+    "quality": 75
+  },
+  "assets/blagovesta/fatality.png": {
+    "hash": "9131dd0f5203fe3974c978d8d23ab1fd05db224b076033be868ccd036a921cee",
+    "quality": 75
+  },
+  "assets/blagovesta/full-body.png": {
+    "hash": "1f154bdd833ef7a4357348283311135be08637ffbc93a823b1a4af84de51de83",
+    "quality": 75
+  },
+  "assets/blagovesta/grab.png": {
+    "hash": "b9e890ee57f385c60cf48869ce05429a8695a81f96df086c024b21896dddb0ae",
+    "quality": 75
+  },
+  "assets/blagovesta/heavy.png": {
+    "hash": "3a8445f8d603f4c01abe4fdede686b2b07551ad9c0a05ceeb18d0eb2c5517a8e",
+    "quality": 75
+  },
+  "assets/blagovesta/hit.png": {
+    "hash": "6208ca2f75a9173304fa296e9921c35496abfd465e1a5632ab9bb86d9c203a6e",
+    "quality": 75
+  },
+  "assets/blagovesta/idle.png": {
+    "hash": "93356916b16d90159874beb9c7cf74fa8d5c4de392d8c1fe68ff2fc36b3157e5",
+    "quality": 75
+  },
+  "assets/blagovesta/jump.png": {
+    "hash": "57bca152fe6618e04d5244c999b6666be546edf89836f8e7a3f13be05475af8a",
+    "quality": 75
+  },
+  "assets/blagovesta/kick.png": {
+    "hash": "f15c0f82546480d634ae67ca78cd28338d224469c05da498f55796ea80fa3a2b",
+    "quality": 75
+  },
+  "assets/blagovesta/lastbreath.png": {
+    "hash": "74af33e7f3cb475a6312604b58a1abc97144f5df760eff26600ca9547419f8a0",
+    "quality": 75
+  },
+  "assets/blagovesta/light.png": {
+    "hash": "d1b62bcae5892563efa764e56822220215399419fd1eb51a3caff9ca4086e135",
+    "quality": 75
+  },
+  "assets/blagovesta/retreat.png": {
+    "hash": "9aff1b6919332e3e4d8002926c159f0efed5dd0b6405b37fe24d8aa05a983563",
+    "quality": 75
+  },
+  "assets/blagovesta/rise.png": {
+    "hash": "f6c0f56be27be355cbd16e37386baecb56a6cc43cb8c24fd36d82ea6d44e8ff6",
+    "quality": 75
+  },
+  "assets/blagovesta/selection.png": {
+    "hash": "93356916b16d90159874beb9c7cf74fa8d5c4de392d8c1fe68ff2fc36b3157e5",
+    "quality": 75
+  },
+  "assets/blagovesta/special.png": {
+    "hash": "e44e5b161c7960279dfcbc986b8ddfd60fc076efb27b8c00d1a271a1bb5c9084",
+    "quality": 75
+  },
+  "assets/blagovesta/ultimate.png": {
+    "hash": "822bd1c8f56b9558fe5f4a5c13fd0e9c3196c31cc8ffe8a81016c97c2f44f0a9",
+    "quality": 75
+  },
+  "assets/blagovesta/victory.png": {
+    "hash": "9fc3a34dbbdcf680dbb7740fc973544982ff92a6e08430411392e76a5ed8fb44",
+    "quality": 75
+  },
+  "assets/blagovesta/walk.png": {
+    "hash": "f5325100c050838159db24807f484ab36d061974aa87a9f11054e34e5e5fdee8",
+    "quality": 75
+  },
+  "assets/daniel/block.png": {
+    "hash": "9046edcd95f1afa4f437f56c2fd46e64f674785326a409e7cbcf0ee73b30d8dd",
+    "quality": 75
+  },
+  "assets/daniel/crouch.png": {
+    "hash": "e2b556aeb3d166814f4487e25df6d5cd68cb46359b02079a95460f12fbfb7249",
+    "quality": 75
+  },
+  "assets/daniel/dash.png": {
+    "hash": "9eeb2e12ddb3b9c48e0dea5e8a9c5a848987034a7c5a3948fcf5bf8e5bbd644c",
+    "quality": 75
+  },
+  "assets/daniel/daze.png": {
+    "hash": "0ee2b12013872dfa600531a7ad5e70b8841ecebd884f0ff98290cc3aa87321cd",
+    "quality": 75
+  },
+  "assets/daniel/death.png": {
+    "hash": "b3f9656470a983743b1c78f2ea157cc9bb6684b1c81efd82d839a77c85431053",
+    "quality": 75
+  },
+  "assets/daniel/execution.png": {
+    "hash": "61ee593728ab6c16b042fae6725d0ddc85a1594cb2db25c710f2635e6bdbebc8",
+    "quality": 75
+  },
+  "assets/daniel/fall.png": {
+    "hash": "5ec77c711ae7b526325cd751137d49c08f89135d144be1ca0f552c7c9dca4c6e",
+    "quality": 75
+  },
+  "assets/daniel/fatal_blow.png": {
+    "hash": "61ee593728ab6c16b042fae6725d0ddc85a1594cb2db25c710f2635e6bdbebc8",
+    "quality": 75
+  },
+  "assets/daniel/heavy.png": {
+    "hash": "5983b915ad751191de5aaaa1e7ec4444ff519cafbd06308e75bdefa3ed167be1",
+    "quality": 75
+  },
+  "assets/daniel/hit.png": {
+    "hash": "3200be7b79ecae11bd76eaf2682b9a8e08e1aba0e91e2b1118c0b9e27022cfe7",
+    "quality": 75
+  },
+  "assets/daniel/idle.png": {
+    "hash": "c032ee0230dafcd6659e79649229854044930216b0892fbfcb3cb3bc1d941b36",
+    "quality": 75
+  },
+  "assets/daniel/jump.png": {
+    "hash": "588688f8ba951bb8b70f46610bcc20d4b5d93303935f88483b842504ad7d4907",
+    "quality": 75
+  },
+  "assets/daniel/kick.png": {
+    "hash": "40f5f240c71c460de077780021edc61ea03dba6806573d2e1fa71e091e506cb0",
+    "quality": 75
+  },
+  "assets/daniel/light.png": {
+    "hash": "767c37a2a1a7a441c22f3adfd30609601a0273d2b9e0ad4706fb50af59096969",
+    "quality": 75
+  },
+  "assets/daniel/retreat.png": {
+    "hash": "6866900400a1683b917806906504eab9890cee0c198f2cc236bcc124fe5b824c",
+    "quality": 75
+  },
+  "assets/daniel/rise.png": {
+    "hash": "03ee37d9c83dfc6c43a97c55a4e77a84f5ced9255c1c78d2d4e22d4ec7160af9",
+    "quality": 75
+  },
+  "assets/daniel/selection.png": {
+    "hash": "ecd207cd5b9db7bf5ba9c90f08078aecc9f3f02143b51062a95dc5bfc1cad59e",
+    "quality": 75
+  },
+  "assets/daniel/special.png": {
+    "hash": "46acb7152014d7b033b31c5c19cd89c0bf21e2ed973245c0031e14c5a0f8e2cb",
+    "quality": 75
+  },
+  "assets/daniel/ultimate.png": {
+    "hash": "045b032a2e8aeb4dd33180b877678e0b133d09d5eb16dbf3496ce9ad4fb92a8f",
+    "quality": 75
+  },
+  "assets/daniel/uppercut.png": {
+    "hash": "826b7d24ecff8bce5c13020b688ab5e611caca71a43d9e352f7e2367548d1ad1",
+    "quality": 75
+  },
+  "assets/daniel/victory.png": {
+    "hash": "a92fe65447a9365973a3e7bf25523d9783bcd48abd634c6fc5480389d3451fa6",
+    "quality": 75
+  },
+  "assets/daniel/walk.png": {
+    "hash": "0ca49f3176063c313c39d637f6cf4c831589a289f73255b0d7fccfcb5092dac5",
+    "quality": 75
+  },
+  "assets/elitsa/block.png": {
+    "hash": "290db15429dd649aafe03860c72812cd5e58eed8b67740dbb73b5198eafe919d",
+    "quality": 75
+  },
+  "assets/elitsa/character.png": {
+    "hash": "e8b1183dcb45bc64189de35b73c4de682d63aeb9cf6b8284ca021ee8e68344e8",
+    "quality": 75
+  },
+  "assets/elitsa/crouch.png": {
+    "hash": "efe98a003e484e4b71b1fcd4885da641fc8b16562432e5e339b2b9b6e67f30e1",
+    "quality": 75
+  },
+  "assets/elitsa/death.png": {
+    "hash": "1ac7f7d6e6bc5d1308f95121bd9b1390b5235f37c6770bd2f9080ad8e79a8791",
+    "quality": 75
+  },
+  "assets/elitsa/fall.png": {
+    "hash": "4b3b89edd001624b7f61cc02efc91a99be201233993db184354e0260cfa4eefd",
+    "quality": 75
+  },
+  "assets/elitsa/fatal_blow.png": {
+    "hash": "3e74b5a540ed96922e893af03747e8944682af3a27b994313999251ca80fa191",
+    "quality": 75
+  },
+  "assets/elitsa/heavy_attack.png": {
+    "hash": "bf986f561a8b274814586ace1dcf19663f9751edecd175c8a0d12f878fa9c68f",
+    "quality": 75
+  },
+  "assets/elitsa/hit.png": {
+    "hash": "218b156160db6b50409619b94a25e57ea6fa1fe23c42e7ae8a0f3f182c94d257",
+    "quality": 75
+  },
+  "assets/elitsa/idle.png": {
+    "hash": "0855631b3738f2bbee8fcfccb39b271953da99cdaeba7ca741b6438223416571",
+    "quality": 75
+  },
+  "assets/elitsa/jump.png": {
+    "hash": "24d0839c9cc3a6abb23748a086db5d5397a72154be3f20ad02b15cad10419e69",
+    "quality": 75
+  },
+  "assets/elitsa/jump_attack.png": {
+    "hash": "cf2095630aee56da08e8ef76adbb01d06ab69df5f3d881b38e9e03ad701bc2ab",
+    "quality": 75
+  },
+  "assets/elitsa/kick.png": {
+    "hash": "65482131b99f590c5945e1c4b37aa2aeda58d702cbea000505e2a150a466b09f",
+    "quality": 75
+  },
+  "assets/elitsa/light_attack.png": {
+    "hash": "8167faea7c1d7cf2299559dc82778aac303a1353a250f3c0383c179a8d1e35d8",
+    "quality": 75
+  },
+  "assets/elitsa/low_attack.png": {
+    "hash": "792f7c9102605e78ba101bcbb15e49dc498fcf6c3d68a367039615c66e2cb08c",
+    "quality": 75
+  },
+  "assets/elitsa/poison_impact.png": {
+    "hash": "30c145f8a76367881e9bc67ae4eb1b93f1b2ed9eeebe8a156bf7d503066dc213",
+    "quality": 75
+  },
+  "assets/elitsa/projectile.png": {
+    "hash": "7e1af12621524bb4af29e2c361e07c1d465c0bb06f8b639046c31aa3fa2df7e9",
+    "quality": 75
+  },
+  "assets/elitsa/retreat.png": {
+    "hash": "713ece110c6b22608d4db0a1172a38528d4903ef0dcb9b600c3b6623f66a9493",
+    "quality": 75
+  },
+  "assets/elitsa/rise.png": {
+    "hash": "b9211dc0b82431f66be68de73c2d4f599ac95f01edc3238ea65d0d79a0c92672",
+    "quality": 75
+  },
+  "assets/elitsa/selection.png": {
+    "hash": "3e1bfd4656da0306a49a540c9a8fe470778199fbf914685bf2019326e1ea4ee6",
+    "quality": 75
+  },
+  "assets/elitsa/selection_portrait.png": {
+    "hash": "90e1183e807114ed05d4454ef16bfbcb0f3eef3aca48eeae753d181ab2e3964b",
+    "quality": 75
+  },
+  "assets/elitsa/throw.png": {
+    "hash": "b501c1315371584e517a7187eb42d46ed9c08fcc31d1f5b7717a4371b5c3ac81",
+    "quality": 75
+  },
+  "assets/elitsa/uppercut.png": {
+    "hash": "a42eef4182a805e8b30ba95361575faca5821e52ea5d600ce185dc9205e66f71",
+    "quality": 75
+  },
+  "assets/elitsa/victory.png": {
+    "hash": "b68d0e9771fcfe8abd8a851aa186f638fcffecb43dc68020667384e5c1bb2717",
+    "quality": 75
+  },
+  "assets/elitsa/walk.png": {
+    "hash": "bfd06da688b4779700ca96b654dde37c8b4eb1693eccd19b1bdfcc231537c348",
+    "quality": 75
+  },
+  "assets/environment/banner-blue.png": {
+    "hash": "6d87c0b7ae4450973231a9fd7708429213c584b7d84b9a1268bd1606f26e5a4d",
+    "quality": 75
+  },
+  "assets/environment/banner-red.png": {
+    "hash": "c281d132da6f30bb98f9cfb615afefb45ac03a1c7d1b70a30542ec7957b18ad3",
+    "quality": 75
+  },
+  "assets/environment/banner-violet.png": {
+    "hash": "6184630cc82817de07746ca83f004fbb39c530a7bbedefb2e42eb9b2eff7ebeb",
+    "quality": 75
+  },
+  "assets/environment/flame-blue.png": {
+    "hash": "a122ca04dcab390f7e252dba307ec592c3a98d4b46bb4e0f3494fcab28b7d563",
+    "quality": 75
+  },
+  "assets/environment/flame-gold.png": {
+    "hash": "12652d74cc129cf4c5c95c630c046203acf0cf01e55ca6966a24119b4bf88e56",
+    "quality": 75
+  },
+  "assets/environment/flame-violet.png": {
+    "hash": "6489318e8dbf54eac0ac5300e332c6f6dfdc1998eb1b1649317f75dea78786fd",
+    "quality": 75
+  },
+  "assets/environment/lobby-motion.png": {
+    "hash": "d0168e862e56766156ffc493767cf2738221c1febe902925652b7127d59a83d8",
+    "quality": 75
+  },
+  "assets/evelina/air.png": {
+    "hash": "7f2a8736812a2417ca3fab18d722b054766f2455179c8ee374043f3288625ba8",
+    "quality": 75
+  },
+  "assets/evelina/block.png": {
+    "hash": "bc370794b02ffaf08eb69e24cd56eb618b967c35836db965a324855ef3587a84",
+    "quality": 75
+  },
+  "assets/evelina/crouch.png": {
+    "hash": "9f28ede553e2ac28fda45f0738061e8be70c33d5abd9dbd8c019489e8050e2c9",
+    "quality": 75
+  },
+  "assets/evelina/dash.png": {
+    "hash": "438d973df985db1f85eeeb8605e023b16595374dfba9fb0d551c6b8aba02ff58",
+    "quality": 75
+  },
+  "assets/evelina/daze.png": {
+    "hash": "e3b18f05d0135ea761c843d2bfeeffbb7cc93ba6fbae9138715bc170b3269892",
+    "quality": 75
+  },
+  "assets/evelina/death.png": {
+    "hash": "32bfad858a5e4491dc1d6b88372a3deca1fd9c724b0ab0660db9c04cbead3a87",
+    "quality": 75
+  },
+  "assets/evelina/execution.png": {
+    "hash": "4e4b0333c8d8c14c72218662572b98b2a9a3d9615e3f03a9a80bd538e85f22df",
+    "quality": 75
+  },
+  "assets/evelina/fall.png": {
+    "hash": "2334c6c803faab825aea5a2b1c541e5e1b08844fca0ef4c1e8234d33a63c86a7",
+    "quality": 75
+  },
+  "assets/evelina/fatal_blow.png": {
+    "hash": "4e4b0333c8d8c14c72218662572b98b2a9a3d9615e3f03a9a80bd538e85f22df",
+    "quality": 75
+  },
+  "assets/evelina/heavy.png": {
+    "hash": "4e1ba6dbfaf71c1feb33cce31964bf1cd702b2702931393022e0125fa9e4587d",
+    "quality": 75
+  },
+  "assets/evelina/hit.png": {
+    "hash": "1630e66cb18c9e4a81a66887f32301686fbf0ddb9abd5f80d0b1c122cccc61e4",
+    "quality": 75
+  },
+  "assets/evelina/idle.png": {
+    "hash": "769d5bc21d2b7a285374b0a16acff24e72def73e9cbfde683dc67d37c88791fe",
+    "quality": 75
+  },
+  "assets/evelina/jump.png": {
+    "hash": "50fdb75402fc9938f452b4ca2d59451f7f76f0d6542199df7ec628a84293331b",
+    "quality": 75
+  },
+  "assets/evelina/kick.png": {
+    "hash": "b3dc31845d1d5f916f6ac4b76db7f5ccb58d8dcc873a1d49ed857f3748bc7d0f",
+    "quality": 75
+  },
+  "assets/evelina/light.png": {
+    "hash": "fc96d34036a48f919badb6e08c171f12fd7a6d3919d0bbeec23cbfc13ae5edd1",
+    "quality": 75
+  },
+  "assets/evelina/low.png": {
+    "hash": "12382a04c78a2ae70c3b828e53c33ecc9cb15d17f70d0dc176542e01da4e67c2",
+    "quality": 75
+  },
+  "assets/evelina/retreat.png": {
+    "hash": "711162c555448a7d87effcc960ccaee5ca41d9a78d6412354d29e37ebfac8846",
+    "quality": 75
+  },
+  "assets/evelina/rise.png": {
+    "hash": "5f1800f40109f648deaf837c61e2432de7b77086bafdd015888100eecb2d27af",
+    "quality": 75
+  },
+  "assets/evelina/selection.png": {
+    "hash": "ddab21bf8f4829023943bfdc3b265f12d4ee0426c979bc8b747c60ae9ebf0d2d",
+    "quality": 75
+  },
+  "assets/evelina/special.png": {
+    "hash": "30430e0f41f4da220498f7f5533f57350fb36c17633a9af5d47cd75c6f1b06e3",
+    "quality": 75
+  },
+  "assets/evelina/ultimate.png": {
+    "hash": "4e4b0333c8d8c14c72218662572b98b2a9a3d9615e3f03a9a80bd538e85f22df",
+    "quality": 75
+  },
+  "assets/evelina/uppercut.png": {
+    "hash": "d186874de7230a323a82cdaa69af592008d0038a0221da09bf911656601c428a",
+    "quality": 75
+  },
+  "assets/evelina/victory.png": {
+    "hash": "06abf3c37e8fc843c7a4b166fccdf24c0e99a0747d98540008ed6cbd5b0116d2",
+    "quality": 75
+  },
+  "assets/evelina/walk.png": {
+    "hash": "d7205994357326a4c1a18e3fd2dc99cec01b253b2fa74a4863e8562be52674c7",
+    "quality": 75
+  },
+  "assets/evelina/walk_back.png": {
+    "hash": "9dc8a2565320bbc1a704a159586feb453bb0c50a05fb1e05c8ea94ad380abcd3",
+    "quality": 75
+  },
+  "assets/georgi/air.png": {
+    "hash": "a40142c9c0c11685653d44e6992176892761a03936ee4fb48cbfbdafc9b656f2",
+    "quality": 75
+  },
+  "assets/georgi/block.png": {
+    "hash": "ce06147c1a357166f2a89155831392c563575890d6bc3911b87c3ed6e9f9d3c7",
+    "quality": 75
+  },
+  "assets/georgi/crouch.png": {
+    "hash": "0d6db84978641986697e0e96d68546107d3026ac32c0776fbf1e5e9800622381",
+    "quality": 75
+  },
+  "assets/georgi/dash.png": {
+    "hash": "9e33f8bf055fb25e1cbef8ba434dcf535abbbb13e6d75d6634f71ad473d65d67",
+    "quality": 75
+  },
+  "assets/georgi/daze.png": {
+    "hash": "259dcdadfab761cc14777c267fe3af5e0868f0485915e3e07d6ca11862ed979c",
+    "quality": 75
+  },
+  "assets/georgi/death.png": {
+    "hash": "ca03474f9924e461d955970e4d7e203feaeabd37b7c4ba04eb1a8cebd4568427",
+    "quality": 75
+  },
+  "assets/georgi/execution.png": {
+    "hash": "400d7ca7a5f8738c4d3920a94aa20da389458ef8e05f25aa1882d5b3194c48f7",
+    "quality": 75
+  },
+  "assets/georgi/fall.png": {
+    "hash": "d054c073540ed8a5f182e384b2aada32f5de02e5e8444a0d9b97365e3940657d",
+    "quality": 75
+  },
+  "assets/georgi/fatal_blow.png": {
+    "hash": "2fc9973cbfc1f3d13c7726d048738eb76f785654a0faa50fa369762360452188",
+    "quality": 75
+  },
+  "assets/georgi/heavy.png": {
+    "hash": "90c0a0ff7f5ce55a234b3829011e17ed790deda9370c910d7adf5121b529d990",
+    "quality": 75
+  },
+  "assets/georgi/hit.png": {
+    "hash": "5393b97a70efd43656388c4b864cac03b96b093403e8c458c01e77b74028af28",
+    "quality": 75
+  },
+  "assets/georgi/idle.png": {
+    "hash": "3230fc9180c4e61ca3969f126b02deb31464d75b141077dde13a6382e3bd9b6d",
+    "quality": 75
+  },
+  "assets/georgi/jump.png": {
+    "hash": "ed5e21df9979718189b02639b85ff53e7d01019f4213e109e903f006b6ed10f7",
+    "quality": 75
+  },
+  "assets/georgi/kick.png": {
+    "hash": "529d667faf3032a8bf685ca919542ecf40da456f4068141bf8877d41460faead",
+    "quality": 75
+  },
+  "assets/georgi/light.png": {
+    "hash": "6a3872eebad4f274d78e798c8821e0aacb2e3288b4e9f01b9ed858a8de969df2",
+    "quality": 75
+  },
+  "assets/georgi/low.png": {
+    "hash": "425d09de5fc5a5d43cf1a738140a22cff5b4279cf17dad89067a65ef771920af",
+    "quality": 75
+  },
+  "assets/georgi/retreat.png": {
+    "hash": "21cbd2f616b9adb01667633a03af3555bc0aa7e7db19d5409feaaf563b0b8fc9",
+    "quality": 75
+  },
+  "assets/georgi/rise.png": {
+    "hash": "5b5e3b4b3eb8e8161986cbd677204848ea65247a8473d6d99c5bee3ddbd35d3a",
+    "quality": 75
+  },
+  "assets/georgi/selection.png": {
+    "hash": "6db97f77c070d10d5635b36432ec05d081be491e160212399e0a45ca7fd2d29c",
+    "quality": 75
+  },
+  "assets/georgi/special.png": {
+    "hash": "99f70309a4b1b264138e1a6955aadcda74eb985ca2871a6164dd84330f12cfd3",
+    "quality": 75
+  },
+  "assets/georgi/ultimate.png": {
+    "hash": "cdef0716c9bbc3263ca78b02c09cc7f13182545692fd40e329ad11ffa0772e85",
+    "quality": 75
+  },
+  "assets/georgi/uppercut.png": {
+    "hash": "4ba9b0323f8a4af43337b7f38569b22195f33786c4b9f078c86edade5aad4215",
+    "quality": 75
+  },
+  "assets/georgi/victory.png": {
+    "hash": "ec4b086bd97bbcfdeb84ceb199d2046d468b05e76465b6d8ad599fde01c24db0",
+    "quality": 75
+  },
+  "assets/georgi/walk.png": {
+    "hash": "0fdd8b625991cbbfb60f26179e5dc40f1b40e3db01123dab09dc8e1f40e4c941",
+    "quality": 75
+  },
+  "assets/georgi/walk_back.png": {
+    "hash": "36b115c735af355ab67c6a0c46e3f5fbeef3c61020104ad237a30d52bc14e5b7",
+    "quality": 75
+  },
+  "assets/hristian/air.png": {
+    "hash": "f5f1dedaccae336b35193e48faa29650d17bc58c1fa000fecda4060c95bfd2d6",
+    "quality": 75
+  },
+  "assets/hristian/block.png": {
+    "hash": "1a8301e583dadfe0b732f5467f8c19ee5eab2ccd6be4658ebacbdfc245ce550e",
+    "quality": 75
+  },
+  "assets/hristian/crouch.png": {
+    "hash": "276e700b486640611b24e09d8e565c86400ccfd9d278a7fbe467ea4ced084828",
+    "quality": 75
+  },
+  "assets/hristian/dash.png": {
+    "hash": "fc6e31ba96adf7241dfd12a8ce6e1c0a06b43fbf76b86b6964428dc28778d5a7",
+    "quality": 75
+  },
+  "assets/hristian/daze.png": {
+    "hash": "2927243ef7143ac3cbd16389fcf2f9192c90b274a58047b0d83e54893c93fb2e",
+    "quality": 75
+  },
+  "assets/hristian/death.png": {
+    "hash": "85314e0a2d3ed48dce447f7fb6e4936377ca9b5eb92608fdb9ffc9910aab13ec",
+    "quality": 75
+  },
+  "assets/hristian/execution.png": {
+    "hash": "19f57010951c83b5574756ed541dd60157e87924feeda46f3ec08f3ca36bafbd",
+    "quality": 75
+  },
+  "assets/hristian/fall.png": {
+    "hash": "af681fbf823b41da05df6a6bd2afbf154190780158eb380f12fa802eaf446b17",
+    "quality": 75
+  },
+  "assets/hristian/fatal_blow.png": {
+    "hash": "226676fbfc2c5b8179605c91fe4fff29fc6636e377ccaee93e6bfcae119d9efa",
+    "quality": 75
+  },
+  "assets/hristian/heavy.png": {
+    "hash": "9ef7c9d6675d21a52efc2521733287c6ea9a623f5cf603f6113a85492da12f8e",
+    "quality": 75
+  },
+  "assets/hristian/hit.png": {
+    "hash": "880697a806df442a5a3462968a9f21ea7163c854836e11f40fe84cc54fb981d1",
+    "quality": 75
+  },
+  "assets/hristian/idle.png": {
+    "hash": "8fb126d749edda4acd2ac073ab2bbbe948e85b0382773ccec73d0d072e913439",
+    "quality": 75
+  },
+  "assets/hristian/jump.png": {
+    "hash": "7a4098ce6409b165412d4ec1d51e643fab565814636def9b4d7966988132b835",
+    "quality": 75
+  },
+  "assets/hristian/kick.png": {
+    "hash": "7b425484357b63bbbe886d5d3583fec08358e02c9b106481b4ec2cfc2554dcd0",
+    "quality": 75
+  },
+  "assets/hristian/light.png": {
+    "hash": "18b8f01a4156def8cf76916884338e2ad3b71037d8d8949b14c0eb8465d5fbc0",
+    "quality": 75
+  },
+  "assets/hristian/low.png": {
+    "hash": "7b425484357b63bbbe886d5d3583fec08358e02c9b106481b4ec2cfc2554dcd0",
+    "quality": 75
+  },
+  "assets/hristian/retreat.png": {
+    "hash": "7901ef70eb1939907616765e2697eeb9857bc60d969d8fdc97ca7ac0291c11bc",
+    "quality": 75
+  },
+  "assets/hristian/rise.png": {
+    "hash": "d08c5b2e22932fc4bc9a4cc1a971664353d37bee7dc826b19c9adc1047173f5a",
+    "quality": 75
+  },
+  "assets/hristian/selection.png": {
+    "hash": "1fa4f9b14c69f6e6a13d62deaaf49690e1f1dd3fa7548c402876f5c03c8301c0",
+    "quality": 75
+  },
+  "assets/hristian/special.png": {
+    "hash": "6ad1499dacabf77c52ec4029a0fcada47cf33a909bb1b94257f8cec3bbaa5fa8",
+    "quality": 75
+  },
+  "assets/hristian/ultimate.png": {
+    "hash": "226676fbfc2c5b8179605c91fe4fff29fc6636e377ccaee93e6bfcae119d9efa",
+    "quality": 75
+  },
+  "assets/hristian/uppercut.png": {
+    "hash": "c527fab3e8884355cfdb094d78f6fe2d0e3bfc719e0dc4d75cf6bb7e332a0f8d",
+    "quality": 75
+  },
+  "assets/hristian/victory.png": {
+    "hash": "77365cb92740e7e2174cbe1769ee2726abc7953eaa370a4a056844afbe0c6222",
+    "quality": 75
+  },
+  "assets/hristian/walk.png": {
+    "hash": "2b24bc0bd12b4ad54f6fa877943e5e2d0fb63a36469dddd9a8dcaf82f46544bd",
+    "quality": 75
+  },
+  "assets/hristian/walk_back.png": {
+    "hash": "e4efbe53785bbffa85dae83af83df6789906e434162ccb8f967b966a3f1d5476",
+    "quality": 75
+  },
+  "assets/ina/block.png": {
+    "hash": "99dedb10dd8a2c2e918a7d4c6cc333b284de88a5433b404c8407844bf58b19bf",
+    "quality": 75
+  },
+  "assets/ina/character.png": {
+    "hash": "37b8826d911af7682dde1b36432484f5b34da6a5802d071334cf18648fb2e949",
+    "quality": 75
+  },
+  "assets/ina/crouch.png": {
+    "hash": "253734e4de01557a2e826978d16b212c6e899a35197d9a96b47c1d2c575f8f12",
+    "quality": 75
+  },
+  "assets/ina/death.png": {
+    "hash": "28390f9041e864e2cb0e9ac4b24c9aef1b9935ce65e5ced4d04e817f24807b0a",
+    "quality": 75
+  },
+  "assets/ina/fall.png": {
+    "hash": "c23389d8f9aab20f7b8443a645de90c8358afcd97b3718d788d20a39a55a6ef0",
+    "quality": 75
+  },
+  "assets/ina/fatal_blow.png": {
+    "hash": "bc27bad1b209ac9e92d202a523a7e98fda24043d9009546053b72b8b6b143086",
+    "quality": 75
+  },
+  "assets/ina/heavy_attack.png": {
+    "hash": "c6ff5211ddc1a8d03b2ffc58174a72de7194e323cb77ef372c28abee8cee0e40",
+    "quality": 75
+  },
+  "assets/ina/hit.png": {
+    "hash": "9db49d57a479d472bbda4571d074143afde66f49e04837c2d4f43ac021526cc7",
+    "quality": 75
+  },
+  "assets/ina/idle.png": {
+    "hash": "efecb031b1d1cd15a25b2e0cf9e2280ec581f75113c190989b50e13d61884a00",
+    "quality": 75
+  },
+  "assets/ina/jump.png": {
+    "hash": "e52a6a1a61a5eeaf43125b6b86f94b921793b2ec03bd22cd5f680821caf7ab8c",
+    "quality": 75
+  },
+  "assets/ina/jump_attack.png": {
+    "hash": "1c94a3f6fe4b3d9f0f5ae8579b52750c3669e047454fa0cb0f93ccfde0d42737",
+    "quality": 75
+  },
+  "assets/ina/kick.png": {
+    "hash": "8dd1bff99e3e04cc1ab8318a7ec25b252e092d40a2ed4804a13c4d2b2e5ba1b2",
+    "quality": 75
+  },
+  "assets/ina/light_attack.png": {
+    "hash": "8417708576ec4f44f27fbaf7730daf2650559f59f02e8a524387de9c2e367ba4",
+    "quality": 75
+  },
+  "assets/ina/low_attack.png": {
+    "hash": "089e6529257b766eb3099385cea93499c52ab05eb71b6b7138f634f794c2167d",
+    "quality": 75
+  },
+  "assets/ina/projectile.png": {
+    "hash": "f67dd98fa91487884a8d4aa2995d01765910c7499414ce1d4d560149cefa7fdb",
+    "quality": 75
+  },
+  "assets/ina/retreat.png": {
+    "hash": "b8922f3e4cd26e8479a13bd58cbbf944dabacf4bbfc98bd3855e2725b2faca60",
+    "quality": 75
+  },
+  "assets/ina/rise.png": {
+    "hash": "4cd499f5f04996bfe78529cfa8454d45b4f7dfecdc559dadaeff412fd551c99b",
+    "quality": 75
+  },
+  "assets/ina/selection.png": {
+    "hash": "f14ef15b8172d58ba9ad31b18202c603c70b49fff21a590ada7a2bcb7f4edaaa",
+    "quality": 75
+  },
+  "assets/ina/selection_portrait.png": {
+    "hash": "faaa58ac612a3030274737fc87599e8d4ba8dc37c061af2bdeddfc8e63843452",
+    "quality": 75
+  },
+  "assets/ina/throw.png": {
+    "hash": "089c028414f6c4798d0eff68d5aeeb439cce1bd863ae5a0b91de6ed3938df9d9",
+    "quality": 75
+  },
+  "assets/ina/uppercut.png": {
+    "hash": "ceb33ac179cc0ecd7006d4a30fe00daf9cd09d1325090e1b5faa8342164d0c93",
+    "quality": 75
+  },
+  "assets/ina/victory.png": {
+    "hash": "a7d09c3862e58b5b4a8ad0f52edd6973656afadde9ee456330c9de116c94a67c",
+    "quality": 75
+  },
+  "assets/ina/walk.png": {
+    "hash": "a085cb81dd732c85e8f6cdacdd04befa913121c0b8512e53b715c41f4aceeaec",
+    "quality": 75
+  },
+  "assets/ina/walkback.png": {
+    "hash": "d969c82bf0a5072f6ae334e90ef6e894e7c7692f5bfcbd9e4ab7edeb57c986c2",
+    "quality": 75
+  },
+  "assets/ivan/awakening.png": {
+    "hash": "fa2d2a0144a96b4674b74dd5d62d102badd077583fbe6b3f3b5e5ffcf6a5afbb",
+    "quality": 75
+  },
+  "assets/ivan/block.png": {
+    "hash": "eb8c973c8d26b525942549e39ea80b6d47cb970697f04e987bd07d3d80fa0c37",
+    "quality": 75
+  },
+  "assets/ivan/crouch.png": {
+    "hash": "9dacf2a68627605e53575dfd6a97a9801e20b1c0ff17bb83a4e44a7bb70a10ba",
+    "quality": 75
+  },
+  "assets/ivan/dash.png": {
+    "hash": "a2320e04931418562c4a15f815c2d26dcfee70204b864d93c228d7d4f5a97d67",
+    "quality": 75
+  },
+  "assets/ivan/daze.png": {
+    "hash": "c8c8aa8ad13c58856ad318b951bb1026dea79ddb34a3df29c09e017a9678e793",
+    "quality": 75
+  },
+  "assets/ivan/death-left.png": {
+    "hash": "556801daaa0141fcb33b535fa27c72358c76fd8a7b4d2d78d26a74b521601c25",
+    "quality": 75
+  },
+  "assets/ivan/death.png": {
+    "hash": "d9c5a92611d785fdb1bb237460f75386e8e60f1b495f065583b5b180b87a934d",
+    "quality": 75
+  },
+  "assets/ivan/execution.png": {
+    "hash": "036a1705f72afe9b1cbdac591a538563c8f804c9984cc3ef6a059e9ebaea3e5e",
+    "quality": 75
+  },
+  "assets/ivan/fall.png": {
+    "hash": "1a7db1652650b407c0594c06ee1ea1a3cfcdfa8732c2a882b13343f7dd4b9147",
+    "quality": 75
+  },
+  "assets/ivan/fatality.png": {
+    "hash": "d163f76f0338da4994142e24024bf9f1c86784d08d920734d1325acbfe0e40cc",
+    "quality": 75
+  },
+  "assets/ivan/full-body.png": {
+    "hash": "7103392fda15438c23e0b488b0e9e261f9ef8d0490cb98b574e75b1cb3781ccd",
+    "quality": 75
+  },
+  "assets/ivan/grab.png": {
+    "hash": "3fc521aff70a2f840bfbdca49059b76cb21f422fed5ea58e86d3ef2982a9e9a9",
+    "quality": 75
+  },
+  "assets/ivan/heavy.png": {
+    "hash": "687a50344a439193d1582e605fc75c10c1404a44f283632c4c74a04a6430ad65",
+    "quality": 75
+  },
+  "assets/ivan/hit.png": {
+    "hash": "60010a5a19d1b9c0d93c316e4faa0795fda8c23fb2fffdf900174b3748e684cd",
+    "quality": 75
+  },
+  "assets/ivan/idle.png": {
+    "hash": "c59bc2b9bfaa48e67e89468552bb514fff2361128d252d4241142dd9d7b859d5",
+    "quality": 75
+  },
+  "assets/ivan/jump.png": {
+    "hash": "9453e653901f559c1f215bb999098570cbaaf682a3c2e98dce3fb45f01f197c4",
+    "quality": 75
+  },
+  "assets/ivan/kick.png": {
+    "hash": "b3d55d366aa4df01e9bbc411ec4bc509886da2196db70bfde708c00a379fb7bc",
+    "quality": 75
+  },
+  "assets/ivan/lastbreath.png": {
+    "hash": "b9bcae5d547fa901a7f969cddc72de4e42a8b07d9b5bed16eea06e796d0ecd1a",
+    "quality": 75
+  },
+  "assets/ivan/light.png": {
+    "hash": "d576df351170bfa3efd09d9bb0f2b6619ce1da5ccd29a1f212529dc3851cc613",
+    "quality": 75
+  },
+  "assets/ivan/retreat.png": {
+    "hash": "1a78b8339eb9ca0445f42f4335d549626fea87ae4cf4652b2715efcde1b8e511",
+    "quality": 75
+  },
+  "assets/ivan/rise.png": {
+    "hash": "b7b3a857f02f1806f3ef6e3b8b873c131bd4217b558e02898c3b4f841cc34b84",
+    "quality": 75
+  },
+  "assets/ivan/selection.png": {
+    "hash": "c59bc2b9bfaa48e67e89468552bb514fff2361128d252d4241142dd9d7b859d5",
+    "quality": 75
+  },
+  "assets/ivan/special.png": {
+    "hash": "75f884edba75fc35b5b4c0cfeec9bfff0adae0078a194725dfe2deda37ca5213",
+    "quality": 75
+  },
+  "assets/ivan/ultimate.png": {
+    "hash": "b513ed2aa03edbcdc1d315aa8571968dca6a7997238504698f2c1a02f8afdb89",
+    "quality": 75
+  },
+  "assets/ivan/victory.png": {
+    "hash": "81c23b00a4f22bb9ff5ae7c38839563cd0d360029dd7633a7b372292d569fc53",
+    "quality": 75
+  },
+  "assets/ivan/walk.png": {
+    "hash": "d68583e7523f1b572eb0dda6a057e155f7cfcad3acf3d66eebc294b562a69dba",
+    "quality": 75
+  },
+  "assets/ivana/air.png": {
+    "hash": "1bd02d7d0bca6770f415317c156b8c5c7d71b79334cdfd4b38df5b9fa69ff89a",
+    "quality": 75
+  },
+  "assets/ivana/block.png": {
+    "hash": "5be9e6e767971326f200be27f5a72e2a420c227073110976940e1936febb9a4d",
+    "quality": 75
+  },
+  "assets/ivana/crouch.png": {
+    "hash": "9a50c2a5694c674f51551e193098122d8554431ba76c7c78649f0c1386f436bd",
+    "quality": 75
+  },
+  "assets/ivana/dash.png": {
+    "hash": "3fc90836b1014a608747fc7341c1983d049d6c2da320283649a31368d3318192",
+    "quality": 75
+  },
+  "assets/ivana/daze.png": {
+    "hash": "29feaf83a64ef375acb86457524a998da652debef86eb0124c8ecb1b156175af",
+    "quality": 75
+  },
+  "assets/ivana/death.png": {
+    "hash": "bd125b86a46d24301f878bac1858f89c59b58a9524bd5a21524f874181772cda",
+    "quality": 75
+  },
+  "assets/ivana/execution.png": {
+    "hash": "a809e47f88298786cbf6940c823419c2db419b8ddcb4c3ec4bea7d4447749ee3",
+    "quality": 75
+  },
+  "assets/ivana/fall.png": {
+    "hash": "ce2883d0de9de21c05291e1aa3531ebdf16c6bd01707a2c059b8a603367d22a1",
+    "quality": 75
+  },
+  "assets/ivana/fatal_blow.png": {
+    "hash": "a809e47f88298786cbf6940c823419c2db419b8ddcb4c3ec4bea7d4447749ee3",
+    "quality": 75
+  },
+  "assets/ivana/heavy.png": {
+    "hash": "2e12b72ef8eb87620a25e521b73b4dbe9033ee0e7dfa584faeb1de593603685f",
+    "quality": 75
+  },
+  "assets/ivana/hit.png": {
+    "hash": "0005aaad46484500c893db0679924b5972876ff0a0a320b2b2259be9478a7687",
+    "quality": 75
+  },
+  "assets/ivana/idle.png": {
+    "hash": "29deb02ae15424982f4ddde53cd06c8ef810d13b8225d87306b593bcec4f71a0",
+    "quality": 75
+  },
+  "assets/ivana/jump.png": {
+    "hash": "6a861848be6de8cc690dd5bffec379ea97c5cab3c43d58865797b04e51fbf7ce",
+    "quality": 75
+  },
+  "assets/ivana/kick.png": {
+    "hash": "68333de3ebd658b31f8e5126056680bb9458e068f397499c14c898d42ac1bbd7",
+    "quality": 75
+  },
+  "assets/ivana/light.png": {
+    "hash": "9c8e813e8022851377a518b94cc4a76cb7a99b148724f1155f47fa977efedb49",
+    "quality": 75
+  },
+  "assets/ivana/low.png": {
+    "hash": "f0b3c0353c5ea7852f9fac7890d37c5e0d0deef7141383467490f82330fcba6c",
+    "quality": 75
+  },
+  "assets/ivana/retreat.png": {
+    "hash": "9ea93ddf8bac6d6c5f7b0349c33bbc3025a0372980acdfb4477ce994451058f7",
+    "quality": 75
+  },
+  "assets/ivana/rise.png": {
+    "hash": "84b478ce7db8efa613e5806829af58c4d51235bfffadacc12cfdd171dbf337f1",
+    "quality": 75
+  },
+  "assets/ivana/selection.png": {
+    "hash": "c1344e921e133929b60109b8a40d327e09aa9770267e6feb7801cce1a35a6119",
+    "quality": 75
+  },
+  "assets/ivana/special.png": {
+    "hash": "c36a200f1625eba65e4d7d2464faa0840bb20c5411c14f7d975af050a0c7d8ad",
+    "quality": 75
+  },
+  "assets/ivana/ultimate.png": {
+    "hash": "a809e47f88298786cbf6940c823419c2db419b8ddcb4c3ec4bea7d4447749ee3",
+    "quality": 75
+  },
+  "assets/ivana/uppercut.png": {
+    "hash": "5aa06a3b3b1dc99aeb1efe2509e680a3e1b6e08597006a083a197400b735fb1c",
+    "quality": 75
+  },
+  "assets/ivana/victory.png": {
+    "hash": "385c8eb45972ec1de553469bd7acda0e744108598deeecac21f74f959980c08d",
+    "quality": 75
+  },
+  "assets/ivana/walk.png": {
+    "hash": "91d805022d691d5f7dcee92e3835bd181cc01c01097ea10a2316452200236c98",
+    "quality": 75
+  },
+  "assets/ivana/walk_back.png": {
+    "hash": "91d805022d691d5f7dcee92e3835bd181cc01c01097ea10a2316452200236c98",
+    "quality": 75
+  },
+  "assets/kalina/block.png": {
+    "hash": "9b908ed56a8184d249fbb76978d255d3ff05f8c7468b0f89dc99a63ef3a4dd32",
+    "quality": 75
+  },
+  "assets/kalina/character.png": {
+    "hash": "c388b88028cda34418ad73e5586ed7971dbaa3652bc3c178d2ad2f6d00d905eb",
+    "quality": 75
+  },
+  "assets/kalina/crouch.png": {
+    "hash": "82c55e35cabe455b90b2198bce8b5f7b852163500c646228c9bff1b236ab5d28",
+    "quality": 75
+  },
+  "assets/kalina/dash.png": {
+    "hash": "431dd2511013a3ad6cd96f4a444b97022d64c80cedb45288721f2560700a7551",
+    "quality": 75
+  },
+  "assets/kalina/death.png": {
+    "hash": "ab8826830914ea31df7b140346ade4a5cb94ddf1e9e46d9301d5ddf6021ac241",
+    "quality": 75
+  },
+  "assets/kalina/fall.png": {
+    "hash": "c857b88a39491fbbe82c2123edd187bbb6ba357c6e8c9de088ab6cb34af3c185",
+    "quality": 75
+  },
+  "assets/kalina/fatal_blow.png": {
+    "hash": "1f2cb7c336825b35643381fddd41259617193295149390bc307e114ab99a6cf1",
+    "quality": 75
+  },
+  "assets/kalina/heavy_attack.png": {
+    "hash": "afc2502bc19b76e55e53e85e0058fd2aac0d8992a0292f3f206bb82f05f25b1f",
+    "quality": 75
+  },
+  "assets/kalina/hit.png": {
+    "hash": "b4c462155336b69cd87a001d34ee586280c2c4725f5b6013ee886c9c974aa040",
+    "quality": 75
+  },
+  "assets/kalina/idle.png": {
+    "hash": "b9943260a84d1e929b2cbb99c027b4e1db5562ab428d38f75ca4ef1ef6893b8e",
+    "quality": 75
+  },
+  "assets/kalina/jump.png": {
+    "hash": "095009e284cfd451682ae8a40a27ba8591a39b0a432af452b6e2461fb92ac3fd",
+    "quality": 75
+  },
+  "assets/kalina/jump_attack.png": {
+    "hash": "431dd2511013a3ad6cd96f4a444b97022d64c80cedb45288721f2560700a7551",
+    "quality": 75
+  },
+  "assets/kalina/kick.png": {
+    "hash": "9de1579594c3c096f32a0c00ab2d3b614247a3914db85b8a7a1735c885b9ec24",
+    "quality": 75
+  },
+  "assets/kalina/light_attack.png": {
+    "hash": "3aad5119137a46b6399fbb702906ac5e8ec605a7a542ab95b4866bf06a515f83",
+    "quality": 75
+  },
+  "assets/kalina/low_attack.png": {
+    "hash": "09dd8799d218a7b43956655f31f33ac9ca2f0f3cf3fb686382462e4eb76be551",
+    "quality": 75
+  },
+  "assets/kalina/projectile.png": {
+    "hash": "def6e2cc375fcbf62e90d228cbdf5ad188fe5c93bcc466da30b2111a98974ba3",
+    "quality": 75
+  },
+  "assets/kalina/retreat.png": {
+    "hash": "0e38e00ce057261dfe0c256484d20e976244d7e634b1c9d81f6c9df972126133",
+    "quality": 75
+  },
+  "assets/kalina/retreat_ghost.png": {
+    "hash": "8d9f9f955d06a0ced71a88f3dfd734c0a4100feb93d5daa397db5e747b18f8ce",
+    "quality": 75
+  },
+  "assets/kalina/retreat_light.png": {
+    "hash": "0aa5b610dab99333f399df5b7623be0ff9aba95831d5144d403f17295df83510",
+    "quality": 75
+  },
+  "assets/kalina/retreat_merge.png": {
+    "hash": "1675b68f7ee5d900b527704827382aa5978ae2c51b455fa827434bb5b77824b8",
+    "quality": 75
+  },
+  "assets/kalina/rise.png": {
+    "hash": "5f0a16c2a4155638dd52daa08e7d9d6c006aa6863c14da50b7046ee9b1dd3393",
+    "quality": 75
+  },
+  "assets/kalina/selection.png": {
+    "hash": "48602bca991de53776a8f6ba8d84bd050e1aebb1baa8b2e67ca600ef39714392",
+    "quality": 75
+  },
+  "assets/kalina/selection_portrait.png": {
+    "hash": "11067cb5b4ecbd72bfcef91bd94cd4332b485736895b6e71f5008569eed7fa04",
+    "quality": 75
+  },
+  "assets/kalina/throw.png": {
+    "hash": "d35dfe5396777045e9577b69e6c9db49ff4d94b57b24c021f52c6f71ba1d3f55",
+    "quality": 75
+  },
+  "assets/kalina/ultimate.png": {
+    "hash": "afc2502bc19b76e55e53e85e0058fd2aac0d8992a0292f3f206bb82f05f25b1f",
+    "quality": 75
+  },
+  "assets/kalina/uppercut.png": {
+    "hash": "daa33c71b4c22967035ec1fcfc4a2c6bbb0c3584a77f8222fc0b97dbee04904a",
+    "quality": 75
+  },
+  "assets/kalina/victory.png": {
+    "hash": "0272cad45826ef5bdbbe900000790d9e05ba12a06e16a8aa383835d314877e8b",
+    "quality": 75
+  },
+  "assets/kalina/walk.png": {
+    "hash": "976e8ed63662bfd6cee088f1d6d4f780c59404195b93d729c7b30d98579f4cd6",
+    "quality": 75
+  },
+  "assets/kalina/walkback.png": {
+    "hash": "67eb8ac1853685c626fdd3f1ba8777b444af3e284c6ba4f05998a81c1645237c",
+    "quality": 75
+  },
+  "assets/kristina/block.png": {
+    "hash": "3a1cb9cba743766a37e5cef25a5ec3f26ed6be7a77961f65ccffdbb5f88c94bf",
+    "quality": 75
+  },
+  "assets/kristina/character.png": {
+    "hash": "60d4ba82b8625bd510c6401ed4f9c163b29351f76467096dfaed21e83d8a2a94",
+    "quality": 75
+  },
+  "assets/kristina/crouch.png": {
+    "hash": "f6ba8df511ace27bd154906b6d95fedeb5e028b26e0640ff021f7b2fd1dd82ed",
+    "quality": 75
+  },
+  "assets/kristina/dash.png": {
+    "hash": "3a76591297a86f6e9bb526923b602bd21a7a36fc6b42c97e93acc35170da09f3",
+    "quality": 75
+  },
+  "assets/kristina/death.png": {
+    "hash": "44d8ab7e1d84c5db599586195b38405c19ec6914398d05b462cfc8a6d135946d",
+    "quality": 75
+  },
+  "assets/kristina/fall.png": {
+    "hash": "2c38a1a7f85ac44683f605e025f8027d388931580209b765cb59eb474c4be898",
+    "quality": 75
+  },
+  "assets/kristina/fatal_blow.png": {
+    "hash": "14b4dc270731e245b35ffd6ae6173f9ddda910ed143ffbe372f2ff2ed8f6ebdd",
+    "quality": 75
+  },
+  "assets/kristina/heavy_attack.png": {
+    "hash": "1fd999f4ae3c43c98a9dcd0e269e9511154c84bd5a2198833735658ce37eb60c",
+    "quality": 75
+  },
+  "assets/kristina/hit.png": {
+    "hash": "c1268abaac4638fda0f2042859aa4a032ec12a0f6fc7fb04e103867658f68436",
+    "quality": 75
+  },
+  "assets/kristina/idle.png": {
+    "hash": "39028b4dd22814b5ef87e75badb7c7336a2173704b5af3828ede20dac93b69a6",
+    "quality": 75
+  },
+  "assets/kristina/jump.png": {
+    "hash": "220e579fddd89997f3feded85321b4baf3c5abc834581f90fc9fce1e06a03500",
+    "quality": 75
+  },
+  "assets/kristina/jump_attack.png": {
+    "hash": "6b875333ef551416bc01905741801c6654d91e19b7cd316eee0a2d1129a423bf",
+    "quality": 75
+  },
+  "assets/kristina/kick.png": {
+    "hash": "475e8c858925e5054513feaab5f6bd1d3c0dca1986713ffb84e6f6ea6dffd40e",
+    "quality": 75
+  },
+  "assets/kristina/light_attack.png": {
+    "hash": "c0b6396d9c5fb4f847b5408ad8c2624f20418733a43124fc1b7f1109272a10bc",
+    "quality": 75
+  },
+  "assets/kristina/low_attack.png": {
+    "hash": "fa63d46ece35e337414c27980f47028e5e087746ba0506e0582f9b8403041f6c",
+    "quality": 75
+  },
+  "assets/kristina/projectile.png": {
+    "hash": "afed65a4ca58ba099dd8a9ce6fd31cc0d90df6736f2a368da06c769ae23fb561",
+    "quality": 75
+  },
+  "assets/kristina/retreat.png": {
+    "hash": "41d78f04e0bf1a62db97fbe261dc801905c04e6d2dbb884c63361e1137494535",
+    "quality": 75
+  },
+  "assets/kristina/rise.png": {
+    "hash": "900ca8fd9bb54aee0a3989c986f7750ce6e12492522ab3bcbb5e19dade2d28ee",
+    "quality": 75
+  },
+  "assets/kristina/selection.png": {
+    "hash": "1c235b8122c6f0d4378963a606ab934cc8d520d7f8fa4eda7dbecb04ee3afab6",
+    "quality": 75
+  },
+  "assets/kristina/selection_portrait.png": {
+    "hash": "8b801414dc8e1b731be309691cdefff48fd3d5f54f7ce6f67ef7de86e066a87f",
+    "quality": 75
+  },
+  "assets/kristina/throw.png": {
+    "hash": "101807f1eb74069679706052bbd590208b2077875e12084697b1073ce67a2aee",
+    "quality": 75
+  },
+  "assets/kristina/uppercut.png": {
+    "hash": "ddb1760994821c0c2fbeaf3dd16e223773558d61bcfac21701e0b8116dfceaaf",
+    "quality": 75
+  },
+  "assets/kristina/victory.png": {
+    "hash": "217758f59d5f3210b899f16c4e783f8b3ebe0133a855c88514dddf905c6da317",
+    "quality": 75
+  },
+  "assets/kristina/walk.png": {
+    "hash": "3a76591297a86f6e9bb526923b602bd21a7a36fc6b42c97e93acc35170da09f3",
+    "quality": 75
+  },
+  "assets/kristina/walkback.png": {
+    "hash": "3a76591297a86f6e9bb526923b602bd21a7a36fc6b42c97e93acc35170da09f3",
+    "quality": 75
+  },
+  "assets/madzharova/block.png": {
+    "hash": "88a3bca1466c9d0c5336e54e54987c562f6b1e7943adca4a57b274c0c3500e6d",
+    "quality": 75
+  },
+  "assets/madzharova/crouch.png": {
+    "hash": "5659e39b452ea5d1670e0ef727db3f19cf10b4f015bb5a8ebfdf1cb30cc22159",
+    "quality": 75
+  },
+  "assets/madzharova/dash.png": {
+    "hash": "f33cea9a9d30d0b1fc6cf878af97e72bd9233c0dd9620b99f5eea484d6217656",
+    "quality": 75
+  },
+  "assets/madzharova/daze.png": {
+    "hash": "b9c9b0b945516c2899a2a601dcfd6e9a3b615a04b7412b08ea006bc14a8dffab",
+    "quality": 75
+  },
+  "assets/madzharova/death.png": {
+    "hash": "dba1e156b155b4b8b18ff5a9daaabb18f091732104d0ef4a4aa9357340d9eb2c",
+    "quality": 75
+  },
+  "assets/madzharova/draft/block.png": {
+    "hash": "742d233d24e3e01e0c945252cfebc3e96b38dbfbe5812c2315c69433301663b9",
+    "quality": 75
+  },
+  "assets/madzharova/draft/crouch.png": {
+    "hash": "5b9b11959204da9e6b234ea87564d71a0afde0f64b6dfc024e75ffc07b7eb6f1",
+    "quality": 75
+  },
+  "assets/madzharova/draft/dash.png": {
+    "hash": "a31aa322c2e02d8c645938a4efbe348014ee509e4c6f73e9f6963efa4a54df58",
+    "quality": 75
+  },
+  "assets/madzharova/draft/daze.png": {
+    "hash": "7d87ff1593a9d6a77e4393a4ef969141d05c7ad21acfd349c585f7a19ac6aaa8",
+    "quality": 75
+  },
+  "assets/madzharova/draft/death.png": {
+    "hash": "06b6079230aae7a00a68af65aa5304afaa0c2bfda5d577748a3207249f6860e4",
+    "quality": 75
+  },
+  "assets/madzharova/draft/execution.png": {
+    "hash": "f5fd7e0bb18cfd98703e5aa57b1d502770e8a8aaf63bd5f253a371858952ccdd",
+    "quality": 75
+  },
+  "assets/madzharova/draft/fall.png": {
+    "hash": "ffe37f03fad73cfcf54c33e433eafc9ccb63e532b43674da8aa0fca01b8b8751",
+    "quality": 75
+  },
+  "assets/madzharova/draft/fatal_blow.png": {
+    "hash": "04137e4ffb64da58a1b017c4507095a2796634df51e7a603f0cdc06524b25ec5",
+    "quality": 75
+  },
+  "assets/madzharova/draft/heavy.png": {
+    "hash": "140f7c05ce1733b5f584bdd268b7337ee2b625bdd35a2b018d67224e2ef82cee",
+    "quality": 75
+  },
+  "assets/madzharova/draft/hit.png": {
+    "hash": "945f50b87dd35724db0729dd826dcbe608fdea9cd4145ef91a6dd30bc6e4de9f",
+    "quality": 75
+  },
+  "assets/madzharova/draft/idle.png": {
+    "hash": "be42c200f7b0884e8229429d212f39079204281f28f41e00a8262bf45d63d3af",
+    "quality": 75
+  },
+  "assets/madzharova/draft/jump.png": {
+    "hash": "652c77b64a72aaeacd53cda9c8582c0a69915fa0103c87ba176b4fe3c78f3cd1",
+    "quality": 75
+  },
+  "assets/madzharova/draft/kick.png": {
+    "hash": "5bbaebda94cc2c7cfcf0df0c3e00294866aaca4a92e2caca6ebd35a0e0d75b4a",
+    "quality": 75
+  },
+  "assets/madzharova/draft/light.png": {
+    "hash": "67b026401fc21ffc7de45da31a09eb01bdbc48d6a962314f98f5ae9200dcabe3",
+    "quality": 75
+  },
+  "assets/madzharova/draft/portrait.png": {
+    "hash": "164b72e8cb62c28dafb87dc50e1bed577c590f06c0c61d273ab000778d2a0e3a",
+    "quality": 75
+  },
+  "assets/madzharova/draft/projectile.png": {
+    "hash": "b41ab66472081e3b0a92d6b835e406c6a5d0f8c77a7d5eb38f173cbabd7a1e94",
+    "quality": 75
+  },
+  "assets/madzharova/draft/retreat.png": {
+    "hash": "3f54f8611790f1de4c1156ad21e0222ff69be5e757c31e169db7d7bcd70bc417",
+    "quality": 75
+  },
+  "assets/madzharova/draft/rise.png": {
+    "hash": "7dd20426e5d9b211fe581e5981bca0d4e557d4172f84d99a3301073a642575d6",
+    "quality": 75
+  },
+  "assets/madzharova/draft/selection.png": {
+    "hash": "ab093e10814d15212308e5eb76cea565851748ea6efef5831be9ad2bc093642c",
+    "quality": 75
+  },
+  "assets/madzharova/draft/special.png": {
+    "hash": "8b9af7c0647595ed1d064cfd467f220d2ed71dc294b8c491f44a9d17d59071ff",
+    "quality": 75
+  },
+  "assets/madzharova/draft/uppercut.png": {
+    "hash": "ac4da25e51b2a580064b5ef8794c8ff4d63d0d74d84361fd40260499d5c134fa",
+    "quality": 75
+  },
+  "assets/madzharova/draft/victory.png": {
+    "hash": "40c6593b72fe905eb5bcee0423c66d6aec99f45e216305c985f996616b5ea310",
+    "quality": 75
+  },
+  "assets/madzharova/draft/walk.png": {
+    "hash": "a5e27087ab7003c3593640e74421e6fa0141c18136be98781003fadb2081def1",
+    "quality": 75
+  },
+  "assets/madzharova/execution.png": {
+    "hash": "46cb673a7452e2e72517f5654325eb8ed573ea5a6c82ece448dec972d0776368",
+    "quality": 75
+  },
+  "assets/madzharova/fall.png": {
+    "hash": "611579a70fc11f8ffe03684cb1c37e8853ba5ecbed1a70e833e8d41b65f66efc",
+    "quality": 75
+  },
+  "assets/madzharova/fatal_blow.png": {
+    "hash": "81415dc7a0b0d8d95fc0be1817c81bc01266f9bbe5cf6956b90ff42f5beaff1b",
+    "quality": 75
+  },
+  "assets/madzharova/heavy.png": {
+    "hash": "136c45e7d657a169d9ae43896a97d4791db46e32e428bf0a4d43962d5b659597",
+    "quality": 75
+  },
+  "assets/madzharova/hit.png": {
+    "hash": "07f90e5631bde5826bc3f45b70491d76a01d36f145491d34fa2f645ebbc546f9",
+    "quality": 75
+  },
+  "assets/madzharova/idle.png": {
+    "hash": "f784e59544350b78b8519e465fbb61ddf8bf3b9c84be4475af71b49b5378c149",
+    "quality": 75
+  },
+  "assets/madzharova/jump.png": {
+    "hash": "16bd57a13317505a27faed68c8e46c52b170db7c602a2de9fae3906b3cb7e14e",
+    "quality": 75
+  },
+  "assets/madzharova/kick.png": {
+    "hash": "dfaa3ea1abf31a46e7331c6e1b04cad8b4ebd2d39fe05931e0108a350f021438",
+    "quality": 75
+  },
+  "assets/madzharova/light.png": {
+    "hash": "dcf48c41c61d10b1eb935b183bdec956f1d5e5920c2eab4c777347fd017d8dc9",
+    "quality": 75
+  },
+  "assets/madzharova/retreat.png": {
+    "hash": "5f34fc9d284eaeed95ee32df1a020b5705dcecf446ec945848d20f8421db90e8",
+    "quality": 75
+  },
+  "assets/madzharova/rise.png": {
+    "hash": "19a80c8e85b6030b05e253f9b0e6c7a092d4e5b6e33356e00b5116f94e2c52ea",
+    "quality": 75
+  },
+  "assets/madzharova/selection.png": {
+    "hash": "b44cbe8df1f2ac8580f21e30bad7d5c6ec49cbafb15e239497635705ac90cd12",
+    "quality": 75
+  },
+  "assets/madzharova/special.png": {
+    "hash": "37595904500dd2d92a083311e94b4cdc39c01f6135c4e8ddd7c83d6e46b40f60",
+    "quality": 75
+  },
+  "assets/madzharova/uppercut.png": {
+    "hash": "fa03dae2db5253e48d01718e340b9c4d123e38ee2cca4da7cef88f8d90ba95b1",
+    "quality": 75
+  },
+  "assets/madzharova/victory.png": {
+    "hash": "2688a65a8c507e79dbc3676c0cc728b31ab9923dbb145abea40038bad00f3e62",
+    "quality": 75
+  },
+  "assets/madzharova/walk.png": {
+    "hash": "dce8d135dedb473d24004445a1b13e96d75a02a03ea155edac32f7be1179ce31",
+    "quality": 75
+  },
+  "assets/marinela/block.png": {
+    "hash": "64e030b85ced4deb83f18c13d147ef0ef3836dede43ca75b32850e5cfc6e149e",
+    "quality": 75
+  },
+  "assets/marinela/crouch.png": {
+    "hash": "056067f1d95154184f216201938beee4d8d1b27a78d4dc2f25ce88fb4736bcf5",
+    "quality": 75
+  },
+  "assets/marinela/dash.png": {
+    "hash": "c796e0b87941371d8a0a6fa0e5ead83fbc0b0ab843d8671de465520611bf963e",
+    "quality": 75
+  },
+  "assets/marinela/death.png": {
+    "hash": "ce23863a855c7415b3b8fd42be97e397b87795b991af22bcfad345d3a6db0dca",
+    "quality": 75
+  },
+  "assets/marinela/fall.png": {
+    "hash": "76057f55e887dc04918f4a7cb53344e4851c87922af68d531cc8e50a1d7b3fc3",
+    "quality": 75
+  },
+  "assets/marinela/fatal_blow.png": {
+    "hash": "40cf6a8d9dcf890201983960700befac7673e5331ea5e6153be904066f986044",
+    "quality": 75
+  },
+  "assets/marinela/heavy_attack.png": {
+    "hash": "eb4a83b533c2404a4d2325678db11e654aa44aae9aa9e84e2bb4d286b9722856",
+    "quality": 75
+  },
+  "assets/marinela/hit.png": {
+    "hash": "4f2ff78934738258add61706ed1cf6918d4d0d9ab27e2c5aa35a548ed394ff41",
+    "quality": 75
+  },
+  "assets/marinela/idle.png": {
+    "hash": "4f115c2b87c29aea5d53d7964d3d11398621f8029448e9239d248f033b879b41",
+    "quality": 75
+  },
+  "assets/marinela/jump.png": {
+    "hash": "16b123d12ef58f577ec64ed50f1ecd5252c6b3d71c7f9712a6638d56bd97001c",
+    "quality": 75
+  },
+  "assets/marinela/jump_attack.png": {
+    "hash": "73a292dd5c9023be7f46aee3d3bc41f17bd01aa48b53e29ba857febb11978911",
+    "quality": 75
+  },
+  "assets/marinela/kick.png": {
+    "hash": "d5492b7b6147d2c2802b444707aee47dbea54c60f6e912b52cbb4cb21554f777",
+    "quality": 75
+  },
+  "assets/marinela/light_attack.png": {
+    "hash": "135ef79ec90c6fbf5e8449442d8f935467885ec4f7468406beb3ab028686df72",
+    "quality": 75
+  },
+  "assets/marinela/low_attack.png": {
+    "hash": "7d4038f53e07414f8780a33464ef1e616b3da8acc8b615b578ec21097726b033",
+    "quality": 75
+  },
+  "assets/marinela/projectile.png": {
+    "hash": "cdbca92745379d865daa7cff7a2f79771134c57ede4b69d078a6f66796fe7f53",
+    "quality": 75
+  },
+  "assets/marinela/retreat.png": {
+    "hash": "0e896371e5b4c89dac6eee945d99c26839d888cb706e82de01abeed04ed240d0",
+    "quality": 75
+  },
+  "assets/marinela/rise.png": {
+    "hash": "ab18d6b8209d196d6d2ac71220664b093920e3acddc77fe59e3a0d465fc8bdb2",
+    "quality": 75
+  },
+  "assets/marinela/selection.png": {
+    "hash": "d611c1122ca0e75f3bca4df27389fee0db77e14494690733cdfdbed9ef3a5c1d",
+    "quality": 75
+  },
+  "assets/marinela/selection_portrait.png": {
+    "hash": "b4d81ff4ac1c35fd5f8bbb5cf8634daabc58e72e25617c6a4bbe49c396cce28a",
+    "quality": 75
+  },
+  "assets/marinela/throw.png": {
+    "hash": "7d5b94ddf4e1d6457fa8b14cda201fcbb91da4612336b243e3d5869bb6d938db",
+    "quality": 75
+  },
+  "assets/marinela/uppercut.png": {
+    "hash": "15d1181ac860e2beaf415c44579695e6b18b5515900bd3ce5ce163e73f6cb753",
+    "quality": 75
+  },
+  "assets/marinela/victory.png": {
+    "hash": "aecebc77730c9123580cd5f8d8e5d23b1a6aaa7b30650d36e2575636f9b344e1",
+    "quality": 75
+  },
+  "assets/marinela/walk.png": {
+    "hash": "598dfc2087c3fc3aefcd74d16dac13156222ce69838600a9eb9a8ec1668002b7",
+    "quality": 75
+  },
+  "assets/menu/class-kombat-logo.png": {
+    "hash": "f285e5087b087fd1606e2e7912152ef8efd6295c394b4c0695998b43c4740ffb",
+    "quality": 75
+  },
+  "assets/mihaela/block.png": {
+    "hash": "a68bc5692996a33111e14fa6133a5cc976da6b2a8e45eb1e424ee73de3510de8",
+    "quality": 75
+  },
+  "assets/mihaela/character.png": {
+    "hash": "3743257fcabb272eca0198efa0d898b573e9e34b0dfcc9b508b785c3ac29abb4",
+    "quality": 75
+  },
+  "assets/mihaela/crouch.png": {
+    "hash": "c02f12fc46977325bf0391e067efcca050287c9820ecc5c1bd5c0c09720962b7",
+    "quality": 75
+  },
+  "assets/mihaela/dash.png": {
+    "hash": "7ccede3ba186ae8fc78c755fb1ffe32d945c54791027a4af1a317aee238a1681",
+    "quality": 75
+  },
+  "assets/mihaela/death.png": {
+    "hash": "1856bc4aef378ca191ff0695e9061554babd5dc773671e50fcfcccfe72296b9a",
+    "quality": 75
+  },
+  "assets/mihaela/fall.png": {
+    "hash": "9b331bdd5fdbbf2f4fc05dcbbd9386b458aade127a7dfbca0d28df36611390e5",
+    "quality": 75
+  },
+  "assets/mihaela/fatal_blow.png": {
+    "hash": "79e3706a4f2be18689867dd6eb90577a270b180b17c4355173c740bc8f56473e",
+    "quality": 75
+  },
+  "assets/mihaela/heavy_attack.png": {
+    "hash": "8cef3a2878c9bbee09c7b76c2e80b38a3da4816ed8ba95a9acb2dd09e3957d70",
+    "quality": 75
+  },
+  "assets/mihaela/hit.png": {
+    "hash": "90f0838efff21193592ba80d4f6809822aadb00c9f07bafbdb3b8f898a063ed6",
+    "quality": 75
+  },
+  "assets/mihaela/idle.png": {
+    "hash": "2d812590cbdc22ba66e0e32677cd77c5b691c082d037fd9f678f2698b59dadfd",
+    "quality": 75
+  },
+  "assets/mihaela/jump.png": {
+    "hash": "94fa122885c4d4c005bcafe870e10c75e5e8a3f7cfb16e8c048f2f9fd053927d",
+    "quality": 75
+  },
+  "assets/mihaela/jump_attack.png": {
+    "hash": "638671d2d6b0253781bfb23b0d15dc8dcadb1cf90d43254dd7f70e4297f33cf3",
+    "quality": 75
+  },
+  "assets/mihaela/kick.png": {
+    "hash": "6ee79546b7c1ce37e38c019af5601832bd14584116d8fb7b9b11a2ab0a78e968",
+    "quality": 75
+  },
+  "assets/mihaela/light_attack.png": {
+    "hash": "a4a2ba6340af1798d14642c3850123f6892951bff1a49272406d987c057944dc",
+    "quality": 75
+  },
+  "assets/mihaela/low_attack.png": {
+    "hash": "2020ce95971d82cf7f10286364f3fa66ac903ad4f24885feedffe0d8914693ab",
+    "quality": 75
+  },
+  "assets/mihaela/projectile.png": {
+    "hash": "d4cb963324a32dbbff2d924eb632f0770145cde71c73c55b0f73749fcef022ac",
+    "quality": 75
+  },
+  "assets/mihaela/retreat.png": {
+    "hash": "1e7950529e8b2ebbbc477fd57f7296085696fadc0e71a1beef9e74e34be67b65",
+    "quality": 75
+  },
+  "assets/mihaela/rise.png": {
+    "hash": "ff95814c291306f715883f1607b5a10b41c03afe418cb230b9aa7cf53cb2c055",
+    "quality": 75
+  },
+  "assets/mihaela/selection.png": {
+    "hash": "3e6e5fb46d4ea9e0f35a4a2b6a2f323536d0dcbe19331848dd6d5de43eb7ce6b",
+    "quality": 75
+  },
+  "assets/mihaela/selection_portrait.png": {
+    "hash": "0c45f687e331e707536199411f14d6bd1b204d03f8cdb0fb2525f14b30bad140",
+    "quality": 75
+  },
+  "assets/mihaela/throw.png": {
+    "hash": "5b5bbf74fb945ade6f914ae64c4fa7650de1da4d4a814bf39905025eb4942026",
+    "quality": 75
+  },
+  "assets/mihaela/uppercut.png": {
+    "hash": "855c23ffcf10df5da39269635196ecb090cfd1ba502a1ab6386799a94740362d",
+    "quality": 75
+  },
+  "assets/mihaela/victory.png": {
+    "hash": "81c337b561c24bf131777c8f36dfded5cca2b82ad16806a47edf3e1a090ee158",
+    "quality": 75
+  },
+  "assets/mihaela/walk.png": {
+    "hash": "a14f9b7fc7323714c54044f7601952dee2fd5cf3ffb5fa411a89edc5b088695a",
+    "quality": 75
+  },
+  "assets/mihaela/walkback.png": {
+    "hash": "289893c9749e593ed9896eb973471b89dc81faf5112f67d80e3ece29feb909c4",
+    "quality": 75
+  },
+  "assets/peicheva/block.png": {
+    "hash": "1a5b388c50c37a9cf49212581e65014340a10610bfcbc9aebe4671aa7ae7869f",
+    "quality": 75
+  },
+  "assets/peicheva/character.png": {
+    "hash": "ce59df34c5380d6fab47bf95a671ad9eb91f07a6a9b072ad64f2e9e475819226",
+    "quality": 75
+  },
+  "assets/peicheva/crouch.png": {
+    "hash": "363a04b5a436bf111b8af597c5aa4455a3e300f0b42d139a37156ef127c751c4",
+    "quality": 75
+  },
+  "assets/peicheva/dash.png": {
+    "hash": "bfb30ea4fc2bbb3782737310e6f532189f6cd481ec12451026f7d2212f1f6ef0",
+    "quality": 75
+  },
+  "assets/peicheva/death.png": {
+    "hash": "09765406156c60d9d3f8a5d11da5b6eca18698fc44c4f579bc125e972c70eef4",
+    "quality": 75
+  },
+  "assets/peicheva/fall.png": {
+    "hash": "97b3b8910da696d015141645ac9e00e6bcbf0bdfafd922bd3a7edb39150d3639",
+    "quality": 75
+  },
+  "assets/peicheva/fatal_blow.png": {
+    "hash": "49a7ae331d400c643e31ae9f47583d52fc83456f5bab90150b52edbf5104f814",
+    "quality": 75
+  },
+  "assets/peicheva/heavy_attack.png": {
+    "hash": "29524c8a1b93714ce385986118a7c3558bac03e7517c122907bb0d6328b8f7f7",
+    "quality": 75
+  },
+  "assets/peicheva/hit.png": {
+    "hash": "e78faecb5a651fe78e4f88a16ca14213017cfd9347b7298de27e4b05fe20378d",
+    "quality": 75
+  },
+  "assets/peicheva/idle.png": {
+    "hash": "e94ffa6e98cafbb2e87fd011b02fc6e3aa73ddcec339e6c75077d20b8e850f85",
+    "quality": 75
+  },
+  "assets/peicheva/jump.png": {
+    "hash": "1bcec68b1848e91b13047561d0a9aeb15f5b5de2e3281c7288ba6a6b09ebbed2",
+    "quality": 75
+  },
+  "assets/peicheva/jump_attack.png": {
+    "hash": "ba2dbee8d8cb263f006327fdd15814c3bba1d5394ad418a2b20d99435516461d",
+    "quality": 75
+  },
+  "assets/peicheva/kick.png": {
+    "hash": "39461f97f46d05b4c0e0f7e7c9eade71beb458fdccffbe7537b23f126c4835b8",
+    "quality": 75
+  },
+  "assets/peicheva/light_attack.png": {
+    "hash": "47ac71084a3ca55efc1761402ba8a2953d19ab1041c0fae92904898ca49a44e0",
+    "quality": 75
+  },
+  "assets/peicheva/low_attack.png": {
+    "hash": "37eba938a6c730a9669a1a134bc6ad6f57694b292e5a5da5938406eb341abc41",
+    "quality": 75
+  },
+  "assets/peicheva/projectile.png": {
+    "hash": "55f6a810965151e2cc49d2ad81d288187d70f9ecbe37e3eec8857bd4d7217585",
+    "quality": 75
+  },
+  "assets/peicheva/retreat.png": {
+    "hash": "bfb30ea4fc2bbb3782737310e6f532189f6cd481ec12451026f7d2212f1f6ef0",
+    "quality": 75
+  },
+  "assets/peicheva/rise.png": {
+    "hash": "2721e76311c50752a1750e2263e2694caef70b2e13c0b8aa5f07724011f360b8",
+    "quality": 75
+  },
+  "assets/peicheva/selection.png": {
+    "hash": "bebc375a9647c6a0d78f8869f21ffa34a8867d8c0176fb989384c4f283b70427",
+    "quality": 75
+  },
+  "assets/peicheva/selection_portrait.png": {
+    "hash": "32bd0aef3bb19ac4987bcb4de1bb76de8dc05f9afe3d2ce1a83a7e8fadaa8c86",
+    "quality": 75
+  },
+  "assets/peicheva/throw.png": {
+    "hash": "a66fe6f1638d027df85b75918d1d3fffba32bf61975629cc2f817e3cd1b1370b",
+    "quality": 75
+  },
+  "assets/peicheva/ultimate.png": {
+    "hash": "ea15305d2b77122c9b5752b0efbc3eb0e96f6671145c327d507da594bab021c4",
+    "quality": 75
+  },
+  "assets/peicheva/uppercut.png": {
+    "hash": "cc29ef7fa4cdfa0d9dd3f5ece30c728817fae7df4d7befa17d1b8b196ba01730",
+    "quality": 75
+  },
+  "assets/peicheva/victory.png": {
+    "hash": "7ced832cda7d2e3244b38cfd4486662906c17288319e5f2ff197478b69924bec",
+    "quality": 75
+  },
+  "assets/peicheva/walk.png": {
+    "hash": "9d93b7a7ce37c736d5232d49236d46b51e5231d779ece44b750fde2c854c7d3f",
+    "quality": 75
+  },
+  "assets/peicheva/walkback.png": {
+    "hash": "4edfd8c4f160d12cfcb639ce3e847c647cb9bc494230871eb27e05ecfee61e1d",
+    "quality": 75
+  },
+  "assets/preslava/air.png": {
+    "hash": "87d2c524a772c9e2f176c6465b269908fbd200c1cba520503c26ffc3d3fa2625",
+    "quality": 75
+  },
+  "assets/preslava/crouch.png": {
+    "hash": "53774782547f9b7c34fcb1cb477c27f199142b783240b8bc5105f75e87347883",
+    "quality": 75
+  },
+  "assets/preslava/death.png": {
+    "hash": "fad437530d82e71c69a62c569a47f7614076628c289bb38e297b42f12cd24af1",
+    "quality": 75
+  },
+  "assets/preslava/execution.png": {
+    "hash": "4afd875364227c671f079dabf9318777d7ba591f3566fffda1cc1d9ac2941b34",
+    "quality": 75
+  },
+  "assets/preslava/fall.png": {
+    "hash": "d21a5c23a3e7644757171b33a496fc94adcd5f19f524341031eddb1f33ba4b8b",
+    "quality": 75
+  },
+  "assets/preslava/fatalblow1.png": {
+    "hash": "87d2c524a772c9e2f176c6465b269908fbd200c1cba520503c26ffc3d3fa2625",
+    "quality": 75
+  },
+  "assets/preslava/heavy_attack.png": {
+    "hash": "a43d66c936712284a235df05c293b8cd24b3d8a1bd006ba956175acece38a292",
+    "quality": 75
+  },
+  "assets/preslava/hit1.png": {
+    "hash": "e2f13cff3f964576530eecab3f75b5da8f1a1ea4d5fe5e59eb3fae424fd9ac98",
+    "quality": 75
+  },
+  "assets/preslava/idle.png": {
+    "hash": "1e30f63942cd82fb064f57d412ba12e4085531818ae74ecc561805f8467d170d",
+    "quality": 75
+  },
+  "assets/preslava/jump.png": {
+    "hash": "479822b98324a7e9235d1b1e77bd683fd024195db62319eed241271222174f53",
+    "quality": 75
+  },
+  "assets/preslava/jump1.png": {
+    "hash": "4ab7376ff97b6e64037d80439d1f54e29263848d97b4eb5731b6028d32759e19",
+    "quality": 75
+  },
+  "assets/preslava/kick.png": {
+    "hash": "ad8dd5137a053f99038eeb94a876c2c85bcfc72ab692b6f87a11446c5dbb1a3e",
+    "quality": 75
+  },
+  "assets/preslava/light.png": {
+    "hash": "e74d1d7ead021973ce18ca16181663382e3f99f2d594dba7f20f14ef30839024",
+    "quality": 75
+  },
+  "assets/preslava/light_attack.png": {
+    "hash": "e74d1d7ead021973ce18ca16181663382e3f99f2d594dba7f20f14ef30839024",
+    "quality": 75
+  },
+  "assets/preslava/low.png": {
+    "hash": "ffa33ba7fb734956eaa999176807b4cf0e5ffe3b5731ab580838c7074cf2cf6b",
+    "quality": 75
+  },
+  "assets/preslava/low_attack.png": {
+    "hash": "ffa33ba7fb734956eaa999176807b4cf0e5ffe3b5731ab580838c7074cf2cf6b",
+    "quality": 75
+  },
+  "assets/preslava/projectile.png": {
+    "hash": "04b804b9d82142ac42e9f650ef1e13aed564429248dc273e2040d6df589b0cbb",
+    "quality": 75
+  },
+  "assets/preslava/retreat.png": {
+    "hash": "a3e46f276081aca2db280b0106add91f07c2fa6991c3721c9c83cfac8a08682b",
+    "quality": 75
+  },
+  "assets/preslava/retreat1.png": {
+    "hash": "596d55ba539b40cd5b8a3e4086ef519a31ae7ce313a1a6c69365075ae69832c7",
+    "quality": 75
+  },
+  "assets/preslava/rise.png": {
+    "hash": "1ab528dca82a800abdea6cf19bae0df23c5b62379a95a8ffdeffcdd3df4cc5ed",
+    "quality": 75
+  },
+  "assets/preslava/selection.png": {
+    "hash": "a76fc0f8f13195de01c0d21d4fd655f674939cae117e0d85c60f253e51621c15",
+    "quality": 75
+  },
+  "assets/preslava/selection_portrait.png": {
+    "hash": "b921ddb9de9bd26ea2d64de1e790fbaac714e17bb678ad4afafd5dddcfdb12a8",
+    "quality": 75
+  },
+  "assets/preslava/special.png": {
+    "hash": "4afd875364227c671f079dabf9318777d7ba591f3566fffda1cc1d9ac2941b34",
+    "quality": 75
+  },
+  "assets/preslava/throw.png": {
+    "hash": "4afd875364227c671f079dabf9318777d7ba591f3566fffda1cc1d9ac2941b34",
+    "quality": 75
+  },
+  "assets/preslava/ultimate.png": {
+    "hash": "a43d66c936712284a235df05c293b8cd24b3d8a1bd006ba956175acece38a292",
+    "quality": 75
+  },
+  "assets/preslava/uppercut.png": {
+    "hash": "b49ba03c07dd338364b1e43203d358b17bb35ab7d69d92c2c804838802db0d01",
+    "quality": 75
+  },
+  "assets/preslava/victory.png": {
+    "hash": "f53891c22d869d32cd13a54e75b56c245704469aa3ac97cda36a811dbd8ebcaa",
+    "quality": 75
+  },
+  "assets/preslava/walk.png": {
+    "hash": "29005b6b5c34efba9bbb1d987efe766df454450d3337816204d05585723cf46e",
+    "quality": 75
+  },
+  "assets/preslava/walk_back.png": {
+    "hash": "29005b6b5c34efba9bbb1d987efe766df454450d3337816204d05585723cf46e",
+    "quality": 75
+  },
+  "assets/preslava/walkback.png": {
+    "hash": "bfa6547d66d1c02f1140016ed88428144b4f9029ae347e18b5bfc307f3a5514c",
+    "quality": 75
+  },
+  "assets/rancheva/block.png": {
+    "hash": "6046faca41475f184bf110bc6e54c6b2bddbe577c2b8b58cdf7ae669ea6e3fa6",
+    "quality": 75
+  },
+  "assets/rancheva/character.png": {
+    "hash": "f731bf2a5d5f9333d5a32ce28c43650365b60934591623ccb6672129c114c746",
+    "quality": 75
+  },
+  "assets/rancheva/crouch.png": {
+    "hash": "8969d0632d4606525639d7c51bca119c22702e5be50cb4644f37a19f2cc7dceb",
+    "quality": 75
+  },
+  "assets/rancheva/death.png": {
+    "hash": "e8a2465633d08653dfdf82ea668af403590034931825d1ee3323d7ef781bcf8a",
+    "quality": 75
+  },
+  "assets/rancheva/fall.png": {
+    "hash": "8a932894a2d1e709401a58422d68a1f78b1a8bd8a4b40d042dd0280dd5337f22",
+    "quality": 75
+  },
+  "assets/rancheva/fatal_blow.png": {
+    "hash": "3679b6d4d26d36ae8a29222cb41659fd158deeafa72a1304c25df9a3fdf17fba",
+    "quality": 75
+  },
+  "assets/rancheva/heavy_attack.png": {
+    "hash": "d45868a570700599cad87957a6cc196c33147df85b882aef788fd0b7098d6fe3",
+    "quality": 75
+  },
+  "assets/rancheva/hit.png": {
+    "hash": "a2fd5a1a79d653a4bdba12e89cf4775306493389d50f135296e2149c7158298b",
+    "quality": 75
+  },
+  "assets/rancheva/idle.png": {
+    "hash": "b6204c8871baaf71da5a7abf3c3e23164677d4bc28df968ff44c09489a2ed1bb",
+    "quality": 75
+  },
+  "assets/rancheva/jump.png": {
+    "hash": "4ec36e883006feae8f7b0a6b996225c1ae3d8e111287dacab476035edc9c5630",
+    "quality": 75
+  },
+  "assets/rancheva/jump_attack.png": {
+    "hash": "f613e16c59c62daa276987d011c83a47a338eccc6c7ce37587387a429ec2eb2a",
+    "quality": 75
+  },
+  "assets/rancheva/kick.png": {
+    "hash": "aef10a2a43a99a4c3b38ebcf14b233e20eeac6d286799fc3780123434aae92f1",
+    "quality": 75
+  },
+  "assets/rancheva/light_attack.png": {
+    "hash": "bf42e7e3cf72734faa835dd817cb4a8bb98b2c0e155d0899fb4c14254da42e3c",
+    "quality": 75
+  },
+  "assets/rancheva/low_attack.png": {
+    "hash": "c29d374a24d5c178b9722175f92595a79a1fb3ba766f4b11381cbdd8f5b409c1",
+    "quality": 75
+  },
+  "assets/rancheva/projectile.png": {
+    "hash": "6e0a1985241e7e417e1a09c59479fa5ccbb8eb396a89dc7ea6a9b7b25959472e",
+    "quality": 75
+  },
+  "assets/rancheva/retreat.png": {
+    "hash": "6956f02a7f9e35a8412a0f9c0e0856911f2c5b1b5e24f5de070ad45e6fed3f90",
+    "quality": 75
+  },
+  "assets/rancheva/rise.png": {
+    "hash": "d00bbe4ca5b285578928b0cc58a98a4d102e05c6859320ea4c2182ee589a4c51",
+    "quality": 75
+  },
+  "assets/rancheva/selection.png": {
+    "hash": "3ea7af13f2708f3185a630c6bc112080b58cb0f690d1e15d0cc6ee1288d6b3c2",
+    "quality": 75
+  },
+  "assets/rancheva/selection_portrait.png": {
+    "hash": "7b3b468a94dc7b735088c1457b8217d88b212ae26398e237217498324f43dbfe",
+    "quality": 75
+  },
+  "assets/rancheva/throw.png": {
+    "hash": "35d1e22b1b10653cb2c6746630a5c860b672f5c7f683d56a1c28b323154450fd",
+    "quality": 75
+  },
+  "assets/rancheva/uppercut.png": {
+    "hash": "f73f25db62e30139f5872eee90d915b61d07f1b925d7bfcf793d28350d02532a",
+    "quality": 75
+  },
+  "assets/rancheva/victory.png": {
+    "hash": "cb71a8adf679a13360602ae0ba7ce51e14a00e214fd7c4700672fc0313ece9bd",
+    "quality": 75
+  },
+  "assets/rancheva/walk.png": {
+    "hash": "8f9cfaf6a477a4c61c1267b1b3b7a67e6facc2aa1c3818809e9165b863a77fbb",
+    "quality": 75
+  },
+  "assets/samuela/block.png": {
+    "hash": "737851d984120e7085455a1cceb5205bc95f3b1d663929665c52e8fb2fba71b8",
+    "quality": 75
+  },
+  "assets/samuela/character.png": {
+    "hash": "ae8117e7fcd7382b55475535e3efa8a9a7ebb69e88e4c80763d34470d51621ab",
+    "quality": 75
+  },
+  "assets/samuela/crouch.png": {
+    "hash": "2507e8774d4a36393b3f9101aed62e85a9585d7c42ce3afb7ba42dc7a910d8fd",
+    "quality": 75
+  },
+  "assets/samuela/dash.png": {
+    "hash": "697001d19aa39b817e0e911950aa56a6ff11241f1ae78ed8a4756bcf61c4fe55",
+    "quality": 75
+  },
+  "assets/samuela/death.png": {
+    "hash": "47e14b88d208a5698121ea53420acfbf5c72f36e06dc82ea29ac26ecfeaf16f5",
+    "quality": 75
+  },
+  "assets/samuela/fall.png": {
+    "hash": "e31a70d5860f38eb36de2c7d0ec244bc19970a04bc9fbf11c7708d4808e26a1a",
+    "quality": 75
+  },
+  "assets/samuela/fatal_blow.png": {
+    "hash": "4e3de064801891cb316a9a6855b0afdc730067c03ffa6c442490980d9847f43e",
+    "quality": 75
+  },
+  "assets/samuela/heavy_attack.png": {
+    "hash": "81888d1a98696b717a096a5cd816945ccff499a29638c669f91335c6a36a7a5b",
+    "quality": 75
+  },
+  "assets/samuela/hit.png": {
+    "hash": "9b0de409c075d71aca29ea709fda87bdcb0e280a9e9be6ece33b88ce72eec88e",
+    "quality": 75
+  },
+  "assets/samuela/idle.png": {
+    "hash": "4cab4e8cec9c588d77ee91f48f3070582e6f74b3c39a6ee4b7cc9f261b5601eb",
+    "quality": 75
+  },
+  "assets/samuela/jump.png": {
+    "hash": "4a02ea9d3efacacc721ba2ace0fb2b95113477b0d512a7bd7903b5e1a71a8570",
+    "quality": 75
+  },
+  "assets/samuela/jump_attack.png": {
+    "hash": "c48f0c395bb9504bfd8d24aa5817aa7ffa43f3a1fd5ae4a848807e2d2dbff62a",
+    "quality": 75
+  },
+  "assets/samuela/kick.png": {
+    "hash": "670385f7aefbee44889339a54dad0ac45677483480a85660745e7544c3e76329",
+    "quality": 75
+  },
+  "assets/samuela/light_attack.png": {
+    "hash": "129399e3ea061812f12a8706afacc1e53663047cbbeb1a548d54b3ee3070c1f2",
+    "quality": 75
+  },
+  "assets/samuela/low_attack.png": {
+    "hash": "51408d0f32c305fd4485db810e30ac3d4679e2d3c1fda95796b648f813177b46",
+    "quality": 75
+  },
+  "assets/samuela/projectile.png": {
+    "hash": "81f62bc90375ce97b180fed202af619f5604bf6d61022cd1ce4611f6f2e24649",
+    "quality": 75
+  },
+  "assets/samuela/retreat.png": {
+    "hash": "63d6c755e2ef31df34601c5e60877ebaacc33feba9b445bd4a7cb36e8801acde",
+    "quality": 75
+  },
+  "assets/samuela/rise.png": {
+    "hash": "864d1fd5d34e5ceb7627f480ce7ed44c0e31022fc32fa17deee3a44d3079a07a",
+    "quality": 75
+  },
+  "assets/samuela/selection.png": {
+    "hash": "89b484932aabd516f1b9677e3a7aeec2cd53ccbc5388838e2b48240163a55b16",
+    "quality": 75
+  },
+  "assets/samuela/selection_portrait.png": {
+    "hash": "448103bd5df07183b8a2c632427773a6973a6eb21577ce4ed8f8637311bf8742",
+    "quality": 75
+  },
+  "assets/samuela/throw.png": {
+    "hash": "972be34bea21d694125c86ba48ecf12794d5df82efae96a24a84c7ccd7ad1773",
+    "quality": 75
+  },
+  "assets/samuela/uppercut.png": {
+    "hash": "bc773a0a8d95c600854357b43b9db295a42ee5c49eaee4e4c6596d99e6b8eef7",
+    "quality": 75
+  },
+  "assets/samuela/victory.png": {
+    "hash": "85ae6c6dc845b0bc99db7f548e75765b5378cb2b387d15aa3608aa017c62ca99",
+    "quality": 75
+  },
+  "assets/samuela/walk.png": {
+    "hash": "82763a0ef1fc3a9d66874a35d4af746cf8cda7156862c9846a1d546ecb58fa72",
+    "quality": 75
+  },
+  "assets/samuela/walkback.png": {
+    "hash": "a411a1b3437ec0e1443c3a2af091de5e02e2756e618b08a3afc286d4e15b9b30",
+    "quality": 75
+  },
+  "assets/toma/awakening.png": {
+    "hash": "4d9b2ad842ec1f46c6f92c44aed16ec65020e4b85bd070c064d44e28f9315d55",
+    "quality": 75
+  },
+  "assets/toma/block.png": {
+    "hash": "65dbd19dd692be37ae8f8994f136d8ddd1b01b81e937bf778b17941d8d37ce01",
+    "quality": 75
+  },
+  "assets/toma/crouch.png": {
+    "hash": "61327683ca31ab8a372c1fdf2db59015d82580f23af41710b7b3fa9ecf4b0428",
+    "quality": 75
+  },
+  "assets/toma/dash.png": {
+    "hash": "f39bae49a2d7649be13b0891bcd2770010e485c7d0009a613864d18d9ed6a330",
+    "quality": 75
+  },
+  "assets/toma/daze.png": {
+    "hash": "f8cc624c621f06cd3bce326af292afaac8201c2b7fce7297e7a277b8a6f103b8",
+    "quality": 75
+  },
+  "assets/toma/death.png": {
+    "hash": "62a1650147ea1403b4bea43eef502dcc5f60b5e993022e7abe948ff396b3f1a9",
+    "quality": 75
+  },
+  "assets/toma/execution.png": {
+    "hash": "b73798fb69c87127c4db54ced10ad7b8d9bd6d29eae42532742aa6e37d54c634",
+    "quality": 75
+  },
+  "assets/toma/fall.png": {
+    "hash": "156255329e2b69a81674ee6eba7b44cafdd9034726b440743e9b7e5ad829ebe6",
+    "quality": 75
+  },
+  "assets/toma/fatality.png": {
+    "hash": "62a1650147ea1403b4bea43eef502dcc5f60b5e993022e7abe948ff396b3f1a9",
+    "quality": 75
+  },
+  "assets/toma/grab.png": {
+    "hash": "5166787f82518af81a924c6bfadf4e1653dfa4dcb4af06dae50b409530d27b81",
+    "quality": 75
+  },
+  "assets/toma/heavy.png": {
+    "hash": "d608a340064bc88563a368306c44d11a5e5fd61d3bbd4d87fd9659ee7867f7a9",
+    "quality": 75
+  },
+  "assets/toma/hit.png": {
+    "hash": "756afb41bcb93e6858dffcb8889657a5ae9c7fe12fda5f42c77da98815707c66",
+    "quality": 75
+  },
+  "assets/toma/idle.png": {
+    "hash": "45e90dd0828a0cce9f943c2cbde1e27b8853f5360061bd0cdf93be30075ea4c3",
+    "quality": 75
+  },
+  "assets/toma/jump.png": {
+    "hash": "343c8e3622ed8bb0cace8f6ae1ec3257d35e13bdf40ddcf7ff8a576d6cbf09d7",
+    "quality": 75
+  },
+  "assets/toma/kick.png": {
+    "hash": "274f50e4d459c9539a97edfe85667e9a68eaaa2387b542d6152e815dab4c1674",
+    "quality": 75
+  },
+  "assets/toma/lastbreath.png": {
+    "hash": "2cb2791cb0b09b3c012e1b88fcb964f3c0465b33bc2814efe1d2a77b8e53e0b6",
+    "quality": 75
+  },
+  "assets/toma/light.png": {
+    "hash": "3c5a6fe0440b1965cc1b7fdca19cd4cbf38074a77967283fb0bff9b813e375d7",
+    "quality": 75
+  },
+  "assets/toma/retreat.png": {
+    "hash": "52854545d9a15ceeaa462a9d6580288208500f36b133c11ef30d4bac0892348f",
+    "quality": 75
+  },
+  "assets/toma/rise.png": {
+    "hash": "e71e3c4e2bf1a40d4551cb6fc00bdf2d6342fba4350b3af8f0c299f41beab1dd",
+    "quality": 75
+  },
+  "assets/toma/selection.png": {
+    "hash": "44e7a14319b134e6e9106dc9ac4b5faa4b2ef5fcfebc08ed18844ac9fa6d8114",
+    "quality": 75
+  },
+  "assets/toma/special.png": {
+    "hash": "b73798fb69c87127c4db54ced10ad7b8d9bd6d29eae42532742aa6e37d54c634",
+    "quality": 75
+  },
+  "assets/toma/ultimate.png": {
+    "hash": "4dd5a412bffe462b78ac55f787eebf821aa583fbbe251065ee9b63c74f47e937",
+    "quality": 75
+  },
+  "assets/toma/victory.png": {
+    "hash": "92c3e6f14a4fd82ad17be8b29b90fbbdbe8379427d33b2882409e7ad5a5c052a",
+    "quality": 75
+  },
+  "assets/toma/walk.png": {
+    "hash": "e8d5a7bc0856fa6ee97dd0ee218571f3f6f8067665f149f6d8f09e32ccefb920",
+    "quality": 75
+  },
+  "assets/vfx/andreeva_execution.png": {
+    "hash": "f13e79883f2e32d784169c5975eef99e5550539ca196ced93fdc2a64dab55952",
+    "quality": 75
+  },
+  "assets/vfx/andreeva_special.png": {
+    "hash": "77913d1163f451e18d9fcd5e2d51d4aebc2088ca550a43a478d48c9bec107915",
+    "quality": 75
+  },
+  "assets/vfx/block_shield.png": {
+    "hash": "bfb13083d0ea830e9c638bd71473719d02a190cd1170be693283ebc3a03a9add",
+    "quality": 75
+  },
+  "assets/vfx/daniel_fist.png": {
+    "hash": "9ab3494e66daf77eca22b9e10c6085215fed051b4a3715c5d746f6c8693633ee",
+    "quality": 75
+  },
+  "assets/vfx/evelina_projectile.png": {
+    "hash": "5687f6e4e32410139e0f6f423987ff960090274bde54ca452747386373ff047b",
+    "quality": 75
+  },
+  "assets/vfx/fatal_card.png": {
+    "hash": "c0743b30fab0b2ff73d76ef2524cd33976dc40dd1b55ca28f834da4dea7a5140",
+    "quality": 75
+  },
+  "assets/vfx/fatal_grade.png": {
+    "hash": "4f61140d689f6dbd25bc360a182d371b0cc8263b138f9af3277c09a574628927",
+    "quality": 75
+  },
+  "assets/vfx/fatal_heart.png": {
+    "hash": "ed97f10edc5aebd3db69211fb7eb291879cb7ca53995f3df8379f38af7c3623e",
+    "quality": 75
+  },
+  "assets/vfx/fire.png": {
+    "hash": "836e8785893777bcc06c1431ce42ec2df6e2a9588b44d51b8b9f3d0f5a55b9a8",
+    "quality": 75
+  },
+  "assets/vfx/georgi_projectile.png": {
+    "hash": "512413d2778fdc899d9752d6c67b52ddd47aeaf797feae6b68fd1bcd90074815",
+    "quality": 75
+  },
+  "assets/vfx/green_explosion.png": {
+    "hash": "2f680167e8c79c56a7b1458ce8efc61f8378c41cc0a6ae4ce8fb05ce239d1072",
+    "quality": 75
+  },
+  "assets/vfx/green_portal.png": {
+    "hash": "439449d88c1a00d50c583cffba988043cd02f320d82ff3dcfc105799555ba692",
+    "quality": 75
+  },
+  "assets/vfx/green_slash.png": {
+    "hash": "3c5af9b1ec3ad8e85c3a62612fca095f72c0ad283dcdc6ab640dffb58c38e7ff",
+    "quality": 75
+  },
+  "assets/vfx/ground_impact.png": {
+    "hash": "9da3205f26f64d88639647dc2b02e2d0fb823d3737cab5f6a06a9f2740ac76e7",
+    "quality": 75
+  },
+  "assets/vfx/hit_impact.png": {
+    "hash": "7395dc265b7358ed1f2f8981f41f07769aa75d7af7f3747d8187e99483bf1eaf",
+    "quality": 75
+  },
+  "assets/vfx/hristian_projectile.png": {
+    "hash": "3554687b48c712d22338bebeaabb32715c3c93d8ae307c20888da3f69df2c532",
+    "quality": 75
+  },
+  "assets/vfx/ivana_projectile.png": {
+    "hash": "874769d5370f1e61edc34706620d2e5038e5605f4527164c11e1e6be28a5bfdd",
+    "quality": 75
+  },
+  "assets/vfx/lightning.png": {
+    "hash": "28bac07ac0324693737118b7b2f446ddb5d042f8a37343ed12177af30b789b77",
+    "quality": 75
+  },
+  "assets/vfx/madzharova_projectile.png": {
+    "hash": "57f8edad9c5649f55329aeb160c4891d12ec04ee919c140e8f13c4666e6c0cca",
+    "quality": 75
+  },
+  "assets/vfx/purple_awakening_aura.png": {
+    "hash": "7199d7b3d190ff4bf766cd9a4ac428f34c8b506c211fcdbca3c7e8691cbfb365",
+    "quality": 75
+  },
+  "assets/vfx/purple_explosion.png": {
+    "hash": "3608e810fc8b4846bef9f491437208b0566e3f05d96bf8e8fed69c6da7515754",
+    "quality": 75
+  },
+  "assets/vfx/purple_heart_projectile.png": {
+    "hash": "aee51132808bea5db97893fb8253f0d18145e63fd69a9c7177e0f9636bababc7",
+    "quality": 75
+  },
+  "assets/vfx/purple_portal.png": {
+    "hash": "ba393cf9b0c0f744a5cc49884aff9913d3262ec30e9219ed5998d13041153a49",
+    "quality": 75
+  },
+  "assets/vfx/purple_slash.png": {
+    "hash": "95f697234883ca53189258e7b372fb00e1615024ebd215d9cde3a8181bac7ca1",
+    "quality": 75
+  },
+  "assets/vfx/red_awakening_aura.png": {
+    "hash": "617ba92e745df15ac10355841a7d734e7214679c522585cc0af01dcc2ac3dfe8",
+    "quality": 75
+  },
+  "assets/vfx/red_card_projectile.png": {
+    "hash": "ff5a8a8bde0f21cdb3278edc3661a02a96a4bce9ba707da1ad587b815e5d0e89",
+    "quality": 75
+  },
+  "assets/vfx/red_explosion.png": {
+    "hash": "f9e2b2a2e98810aa00b46dcf0403d33b8ee8514a7ac1e5ed6812720e53f77eb4",
+    "quality": 75
+  },
+  "assets/vfx/red_grade.png": {
+    "hash": "392f18693c20f2a24eea3dd207e7e357c89c607cedd53431dd0185384c4f7f34",
+    "quality": 75
+  },
+  "assets/vfx/red_portal.png": {
+    "hash": "9374416d5be612ca4302fe7c78afb809f89cb423bc51f2e3e2f126408005ac6d",
+    "quality": 75
+  },
+  "assets/vfx/red_slash.png": {
+    "hash": "a7f076e41955eacc1de751d551c2f913667de6be1ca96e616186947ce9b054e2",
+    "quality": 75
+  },
+  "assets/vfx/roulette.png": {
+    "hash": "52bbe79628d30a6e2302ff39ec46107f78f9b726729fd0c1b7a85e4424ba75a7",
+    "quality": 75
+  },
+  "assets/vfx/smoke.png": {
+    "hash": "b4a7483b9722a9a91b792de64e435903349038cb9ae596690e3510691c52d8f4",
+    "quality": 75
+  },
+  "assets/vfx/viktor_explosion.png": {
+    "hash": "936d178f4090069217bf0f09170005f6f896158b97804d5a1485b4215e69f298",
+    "quality": 75
+  },
+  "assets/vfx/viktor_jet.png": {
+    "hash": "2d6c73bd7609d60de27136ff5d99d2928ca6fc1b8978e740c361634e91f59b96",
+    "quality": 75
+  },
+  "assets/vfx/yanita_projectile.png": {
+    "hash": "a396c570003bc09f66f3213b5c488592265af5fc2207b8f181fdb1946ebd4221",
+    "quality": 75
+  },
+  "assets/viktor/block.png": {
+    "hash": "07f8d7fa3f869ed92d4d5e4f93daca78f0274a199da07d14b1d99bc48696faec",
+    "quality": 75
+  },
+  "assets/viktor/crouch.png": {
+    "hash": "c5b6ff3e53216b58e3ca6e938de8e51b4f274334441d0d0b3d6868b0d4fad0e7",
+    "quality": 75
+  },
+  "assets/viktor/dash.png": {
+    "hash": "30b5d0d1a0b095df85d57fd3a5fda6c00df7973cb9b1556512adbf5b6aa4dd2f",
+    "quality": 75
+  },
+  "assets/viktor/daze.png": {
+    "hash": "66bf29d0dbda4b98a938c4fbf8a013acc4eff64ea64daa2c1f694047da1f4fdd",
+    "quality": 75
+  },
+  "assets/viktor/death.png": {
+    "hash": "152baab0a412ece7b44946902c670cbad357bd7a507cbe5a96fa26f6502c5fa5",
+    "quality": 75
+  },
+  "assets/viktor/execution.png": {
+    "hash": "7832d3111d456fd54e805b470b1db44a33c44da148a535d7320fb1a9a3cb13bb",
+    "quality": 75
+  },
+  "assets/viktor/fall.png": {
+    "hash": "f75fcef3e289b842b3f614c65bfd2e4996d8f21f6536dc257571045616ea12b0",
+    "quality": 75
+  },
+  "assets/viktor/fatal_blow.png": {
+    "hash": "1a6ed781fac0e471bcf8f5c9e844ab045b28c52251e338fe83025f848ef2b1ae",
+    "quality": 75
+  },
+  "assets/viktor/heavy.png": {
+    "hash": "133287f1f445e436ebceebd055b9734d95149460ed555a66309852002b230aa5",
+    "quality": 75
+  },
+  "assets/viktor/hit.png": {
+    "hash": "369b83e1521c117393e88d2b9ce25dd4c23fd4035cbdba3aa9be177d311a1b52",
+    "quality": 75
+  },
+  "assets/viktor/idle.png": {
+    "hash": "d354bb9ee3179bcb8ecbd86e32af511ff1e1cd92e9217c7265ffd099c8486793",
+    "quality": 75
+  },
+  "assets/viktor/jump.png": {
+    "hash": "06a9cc9e545d38f2794e6af38423ee3054fa7e9b06f0f4f2e5414771216103c9",
+    "quality": 75
+  },
+  "assets/viktor/kick.png": {
+    "hash": "97027f0e9f94d52afee08b2691166ba73c576e8ace21cbffd87a649f4c8bce9e",
+    "quality": 75
+  },
+  "assets/viktor/light.png": {
+    "hash": "d77e87c9c784925651bcdce034bd6e5908b95ea06c0ac0cc71064c837a342ae3",
+    "quality": 75
+  },
+  "assets/viktor/retreat.png": {
+    "hash": "d7424c28452b8691e5a67b2406fe0d43b0ace863e8512c55276f8354018e4a93",
+    "quality": 75
+  },
+  "assets/viktor/rise.png": {
+    "hash": "a2e779b056ed268d75d4f53dda8e11c47593801c3729da959bf5cf997f50f898",
+    "quality": 75
+  },
+  "assets/viktor/selection.png": {
+    "hash": "18a9f0afc443fbc35119922726b383b1ca7309e820f4293150f5e61e64da132c",
+    "quality": 75
+  },
+  "assets/viktor/special.png": {
+    "hash": "16a19bb739a4318f9fe460c3eefee6d133117783f178ff3028f8926de47489e6",
+    "quality": 75
+  },
+  "assets/viktor/ultimate.png": {
+    "hash": "bd7ec38429da316679f91fb8687b87719bc4ae6328a8dc24082544edf7bf8516",
+    "quality": 75
+  },
+  "assets/viktor/uppercut.png": {
+    "hash": "41fb104a3a1af01d9ce5b77bab9f7562fb50eb4b05eb8e412943f880ba3395b2",
+    "quality": 75
+  },
+  "assets/viktor/victory.png": {
+    "hash": "7ce522d468083d8a0a93a7ade809f62c85bfff29d1c4b2e0fb01683b571b3209",
+    "quality": 75
+  },
+  "assets/viktor/walk.png": {
+    "hash": "d4e0a8badd11b5dd247a9c54ea03b19af6764d245b06ad7ea733bb1d683f0449",
+    "quality": 75
+  },
+  "assets/yanita/air.png": {
+    "hash": "7d8a150c6810d0d1e787e8ad40a322eea2b2571268c2acaebbaebe7280c59886",
+    "quality": 75
+  },
+  "assets/yanita/block.png": {
+    "hash": "f4d4b2d4ed174c2d36186e2b1f4a753d0e04d5eac893c7cbdcb9a541a13cd368",
+    "quality": 75
+  },
+  "assets/yanita/crouch.png": {
+    "hash": "f73d8d90f03f27cbb3889e5d73adef34acf3df16965ddd69b939300d307a9167",
+    "quality": 75
+  },
+  "assets/yanita/dash.png": {
+    "hash": "b220ee8924b3691088918f45ec7815a53278b87bf0b2119f6e06ce8c72f0a4a3",
+    "quality": 75
+  },
+  "assets/yanita/daze.png": {
+    "hash": "654c7060fddaa7ade02671d84ae21c23cf76aa3665abeaecb0430e2311dfb2e0",
+    "quality": 75
+  },
+  "assets/yanita/death.png": {
+    "hash": "94cdbe1ef102d3703c5d5ece6ade3995f70ecda4835ec4277112eaa88f2a50d4",
+    "quality": 75
+  },
+  "assets/yanita/execution.png": {
+    "hash": "e39f138968e080efe4addb29578ad6907e6880a3e78030f59a936377cc12ad18",
+    "quality": 75
+  },
+  "assets/yanita/fall.png": {
+    "hash": "28d08c27930fd6943962ca4e185d8a0a4dd104f5949fb6e1832a56e689663c2c",
+    "quality": 75
+  },
+  "assets/yanita/fatal_blow.png": {
+    "hash": "e39f138968e080efe4addb29578ad6907e6880a3e78030f59a936377cc12ad18",
+    "quality": 75
+  },
+  "assets/yanita/heavy.png": {
+    "hash": "fab17a2c01e2b833daa3adac8dac5f1fb81650cf480cc74f0ee64cdd35c8d437",
+    "quality": 75
+  },
+  "assets/yanita/hit.png": {
+    "hash": "4477f48097f6a77409987738bbdd0a018bb41505fbad1ffbf1ef180415dbf934",
+    "quality": 75
+  },
+  "assets/yanita/idle.png": {
+    "hash": "96924b61bad013334e71f7adbe648af74614689e2f1aba1eca926f5479d3b30e",
+    "quality": 75
+  },
+  "assets/yanita/jump.png": {
+    "hash": "64b2608405ec3d0fc8affb72226135eaa1fe565a0403899b8ed8e984e516127a",
+    "quality": 75
+  },
+  "assets/yanita/kick.png": {
+    "hash": "7f7d4fcc693eeac30a17e52c79affe843d98f8d4f498c35195252429bada6b91",
+    "quality": 75
+  },
+  "assets/yanita/light.png": {
+    "hash": "df57502f9d2c398e4f6f3a2b343e78888639547537814dfc890dab3f2933c7e5",
+    "quality": 75
+  },
+  "assets/yanita/low.png": {
+    "hash": "9456014c2984fe8888b9ba52633162b40d10496e984182e9ef7935a2ef760337",
+    "quality": 75
+  },
+  "assets/yanita/retreat.png": {
+    "hash": "d33907758569bf184c9d916aca89adc68be18222bc08b53e0f2e5e96310cc4b0",
+    "quality": 75
+  },
+  "assets/yanita/rise.png": {
+    "hash": "3f361c660952dcab5e19bda42739ce139c518407c5385183510e7e6578720123",
+    "quality": 75
+  },
+  "assets/yanita/selection.png": {
+    "hash": "a665d7f4c8a4892bebbd2fc786be944297b6a3b1c22fbe3f8f8a3cd45a61c5a7",
+    "quality": 75
+  },
+  "assets/yanita/special.png": {
+    "hash": "7f5d2671374979a5be02830f1aebe4c6b2278af8cad2331089e94b256b539973",
+    "quality": 75
+  },
+  "assets/yanita/ultimate.png": {
+    "hash": "e39f138968e080efe4addb29578ad6907e6880a3e78030f59a936377cc12ad18",
+    "quality": 75
+  },
+  "assets/yanita/uppercut.png": {
+    "hash": "6bc7f27ae0538d0eeb31a3f1bfa72d6ec1874e34f1ae6b3ee8b9d896bd513fd0",
+    "quality": 75
+  },
+  "assets/yanita/victory.png": {
+    "hash": "811f16012a6b29f59a24398eeb8f11797706280e7ace3bf464a3b3a6061b78e9",
+    "quality": 75
+  },
+  "assets/yanita/walk.png": {
+    "hash": "2337dbf59920b595a2c5d31e49cd709d97cb45c67bc6155d59e3e98afdeed9b3",
+    "quality": 75
+  },
+  "assets/yanita/walk_back.png": {
+    "hash": "018af4d9bf82fb1c5fcf8cd1657456a3c5b22bf58f0094727dff39e8029c7347",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/block.png": {
+    "hash": "b28662d9d1227a3fc0269dd8c3f53d8a5ea9e91d10054e507dd13b8fe15a9e58",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/crouch.png": {
+    "hash": "c00e73f1df7330cdb42aed37d948488112613bf439d77860ae726cd3ee258482",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/dash.png": {
+    "hash": "b07413144fe7cf4af5afa8ced5a1f444ba7793ff70bda394f7775a87295e46f7",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/daze.png": {
+    "hash": "cf18d945aed571ed2c6f7e7cb725d13ad6c2992bbac88b5e6625276be16c661a",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/death.png": {
+    "hash": "d64458fabb0867b2c25cc67a400cdd2cf7405e5e4833eab59610904ca45072ec",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/execution.png": {
+    "hash": "e8ff165789a00554c229582dd2e413e846d53a410ecfe48771b2a4c11f8687b8",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/fall.png": {
+    "hash": "dcc792e1078c57804e60c3827ac69b8f51ea63dc5bf872fce77ccf839c6e3156",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/fatality.png": {
+    "hash": "128ddca3884da62b1e47a26e8230fa781ef5a462240bced73eba21456308ef1a",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/grab.png": {
+    "hash": "54b5d841b44efc26e2721760f816307d002102dc89b590e27865cfffaa7aa859",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/heavy.png": {
+    "hash": "99b39794862b41b17084c69feafa2a000b34184737f1db3c9b8e0c3e9e07d486",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/hit.png": {
+    "hash": "7701255ce7b11c85f93396d7b4038324d50584cfa0cfb80cc5a4d38bc19ea972",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/idle.png": {
+    "hash": "b8e643619c4704041b013aeca4ae96ec546ab806b25f8f69e64f7961d983d2da",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/jump.png": {
+    "hash": "069d72b7103f14086634afe3b6d997b27435f204a65042a40b1524854d61192e",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/kick.png": {
+    "hash": "a1dd94e62efeb66c86ff7b9deaf6ec3ba139e952f6fc5c8221768020164d5dc9",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/light.png": {
+    "hash": "54b5d841b44efc26e2721760f816307d002102dc89b590e27865cfffaa7aa859",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/projectile.png": {
+    "hash": "b949cd86e53196e6229e5e59d872b0f0fdd4595827158c829d66f0fcabe883af",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/retreat.png": {
+    "hash": "43e2117481b0f8d75e06eaeb78015e41c31adf66b654d146be749adbe859cbf4",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/rise.png": {
+    "hash": "910a45a32526f0691326953349468871ca4956485ea8cca19bc416daad08e909",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/selection.png": {
+    "hash": "118f0df71956fecfd21b520f6e674c897551572b6be1ac76a87fa4442f55ebf6",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/special.png": {
+    "hash": "eca7f2fc2971ec7fba040b5493711e019ca82929df0519ffb991c8c0be4e91d8",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/ultimate.png": {
+    "hash": "22bb7a2a27b433109609bb78df82230d2b68047287e9b25758aa751520105b88",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/uppercut.png": {
+    "hash": "9ee5ccb280fceae1cfa45c228008212d86ec3bd3cb7bd6338bb0a211d5d6c700",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/victory.png": {
+    "hash": "abff02a611f6d8ee89c26a306fe3d083c1b08feb78902135ce3c330ea03d7a87",
+    "quality": 75
+  },
+  "mobile-assets/andreeva/walk.png": {
+    "hash": "4d1330aeef8a4ae4e50a11b3e4c9bcdee7fea235104958d7f2dc07609b8dcd75",
+    "quality": 75
+  },
+  "mobile-assets/arenas/casino-motion.png": {
+    "hash": "6f2abcaa6bf6944e788227157220ee1beb89de4f90847043c4e5ee5428ea7603",
+    "quality": 75
+  },
+  "mobile-assets/arenas/cathedral-motion.png": {
+    "hash": "3f834a9bc43882845541e81fb26d9fa1631c7eecfbd86e68143970afcb4be777",
+    "quality": 75
+  },
+  "mobile-assets/arenas/rain-motion.png": {
+    "hash": "29bb122d6eee1ecfebb1f8f7f4a7480c5e27d752f36300402854bc210c0a612a",
+    "quality": 75
+  },
+  "mobile-assets/arenas/terrace-motion.png": {
+    "hash": "960ff208c8332a95e2e1ec0c24bba4ee20b054343e7971b3ec49ddd3f0b166cd",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/awakening.png": {
+    "hash": "e2ffa40991cf77913cc37f593639cad3ca7508c31d5a3e4e2d567e6a40040ae0",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/block.png": {
+    "hash": "29b05c40da241f9f5b3c3857135090f591d396881870cacea2488bedd9024eaa",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/crouch.png": {
+    "hash": "942ea8ad8276e577aa558473bce6017e4acbe1157e6b378af4a23bf5e69a4d02",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/dash.png": {
+    "hash": "4fb0f26f0013707b975b5785a8528aa350c69a33d023bdeae280e0544468c205",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/daze.png": {
+    "hash": "9e3a00366de5b04d49aa03c5c6415bbd4624412824b28bb5cf24db97e65e860a",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/death.png": {
+    "hash": "7eca7b0a564753a9b91e4a25e7798ff3e30c63b670ff0a82fa84abe67d2c7afb",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/execution.png": {
+    "hash": "7ae10ed8ca460738da532f7f89058539703a70bc647850c8080cfbd27604d689",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/fall.png": {
+    "hash": "9ee187affc713c29f19439bc4802e931f30931435929497e311fb9ece5ba0424",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/fatality.png": {
+    "hash": "ad9d61a9fda092a6b702ca0fd80270f8645c64980f0049bbd3a9d78941c63373",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/grab.png": {
+    "hash": "466878f65ed8def46f112883788093305a3a8688164357c659fb4fedb72c6444",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/heavy.png": {
+    "hash": "ac64fd706f23dada9711dd183bb3ca5ce96aa640c3a22f77ebc9618feb51ac58",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/hit.png": {
+    "hash": "2b66cca5d222b2dce577a62705458aa87feb05a6d97449fcc43eacadd511caeb",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/idle.png": {
+    "hash": "7ab683ac8757a389e60b2ed248ef52fb717d6ddee27e2cb859390b7fb886de4a",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/jump.png": {
+    "hash": "bc3bd48de40c96c317550968996d7afbb5ea21e520047318e04b8033450c7e8e",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/kick.png": {
+    "hash": "36ccec929ae49860dcddaa328c5395fdd2e2a7fc43414075f1293635d5a2a25a",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/lastbreath.png": {
+    "hash": "1376cecbab47ce98c92fa31e46ac0014a9846bfecaf33f90a6e636af222e5313",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/light.png": {
+    "hash": "a0af8860fa650e570a0fbd42f81e51d396edb986961ad8fc17407cdae8fb3bce",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/retreat.png": {
+    "hash": "5461cf57d80a528e86b17025259cba43da6e5c0d6b8ce08d4c6ca0319dd7631d",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/rise.png": {
+    "hash": "a9d5e1d35c5fd6820f411c3e5d249b950cc16b0fbf726b5fc07dba65947f50b2",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/selection.png": {
+    "hash": "7ab683ac8757a389e60b2ed248ef52fb717d6ddee27e2cb859390b7fb886de4a",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/special.png": {
+    "hash": "8acc3b1bbd33aa5a55cbb67149f5e58ab367ed752ddb80bf6e1fcc89173ebdf9",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/ultimate.png": {
+    "hash": "f735ce7897d43568350c700ddafd88d34512c7a4adc48ac1ccb9daf04141f57a",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/victory.png": {
+    "hash": "396a5de0b17e6696e5fdd513193e5cabbc64665a61540a59b4417d25fe05e11b",
+    "quality": 75
+  },
+  "mobile-assets/blagovesta/walk.png": {
+    "hash": "872d89adb5d5538ff6115d340382b51bae021ecd2ddfedd49ade47c4f50b1a88",
+    "quality": 75
+  },
+  "mobile-assets/daniel/block.png": {
+    "hash": "9ec7c1a1fc7cce92e9ee3854487145c64cf87b652c918add8c1af57565b42faf",
+    "quality": 75
+  },
+  "mobile-assets/daniel/crouch.png": {
+    "hash": "6fec9b874744665767d5a324f87296d07b3eb94768b1d5113284fe14d6c4e448",
+    "quality": 75
+  },
+  "mobile-assets/daniel/dash.png": {
+    "hash": "36110a239f8c0ff90e685a8302324c40bcf58b942853656e0b97baa5bf6b7ca6",
+    "quality": 75
+  },
+  "mobile-assets/daniel/daze.png": {
+    "hash": "e55f628ea40079865c9ca49ba2100567f2b4c49f41dd24f68b1f655070557ffc",
+    "quality": 75
+  },
+  "mobile-assets/daniel/death.png": {
+    "hash": "d1698e15bc16f98a40802917e4184f5e4ab7c218d5bf2c75155f86808cf073f3",
+    "quality": 75
+  },
+  "mobile-assets/daniel/execution.png": {
+    "hash": "4be3ca6ceb2f8a85022f0bf7f99ac18552878af2bef142eadf847eeb843d5320",
+    "quality": 75
+  },
+  "mobile-assets/daniel/fall.png": {
+    "hash": "0d2cd933ccc97aeb15ccf45b6d18292745a5c75f998a4127b24b9b49c5c601cd",
+    "quality": 75
+  },
+  "mobile-assets/daniel/fatal_blow.png": {
+    "hash": "4be3ca6ceb2f8a85022f0bf7f99ac18552878af2bef142eadf847eeb843d5320",
+    "quality": 75
+  },
+  "mobile-assets/daniel/heavy.png": {
+    "hash": "64c2715634b2b0df33d6adecb8bd81140a50d2ef5de07c939e1523e902baab0e",
+    "quality": 75
+  },
+  "mobile-assets/daniel/hit.png": {
+    "hash": "1c9d4cf04fb017cdce2bae06008bd3b7c0b92c92274c0afb17a3b63e217fa0dd",
+    "quality": 75
+  },
+  "mobile-assets/daniel/idle.png": {
+    "hash": "b4df85acc36f83c0d778ca1c6290ea52e08c620d394a3f37c1b199cb40ec5b13",
+    "quality": 75
+  },
+  "mobile-assets/daniel/jump.png": {
+    "hash": "9e73028442af912a8b88aa32eb13eccf0181848f8ffe1bac3d65d277d8e59765",
+    "quality": 75
+  },
+  "mobile-assets/daniel/kick.png": {
+    "hash": "e1a19c6fe80e872b27db0875ae4d61443e4e99219e0edf4794aed7fea2142ce4",
+    "quality": 75
+  },
+  "mobile-assets/daniel/light.png": {
+    "hash": "d00662c16b179e4e5890f8b50bd160636066c35acc535328aaf78bee20282520",
+    "quality": 75
+  },
+  "mobile-assets/daniel/retreat.png": {
+    "hash": "e5d2d47c443f55ab2ce7eb7c87d313fdb51046767a77a8f3abce0b121c41edb2",
+    "quality": 75
+  },
+  "mobile-assets/daniel/rise.png": {
+    "hash": "3fdc89373b6e7d006ef676c01d084a39d7f89d0d2eaf4820a42d89c7169d2fbb",
+    "quality": 75
+  },
+  "mobile-assets/daniel/selection.png": {
+    "hash": "70413e68e4fdf355152b0f9c19639d2d34c43d224d49565bd2898b5825524974",
+    "quality": 75
+  },
+  "mobile-assets/daniel/special.png": {
+    "hash": "086ed0b6f482a7f7a5217d0625a1125fc15e5e7c28a17a9e969c72c4a11741e4",
+    "quality": 75
+  },
+  "mobile-assets/daniel/ultimate.png": {
+    "hash": "1c236dd79514cd54d808831297d29db25343a47a6561ae98b8076042f235e673",
+    "quality": 75
+  },
+  "mobile-assets/daniel/uppercut.png": {
+    "hash": "c9f931e90d83211b68923bb66cebc710e691ffbeb44fe7c9efbb50a855158e14",
+    "quality": 75
+  },
+  "mobile-assets/daniel/victory.png": {
+    "hash": "4a2a1fc561f96b023a889af845260e54bf8d577e4c62b5e6d15ec3c34ee32a21",
+    "quality": 75
+  },
+  "mobile-assets/daniel/walk.png": {
+    "hash": "6e15926512f92ab176b581c5d64e602901a5bd1fd53c0d348c60053e91d4906a",
+    "quality": 75
+  },
+  "mobile-assets/environment/banner-blue.png": {
+    "hash": "57414754040f29a5c22106fd47ca1c046266a978a0c1f9fe3ce69d2103fe5eb4",
+    "quality": 75
+  },
+  "mobile-assets/environment/banner-red.png": {
+    "hash": "0e684c8db5c97b289a4cac4ea58d2a5c86b116030d0771a2ca58092c47e1ca41",
+    "quality": 75
+  },
+  "mobile-assets/environment/banner-violet.png": {
+    "hash": "f2edeb715c1ac2450212329b4728d83811f20c91dd113906456d47eaf014eb59",
+    "quality": 75
+  },
+  "mobile-assets/environment/flame-blue.png": {
+    "hash": "61714bf636ab48980f5b2376883c3aa7734a0bae74e99310d63256c7f7a84ea3",
+    "quality": 75
+  },
+  "mobile-assets/environment/flame-gold.png": {
+    "hash": "d3c91440636a8155ef11e7bf58b2eea843f3b40f2dc65a27123b8f1cd5ec9c3f",
+    "quality": 75
+  },
+  "mobile-assets/environment/flame-violet.png": {
+    "hash": "02e0367017a4cfc0b77e6e22b6f36aa8e35a2423cc3471a11bf0e5c8cd3f5047",
+    "quality": 75
+  },
+  "mobile-assets/environment/lobby-motion.png": {
+    "hash": "38bae811718cc18c0a20949b0b37d67562d042fa29720a8ef39912fa5419bb8e",
+    "quality": 75
+  },
+  "mobile-assets/evelina/air.png": {
+    "hash": "237457cda9c2c40fa10f112f49044eada72751ce455c945d861e32227359f5dc",
+    "quality": 75
+  },
+  "mobile-assets/evelina/block.png": {
+    "hash": "eddfd801e86cccccff40fc2ffe55fa8db45a8583e1016abfb3586ba4a95e5fbb",
+    "quality": 75
+  },
+  "mobile-assets/evelina/crouch.png": {
+    "hash": "db0fa33567b8da681e2fdac0c3d788420fb67e544f5daf1c33407adbc1657def",
+    "quality": 75
+  },
+  "mobile-assets/evelina/dash.png": {
+    "hash": "1469416950007bd073c62321c036afe63aa9d7541fba49003aedc59eebb3ff05",
+    "quality": 75
+  },
+  "mobile-assets/evelina/daze.png": {
+    "hash": "767ccaff4dd5ee3af1f88b6afb69dbacb532679e50697d32c92dd341c1ed94f0",
+    "quality": 75
+  },
+  "mobile-assets/evelina/death.png": {
+    "hash": "6cddbac3dde0572b8ee8f806bbb0634277dc83175ca5d90286aebd0ee0c3ad2a",
+    "quality": 75
+  },
+  "mobile-assets/evelina/execution.png": {
+    "hash": "116c6f76d5b977af08ec45c4d9f2efc22b06c5e9d5392e413e733e1c3314c937",
+    "quality": 75
+  },
+  "mobile-assets/evelina/fall.png": {
+    "hash": "92bc352e0e115700e79b392a36ed3baa5c6c2c97fa2ec490d8a88532c098a154",
+    "quality": 75
+  },
+  "mobile-assets/evelina/fatal_blow.png": {
+    "hash": "116c6f76d5b977af08ec45c4d9f2efc22b06c5e9d5392e413e733e1c3314c937",
+    "quality": 75
+  },
+  "mobile-assets/evelina/heavy.png": {
+    "hash": "e825b8bddf795dd33e0b82e5d4ef0b7da11dda7cb7f20388318f9518cc500b52",
+    "quality": 75
+  },
+  "mobile-assets/evelina/hit.png": {
+    "hash": "d5e8341b7e2fa64c711b15fcfc4093ec3c261ae4d6e42b4310fa2d034d9c63e3",
+    "quality": 75
+  },
+  "mobile-assets/evelina/idle.png": {
+    "hash": "4ec3e3fbc025e8f02013b25de25d4106b912beabbc1096391d436f8d458cd42e",
+    "quality": 75
+  },
+  "mobile-assets/evelina/jump.png": {
+    "hash": "8a09a384d6ac9c93dc9953d2e96a83c1dcd468ced9c293617b3b7b2b008c7ce7",
+    "quality": 75
+  },
+  "mobile-assets/evelina/kick.png": {
+    "hash": "0b1915ba03d0039ca87554c0bb88ef9111d46332f0f6d994d4efa820478ac51b",
+    "quality": 75
+  },
+  "mobile-assets/evelina/light.png": {
+    "hash": "e3649e034dc4ee0fcebabe533180605e198680c91fa8c86f6e4fb0485e93d600",
+    "quality": 75
+  },
+  "mobile-assets/evelina/low.png": {
+    "hash": "ff412df819edc6c792a0ebc86b6ef8af7d51d7cbc7fb7b1914b41963ecf371ed",
+    "quality": 75
+  },
+  "mobile-assets/evelina/retreat.png": {
+    "hash": "18f62fe2c17ded924d4f8fd956e5492c8304a1286ad98f35a6727d427f59d048",
+    "quality": 75
+  },
+  "mobile-assets/evelina/rise.png": {
+    "hash": "0c12b07738760740891ffb0aa9c18f4fe2498f9bdb087ce49876bd9d47f8d7cb",
+    "quality": 75
+  },
+  "mobile-assets/evelina/selection.png": {
+    "hash": "959685680de903bd1fe53d45684c2c76d21fae8d9acc1f9613c4bd6e10939106",
+    "quality": 75
+  },
+  "mobile-assets/evelina/special.png": {
+    "hash": "5a6b83cd0be652d0319c87f70d63d7a8d852319a15364b887e10a945f4b8559c",
+    "quality": 75
+  },
+  "mobile-assets/evelina/ultimate.png": {
+    "hash": "116c6f76d5b977af08ec45c4d9f2efc22b06c5e9d5392e413e733e1c3314c937",
+    "quality": 75
+  },
+  "mobile-assets/evelina/uppercut.png": {
+    "hash": "49c9f75915ef3054b0a516b2bc90ebd9e255413b44f9214aad6b20eb7beda3a3",
+    "quality": 75
+  },
+  "mobile-assets/evelina/victory.png": {
+    "hash": "d3ab3383e9d6b098a08e529fa1947483fa5b154778bf04028645d00e6af53798",
+    "quality": 75
+  },
+  "mobile-assets/evelina/walk.png": {
+    "hash": "ad45c694088792c651b38c79b65750020329368fc7bd42f661da0e197842ee58",
+    "quality": 75
+  },
+  "mobile-assets/evelina/walk_back.png": {
+    "hash": "b17b5485f4f734255ba76b1b906fa4f0607b131dfcb2861c7ee180c198de314c",
+    "quality": 75
+  },
+  "mobile-assets/georgi/air.png": {
+    "hash": "21260fc66d5cf5c36db579e72e173ce72fd1ae3a2a079bec3490456d499f1f9f",
+    "quality": 75
+  },
+  "mobile-assets/georgi/block.png": {
+    "hash": "1a17b92b31d8a1eea541c50d53ab2ab17dd58e6592b163e3001eb8fb10efdd70",
+    "quality": 75
+  },
+  "mobile-assets/georgi/crouch.png": {
+    "hash": "3d6037847696aa547b34cf571e1239c501ed45423e95dd9195feb8d044a2dba2",
+    "quality": 75
+  },
+  "mobile-assets/georgi/dash.png": {
+    "hash": "935af4b3c3a5315ee83c5c1d837c263bb52072c3ff0c28d31acaafaecea38922",
+    "quality": 75
+  },
+  "mobile-assets/georgi/daze.png": {
+    "hash": "e2808e3a576a1a654efa855e87e459081ca012b4ed9ba6cbb0f60317caf655f7",
+    "quality": 75
+  },
+  "mobile-assets/georgi/death.png": {
+    "hash": "aef95d62a2818c163d82e488b0fc473177d5141745ecf01d2852601ac777c69c",
+    "quality": 75
+  },
+  "mobile-assets/georgi/execution.png": {
+    "hash": "9cb4916d3ed2a336994c72cc30c83553e83389ab705daf313a710618d5ce7363",
+    "quality": 75
+  },
+  "mobile-assets/georgi/fall.png": {
+    "hash": "b952be8c5f41d23ebe3c366713c678e0a864702a79ae26d701cab3e14b370aa8",
+    "quality": 75
+  },
+  "mobile-assets/georgi/fatal_blow.png": {
+    "hash": "ff1337d3136ba2bf074d6a308efa8ff073ace2740b894803a5fbf2a76c8c3f40",
+    "quality": 75
+  },
+  "mobile-assets/georgi/heavy.png": {
+    "hash": "cb62543e1695c6f87293d995a951028363d4e6e8c39f4e1e352af088eca5a34d",
+    "quality": 75
+  },
+  "mobile-assets/georgi/hit.png": {
+    "hash": "6e822d13f59c525ed68697677d7b903628d75245fef36e0d566f86b34af0a1fd",
+    "quality": 75
+  },
+  "mobile-assets/georgi/idle.png": {
+    "hash": "54c935fcd6ab3c19cd4fd5f49bfff5fbde89eb34b3ce0cffd2e4c9a10ca45fcf",
+    "quality": 75
+  },
+  "mobile-assets/georgi/jump.png": {
+    "hash": "0ebd01ad94822491f79e643220284f252a407e8b4e72724a21b49487fa76f72e",
+    "quality": 75
+  },
+  "mobile-assets/georgi/kick.png": {
+    "hash": "4207a7fcf6adb8fc809dc09176cdf7197f41d048a4eb314460ea88e12afcc917",
+    "quality": 75
+  },
+  "mobile-assets/georgi/light.png": {
+    "hash": "793f13efc0f390c46f9a39f880c1f7d3d4ba09104401db959da5232acd770061",
+    "quality": 75
+  },
+  "mobile-assets/georgi/low.png": {
+    "hash": "b5e51fc919d732defb05367f08d63691307d5757193199e50d9ab4d0ce7fdbf6",
+    "quality": 75
+  },
+  "mobile-assets/georgi/retreat.png": {
+    "hash": "db2e1543de95283d7589aee97667b5be9f7a5493264678fb8519648b25c1513e",
+    "quality": 75
+  },
+  "mobile-assets/georgi/rise.png": {
+    "hash": "216e8d5effcce51f9deccd1a888f148deaf16d4d9174385fa6214084349085a3",
+    "quality": 75
+  },
+  "mobile-assets/georgi/selection.png": {
+    "hash": "7e8e1b3d629692a80b04cdeb3de853f4741ae9417c86379566b304a3b46a1e46",
+    "quality": 75
+  },
+  "mobile-assets/georgi/special.png": {
+    "hash": "53baab34f47aad5f285d9b0b399bbaccd63aa9773eb7ec878d58deb43ad77c22",
+    "quality": 75
+  },
+  "mobile-assets/georgi/ultimate.png": {
+    "hash": "fbe86eaa91869bf977bcbde13174cd6831f18aa0ef271eef9333508bf52365a1",
+    "quality": 75
+  },
+  "mobile-assets/georgi/uppercut.png": {
+    "hash": "888f37cc3024fd1fb538ce098527f49b36bdbffa948affa42e3562d37a7f05cf",
+    "quality": 75
+  },
+  "mobile-assets/georgi/victory.png": {
+    "hash": "7c5d6d9a410ba9250b6aafdf73f44a1c7036b877c5997b29c3099f6a71e9baa0",
+    "quality": 75
+  },
+  "mobile-assets/georgi/walk.png": {
+    "hash": "2cb5389fa5496d07002858a889e31cb0fd7712e19b369e2fa04cf7f48dc137e7",
+    "quality": 75
+  },
+  "mobile-assets/georgi/walk_back.png": {
+    "hash": "5d44ae11816605c42ecf85be221ca751485086668d5f9c43c3c2f2e6b35728ed",
+    "quality": 75
+  },
+  "mobile-assets/hristian/air.png": {
+    "hash": "954ae531afdd9702d757f769b19c43429df498807b499a2b772868e7b9873180",
+    "quality": 75
+  },
+  "mobile-assets/hristian/block.png": {
+    "hash": "b30d1ae31eed2be552c6280001f4756ecc0e58244ef5a9ac178787b72f1f0244",
+    "quality": 75
+  },
+  "mobile-assets/hristian/crouch.png": {
+    "hash": "209f06ba9b008fb204ff1204e5ba163a93394278300bc7ec7fa0d98b3f16988d",
+    "quality": 75
+  },
+  "mobile-assets/hristian/dash.png": {
+    "hash": "c9936b07157e5b302c386e4b3bcdf7a30856d44b1a58931fc164abd09c5aa3d7",
+    "quality": 75
+  },
+  "mobile-assets/hristian/daze.png": {
+    "hash": "224b0863b9e9e81389e1b6e6ce28e49f009a64db69470017d186afb67ae5cc25",
+    "quality": 75
+  },
+  "mobile-assets/hristian/death.png": {
+    "hash": "767275a5292f066500e2090fc43bea07a6f22f1f031a8b3e08e2288c43ef67a9",
+    "quality": 75
+  },
+  "mobile-assets/hristian/execution.png": {
+    "hash": "31d33a9d4f0b32163f070e0e7f6ea641332b58b73377cc043158c7c838dbc3a0",
+    "quality": 75
+  },
+  "mobile-assets/hristian/fall.png": {
+    "hash": "80a68e2a5665123aea102fec207d824dbc0c3aec917ae67f067e7e1ff301bef4",
+    "quality": 75
+  },
+  "mobile-assets/hristian/fatal_blow.png": {
+    "hash": "5c48b69209040440d208a7220424a4926f9b5e12bef035ba737a035f6cbc7348",
+    "quality": 75
+  },
+  "mobile-assets/hristian/heavy.png": {
+    "hash": "ca41f80d827f74e04ba8463c2acc422b23b76c21513e0d03a21778970ece37d2",
+    "quality": 75
+  },
+  "mobile-assets/hristian/hit.png": {
+    "hash": "54b154f828c077075baf63780902221aa0b66a0d72b2f8fe82448ed2231e1a22",
+    "quality": 75
+  },
+  "mobile-assets/hristian/idle.png": {
+    "hash": "b9624584e234bf9bf05f4e26a9393154ed34dedbe5cdbf4665645b706e701dfa",
+    "quality": 75
+  },
+  "mobile-assets/hristian/jump.png": {
+    "hash": "278c598c6cc9ce75a7833305ffcef0fceaf143b3b13a8d00df9fc360986db0cd",
+    "quality": 75
+  },
+  "mobile-assets/hristian/kick.png": {
+    "hash": "3331ce22a6b6f7d95b552d917904afcf31d88434992cafaffb389711ef037740",
+    "quality": 75
+  },
+  "mobile-assets/hristian/light.png": {
+    "hash": "859f4d5e6efdd0330bdec72d141739304ff7c536c391d4d36751e3aafeea7e3d",
+    "quality": 75
+  },
+  "mobile-assets/hristian/low.png": {
+    "hash": "3331ce22a6b6f7d95b552d917904afcf31d88434992cafaffb389711ef037740",
+    "quality": 75
+  },
+  "mobile-assets/hristian/retreat.png": {
+    "hash": "1bdddc4ec219477113e93b1ccf76ea2ca796258178bf72118bc7da3da17954b7",
+    "quality": 75
+  },
+  "mobile-assets/hristian/rise.png": {
+    "hash": "097e1e01bebaa72a080efde0ad87cb73f794209b9dbea4e1f83a43db20134959",
+    "quality": 75
+  },
+  "mobile-assets/hristian/selection.png": {
+    "hash": "ae54a7a49c2e06d19c2ea93e26bb80532d4aac5d323a7156954245a70e7813f5",
+    "quality": 75
+  },
+  "mobile-assets/hristian/special.png": {
+    "hash": "cde4e4f256df4578dcbbdfe0ca9d3ab07dedf133c0b654f9fc569c60750fac83",
+    "quality": 75
+  },
+  "mobile-assets/hristian/ultimate.png": {
+    "hash": "5c48b69209040440d208a7220424a4926f9b5e12bef035ba737a035f6cbc7348",
+    "quality": 75
+  },
+  "mobile-assets/hristian/uppercut.png": {
+    "hash": "4b99869b050cc563c7c1d3c62392ee8da1de8a815f9e8ed3b568029611ee8c19",
+    "quality": 75
+  },
+  "mobile-assets/hristian/victory.png": {
+    "hash": "38c9ed27466c824eec988f5b1b480e2851f3671113eacf62681d59039c2ed652",
+    "quality": 75
+  },
+  "mobile-assets/hristian/walk.png": {
+    "hash": "d8c20081ee554824cf34ef52b67e754f83850aaa43f2f0a8b9ad65fbd08233be",
+    "quality": 75
+  },
+  "mobile-assets/hristian/walk_back.png": {
+    "hash": "d42b20570aa464a0a19031fe62325781bc9587818b146bc376e5e7a83ce86e0f",
+    "quality": 75
+  },
+  "mobile-assets/ivan/awakening.png": {
+    "hash": "2ec6ac653460f02c0ad47cc8658e4d4201efea22091a2cd2687515ae3982226a",
+    "quality": 75
+  },
+  "mobile-assets/ivan/block.png": {
+    "hash": "5bb75c9a0a06ca823e51af0986694dc8d8e692e93512e5532f9f07ce35a9a477",
+    "quality": 75
+  },
+  "mobile-assets/ivan/crouch.png": {
+    "hash": "87d9dc03d66f8c2e50e947e715aecad6c19426d4ce05bf10c52939dc13962b93",
+    "quality": 75
+  },
+  "mobile-assets/ivan/dash.png": {
+    "hash": "6866d4d963223d6d5edfb9318c748a185d5a31b5f01ef822c1c806f568cae1c7",
+    "quality": 75
+  },
+  "mobile-assets/ivan/daze.png": {
+    "hash": "4dfe294ef335c04b8cd6d2973fe6acd2606b1d14adaf1d4ce9ece045d4e48826",
+    "quality": 75
+  },
+  "mobile-assets/ivan/death-left.png": {
+    "hash": "a0da59f7fb18e7731c377a00c2180b1874c0237b142e27c6d90c05df66c71e8b",
+    "quality": 75
+  },
+  "mobile-assets/ivan/death.png": {
+    "hash": "9fbfde492bb30075c76dc2a6653ae6364dd53dea19bf68eb11a394be55a49033",
+    "quality": 75
+  },
+  "mobile-assets/ivan/execution.png": {
+    "hash": "fafd3c29c7ae26a19fda7c74352e8df6da892f5c2a09e7568fcd6a581dfcc36b",
+    "quality": 75
+  },
+  "mobile-assets/ivan/fall.png": {
+    "hash": "ae5136a77b734ca2c971e0fc67c24961299655b09e76a3f394f2e7e3eaf68179",
+    "quality": 75
+  },
+  "mobile-assets/ivan/fatality.png": {
+    "hash": "567b3658533d42d8273acb7f65b53f990f67ed088cb4bcc1debdefc4bbb1f6ea",
+    "quality": 75
+  },
+  "mobile-assets/ivan/grab.png": {
+    "hash": "05a5f7ae8c0bc9da3b35f8e7f426ae8f91d3ffa4eb3ea34bbb6e46e86c3bd9d8",
+    "quality": 75
+  },
+  "mobile-assets/ivan/heavy.png": {
+    "hash": "a3536d3b8c189fdee9e33e4904a94da2b5c9bc12c32021829d48c51b4b87ca5e",
+    "quality": 75
+  },
+  "mobile-assets/ivan/hit.png": {
+    "hash": "7a89dd8052453f2332a2444394cc1e82b22a376b3137dda51e452181e6952086",
+    "quality": 75
+  },
+  "mobile-assets/ivan/idle.png": {
+    "hash": "98fb11ca626ad4baee3b48dfa41b4aef5f1e6a51dd4afcaed82864f237d4fae7",
+    "quality": 75
+  },
+  "mobile-assets/ivan/jump.png": {
+    "hash": "67ad674c0a81ad733a861ea61df9e54f4b6a26cb79a0df7ff1685a5af3f0a282",
+    "quality": 75
+  },
+  "mobile-assets/ivan/kick.png": {
+    "hash": "b1dc2bf7d1ec5b8ec41906e68ef37f87d0fd39abc280398a389f43770a582aa7",
+    "quality": 75
+  },
+  "mobile-assets/ivan/lastbreath.png": {
+    "hash": "d2498e2f36dbe8414ed088d33efbcc7ad29e0607cae1b34e9be6e9f1f142f003",
+    "quality": 75
+  },
+  "mobile-assets/ivan/light.png": {
+    "hash": "04fbada86e4b58d8339e954b3cd6524e402dd5a143b36f1c4735be01e31958ea",
+    "quality": 75
+  },
+  "mobile-assets/ivan/retreat.png": {
+    "hash": "5e6abc7e000aa145f9ee5840b3bccb9782d9e8db6cf4131dcffa41399b02b3ed",
+    "quality": 75
+  },
+  "mobile-assets/ivan/rise.png": {
+    "hash": "134c6c990fde6b89a9ac1de3719552e8fbbfe9d0c1fdb3dba5345c282d0bc08b",
+    "quality": 75
+  },
+  "mobile-assets/ivan/selection.png": {
+    "hash": "98fb11ca626ad4baee3b48dfa41b4aef5f1e6a51dd4afcaed82864f237d4fae7",
+    "quality": 75
+  },
+  "mobile-assets/ivan/special.png": {
+    "hash": "e5e616f2adc4c988f24c810dd072153771661a7459ee7374b680680b4586d8bc",
+    "quality": 75
+  },
+  "mobile-assets/ivan/ultimate.png": {
+    "hash": "2546c66b2077b6ebef8d4080dfd9416ed44b3aa100984ae592369bd16fdf2c1b",
+    "quality": 75
+  },
+  "mobile-assets/ivan/victory.png": {
+    "hash": "960337b61d09ebb847ae99007a8d4f191ef507afef775e9fa28da41c80ef15ce",
+    "quality": 75
+  },
+  "mobile-assets/ivan/walk.png": {
+    "hash": "5408944cb0e8c8944fb966f7c33c8aab86d124d70e2f22c17f28bc44aa9b979b",
+    "quality": 75
+  },
+  "mobile-assets/ivana/air.png": {
+    "hash": "874ef5765153ac4f00b60eb3912689a488c7cfc3e827bcf8d85778fa634ae2ac",
+    "quality": 75
+  },
+  "mobile-assets/ivana/block.png": {
+    "hash": "833cce8b19e5f15279fb1051d0332397d4066a582a6cd58d8d62e2a7c3d9671d",
+    "quality": 75
+  },
+  "mobile-assets/ivana/crouch.png": {
+    "hash": "ea729dd12457fa5caa1e724d1341d079bb7b432a2f1a24c49e43cba556e85e7a",
+    "quality": 75
+  },
+  "mobile-assets/ivana/dash.png": {
+    "hash": "581cf9c152db1e1c17b01145e12a934ee64547344fcd48df84f6e44e02b7d58f",
+    "quality": 75
+  },
+  "mobile-assets/ivana/daze.png": {
+    "hash": "920653edde7a5b2a73797de14b4a059c28c77b2894116bae1f1176e7804482cd",
+    "quality": 75
+  },
+  "mobile-assets/ivana/death.png": {
+    "hash": "68cd54cb137f5b23a5a92b23eb99d45644aa1c1625b5d01839b3748e27aa719b",
+    "quality": 75
+  },
+  "mobile-assets/ivana/execution.png": {
+    "hash": "76b281036d3f6a908bca029207d3e094f0a9ee2f9475ea2d6fddcdb178200ce8",
+    "quality": 75
+  },
+  "mobile-assets/ivana/fall.png": {
+    "hash": "b9611f00b19728cce6af145b582abfa0b8d079d0dde326c0bcbe00d7ff1d7ef5",
+    "quality": 75
+  },
+  "mobile-assets/ivana/fatal_blow.png": {
+    "hash": "76b281036d3f6a908bca029207d3e094f0a9ee2f9475ea2d6fddcdb178200ce8",
+    "quality": 75
+  },
+  "mobile-assets/ivana/heavy.png": {
+    "hash": "9f086cf425f8262702d601ea182f91ca32dd5f3079db824e594c6784a667304e",
+    "quality": 75
+  },
+  "mobile-assets/ivana/hit.png": {
+    "hash": "a710f83e0a3303e3c9c40e46d953c0cd453358e4f3278b539a57026ba2551960",
+    "quality": 75
+  },
+  "mobile-assets/ivana/idle.png": {
+    "hash": "decba886b39490cb4e345c4fc61981061778e352c4575c21f15732ed89f2c9cb",
+    "quality": 75
+  },
+  "mobile-assets/ivana/jump.png": {
+    "hash": "da5306e9a03b48bb28c674625eff71fbcff7d2ef11154c6ec3fd7be4e401fab9",
+    "quality": 75
+  },
+  "mobile-assets/ivana/kick.png": {
+    "hash": "3d17c62d5d1cb1681c0859cf379bae089df32b01a798e198e0f573f89ee33afd",
+    "quality": 75
+  },
+  "mobile-assets/ivana/light.png": {
+    "hash": "18daf230b3cbcdc216555e31b3f3090a5f5d74fcdd8cd95cf7b40f5024a8f33e",
+    "quality": 75
+  },
+  "mobile-assets/ivana/low.png": {
+    "hash": "6e100e354ae574bf746c115c4e67009eccd6be7db5b23196d6cc5ab5dabe0a67",
+    "quality": 75
+  },
+  "mobile-assets/ivana/retreat.png": {
+    "hash": "f89fe08a27b2025e4b42b9405fdcdfc3c88f0c99e011fa08d5ca480ee6701945",
+    "quality": 75
+  },
+  "mobile-assets/ivana/rise.png": {
+    "hash": "fb8b2241fd0e62395fea6416cec7aeff08f4b26870752ab6b777900aa078faf8",
+    "quality": 75
+  },
+  "mobile-assets/ivana/selection.png": {
+    "hash": "b0a26c2e09b0bc45ba6b5facd0485597c6d948dd43ccfe3cad1c00dc69a59587",
+    "quality": 75
+  },
+  "mobile-assets/ivana/special.png": {
+    "hash": "e4d3d1e22488e549c48ed3ef5a9239fcd747d13abcea5cb361c3d8ddd424610e",
+    "quality": 75
+  },
+  "mobile-assets/ivana/ultimate.png": {
+    "hash": "76b281036d3f6a908bca029207d3e094f0a9ee2f9475ea2d6fddcdb178200ce8",
+    "quality": 75
+  },
+  "mobile-assets/ivana/uppercut.png": {
+    "hash": "6004256c7e0469feb1409f6287807ee42c8de1ca18f81e5fb097c92127726aad",
+    "quality": 75
+  },
+  "mobile-assets/ivana/victory.png": {
+    "hash": "d05f65fbb308db396563045efb8d9c60646cbb93f3009a09f7a5b150c7b12960",
+    "quality": 75
+  },
+  "mobile-assets/ivana/walk.png": {
+    "hash": "d1daf7738ffcea4004781c11493bca0aac6b7dbf6f18e391df3ed5963cda00e0",
+    "quality": 75
+  },
+  "mobile-assets/ivana/walk_back.png": {
+    "hash": "d1daf7738ffcea4004781c11493bca0aac6b7dbf6f18e391df3ed5963cda00e0",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/block.png": {
+    "hash": "55244827fad7bb2cfc063931440658660b30c715ae559c71cf8983dec77750a4",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/crouch.png": {
+    "hash": "f1ad899cc428a98ad5a4291e16e6889ea2165c7ea80b0f34692368f935457f8c",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/dash.png": {
+    "hash": "943e44ccde3a67ce4ce3c2e722f51ab1a46a4cacebaff577a6c1874e4b78f511",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/daze.png": {
+    "hash": "7608bbfd4aab69fa19cb44e37b8b6b7c3d6657343d8ad3948789bf428dc1ae6a",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/death.png": {
+    "hash": "700a37a07d32028e8af8439aa4e56f72ce2e859d66a7640c995acb1d116ca452",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/block.png": {
+    "hash": "7ac33a19962e05ce4ca098c90c54befb13558d2b0c65876d8443cbbe307116c2",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/crouch.png": {
+    "hash": "dc92994e5146fccc169b14a49bed12c6b14ad953b3d399d7ed8ecb5531b3a7c6",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/dash.png": {
+    "hash": "3028c621f140c56f302d1100eb283eff624d3886cbfb797c27391f52ec11c9fe",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/daze.png": {
+    "hash": "859db9c59e3fec42f596c157de21f20347bb79e4e39a9b5688c1db3d3e534cf2",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/death.png": {
+    "hash": "0c6cbde5cd66a06ceb3692aa3075e687cbe643187366140737c02e4bcb4a60ec",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/execution.png": {
+    "hash": "79dfd10209ff07fec5606cc8e3564703d3c3e17900bcf99c53daae28d8f1961c",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/fall.png": {
+    "hash": "9400c0baae4b76b43ff9642d244469629841644c3de206174c3c054639b1c862",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/fatal_blow.png": {
+    "hash": "50a81986d197ed49714f4a85bbbb6ba73ecad3c2c0e8372c9d358e595f72ac61",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/heavy.png": {
+    "hash": "fbc1f6b28a812364b75f8a60386fec3e1ff7d86e030ae281e07306bd6fe21f0f",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/hit.png": {
+    "hash": "c0cfeb821fe623ffa469f3c43c7308533561e5668eecd9d1023881070a91a4a7",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/idle.png": {
+    "hash": "6bf547b3e6762e7b9d939a3e81122ffc4dc0a3002db37ed0d99bec8d47148c80",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/jump.png": {
+    "hash": "6a3c10d1ab22af793299f171648583fb7c567aa5e5e5cd9aa9f5987644a5488e",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/kick.png": {
+    "hash": "e609edff350a8ca624bfb64416edde66eab2c25799fe9fd5812b8410402d7ccb",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/light.png": {
+    "hash": "02a13519836256292ab25a6137bae5cffcb8eb7de733a017a9e44eb4e5700642",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/portrait.png": {
+    "hash": "84c73d789b58caa1906c6854e5cde9b8cb72cafe1e21b98d6ca5910dbfdd2c8b",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/projectile.png": {
+    "hash": "9fdf9e39f968b2955e6c15dd2b80e097b696786d3e0828d9934a42108042070e",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/retreat.png": {
+    "hash": "0c662067bb594d60eff3400cbc5eab022d6b2c73b0f48b490b6a2e62eb9e2782",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/rise.png": {
+    "hash": "ab60d006393b50428de500e50fc87b96ac1e06469ed03304d1b4a8af9e86b599",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/selection.png": {
+    "hash": "07bb00df7fe7c8bc6fd70c8e22c0debe1cb70dae69c8c41c02c5bb7f2ac9c44a",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/special.png": {
+    "hash": "ff7d6ba7d6e31eefe9739e3586e7add178ea82754d031c954af495646f8fbdb1",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/uppercut.png": {
+    "hash": "31aff1bd0d023ed63bee81558dedc991628c4a86d5601c1e0cb453558d19f018",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/victory.png": {
+    "hash": "b2b77c995ca85b207b1f6e424814a4606cc9382b9adaeec3939fb143cc038e30",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/draft/walk.png": {
+    "hash": "500f02e7e59400d507e2ed895e4df0a1ff6156b062b25f165d950692c3613f79",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/execution.png": {
+    "hash": "2b2964b3329d763328b9ff9e5384fcd54feed4d3fce1328a499e72198721b69c",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/fall.png": {
+    "hash": "4f3986878c30f51063d0748b2ca364777d229d01b65713e4c34f2de256600334",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/fatal_blow.png": {
+    "hash": "e2f20155797cc778acb8d037fea90df8fea547184da425da45177527e6cdfa67",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/heavy.png": {
+    "hash": "d5fb1654e4aec9c76f6748e24abd2facdcd8aee8a46423e32c6326402e78dba9",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/hit.png": {
+    "hash": "8e4a93e0b23dc4d6f1a7a8b8310cda91144e6525c102efb5801eb779802393e4",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/idle.png": {
+    "hash": "ee88330f71307c19424ec9af8c2c174eca6fa8a1f02743ad5a5126a18842feb1",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/jump.png": {
+    "hash": "6921d9eedff9438034c1857d92a057f47e9150366053d4cea803700220321049",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/kick.png": {
+    "hash": "3b21bed927ecce6dd0980370aeaf4836491b9ce972b43f0bb471b2b6f220770b",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/light.png": {
+    "hash": "6687cb9bbc2d4b982d880f180e213afcfe88f0c5fb684e98a25bbeda4707f3ce",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/retreat.png": {
+    "hash": "eb3287ef04b8c06ef5294f5c91c24b7c0de05e02b1ff56785aacc2be5458abe1",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/rise.png": {
+    "hash": "ea336a4c18a075e374379cef16fd3a9d92d448432bd8d59d3b03ad5c1eebe0cc",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/selection.png": {
+    "hash": "8223c9382c62b4d8484d06ff8587a671b56ff6e2abc8f725cf855aeb496d2a25",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/special.png": {
+    "hash": "2e20db16865b4b637286daeacdce4f31d089232a60f3da108a819f1f0c22baf7",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/uppercut.png": {
+    "hash": "f93b22560aefbf71140d1806e2e32efe3258cd417b70b02728cbf52444b461f5",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/victory.png": {
+    "hash": "8c4d6109f8bd7f2a5aa7b34492e2a2f869ddc401a75ae290051599bcdff9b95b",
+    "quality": 75
+  },
+  "mobile-assets/madzharova/walk.png": {
+    "hash": "31f8dc2f72ce56f7ab7af029171506a666e99727f211040c9255e6c749f3c67d",
+    "quality": 75
+  },
+  "mobile-assets/toma/awakening.png": {
+    "hash": "6395471ad0c1680b0d5f3869b6f6bb92f743a622770f1f741a06d10af8cdf053",
+    "quality": 75
+  },
+  "mobile-assets/toma/block.png": {
+    "hash": "40213e4ea540258b6a6d6ed95e9d2bde9d753fb0bc1ea8045de508c05cc6c0d3",
+    "quality": 75
+  },
+  "mobile-assets/toma/crouch.png": {
+    "hash": "ab1207566a4f92fee346a6a784a5493efab9f00126a98a07fb6d629baf988fb4",
+    "quality": 75
+  },
+  "mobile-assets/toma/dash.png": {
+    "hash": "47aa45f7087afdc8cb930629b2adc090599cc4001f36da535c46ca66b90cb289",
+    "quality": 75
+  },
+  "mobile-assets/toma/daze.png": {
+    "hash": "2021f407def41aa960f5dc2793c73d76993dc67ade85196bdfb53e4b99531b88",
+    "quality": 75
+  },
+  "mobile-assets/toma/death.png": {
+    "hash": "4100747df89ae8cb2392c1a82ac8dadb89e59ac94acdb65564924158617cdb73",
+    "quality": 75
+  },
+  "mobile-assets/toma/execution.png": {
+    "hash": "e3f492d81ace6e44f9c982fa56d861b74c19f74aef3726dd3125eae590aecfaa",
+    "quality": 75
+  },
+  "mobile-assets/toma/fall.png": {
+    "hash": "c63344254036ca0d70be2283764a902601337d1cadd65b93993b4c1c12f5a199",
+    "quality": 75
+  },
+  "mobile-assets/toma/fatality.png": {
+    "hash": "4100747df89ae8cb2392c1a82ac8dadb89e59ac94acdb65564924158617cdb73",
+    "quality": 75
+  },
+  "mobile-assets/toma/grab.png": {
+    "hash": "adf0930c48017a1dd3ccc5d6a35ed88f56ffc1534e20399861ee1746bce6fee0",
+    "quality": 75
+  },
+  "mobile-assets/toma/heavy.png": {
+    "hash": "8948eb8cf250edaa515dde1abadcf1dad8c05daf6cb89fadf9f3f31cfd45452c",
+    "quality": 75
+  },
+  "mobile-assets/toma/hit.png": {
+    "hash": "be6feecb54d273b3e76224fd9aa7ad3595eb19191403e83905764d17fe4d42a2",
+    "quality": 75
+  },
+  "mobile-assets/toma/idle.png": {
+    "hash": "edb4af12e0ee95500644cc6ce5856df8da38797bee2b2176bd6966a67ca60e93",
+    "quality": 75
+  },
+  "mobile-assets/toma/jump.png": {
+    "hash": "b48a8ba33dbba052abc823c9488c7c2929981f6878d8fd3879ed457d6acedb0e",
+    "quality": 75
+  },
+  "mobile-assets/toma/kick.png": {
+    "hash": "7da4d4caa390511932acc1dec5c619b0a0d805fa5b050a6f4fb0f3ff15ce216d",
+    "quality": 75
+  },
+  "mobile-assets/toma/lastbreath.png": {
+    "hash": "db8328259b4e39813cc6263f3dab7998dad67660d32b8104b7f7a61172b960a0",
+    "quality": 75
+  },
+  "mobile-assets/toma/light.png": {
+    "hash": "4687e8053f4fcc0f2516e2d714ce908461350bd72fc40fc9f203a90afcdd1d39",
+    "quality": 75
+  },
+  "mobile-assets/toma/retreat.png": {
+    "hash": "a57c6f706cf231132cbb7d9f1acdc4a3d5af8d488215badcc82872550adcf4c0",
+    "quality": 75
+  },
+  "mobile-assets/toma/rise.png": {
+    "hash": "f60d292f7e04b8ebcd1b8dcafcfb344433bf81f7f7669869328935649748c9ae",
+    "quality": 75
+  },
+  "mobile-assets/toma/selection.png": {
+    "hash": "b32f2cf9bdf1d65a16f2ab763014e238aef3c659056e38a061db53fb2562b477",
+    "quality": 75
+  },
+  "mobile-assets/toma/special.png": {
+    "hash": "e3f492d81ace6e44f9c982fa56d861b74c19f74aef3726dd3125eae590aecfaa",
+    "quality": 75
+  },
+  "mobile-assets/toma/ultimate.png": {
+    "hash": "c3e254e675ddbb98608e97809fcd83c529efdc76490381a1e779c3fb0a241032",
+    "quality": 75
+  },
+  "mobile-assets/toma/victory.png": {
+    "hash": "9f3f8252bdcc368d6d424477b3aa2896e23e0e690d9e95d77d1f03b74fbd8e09",
+    "quality": 75
+  },
+  "mobile-assets/toma/walk.png": {
+    "hash": "5853412377b36566fd26a6a1e422f435d233d05d22f67bec1e3404a8dd112519",
+    "quality": 75
+  },
+  "mobile-assets/vfx/andreeva_execution.png": {
+    "hash": "41ce718f00107e8f85ea9a736fa5c8fad02bf9902d83654540332c27a18715ec",
+    "quality": 75
+  },
+  "mobile-assets/vfx/andreeva_special.png": {
+    "hash": "b949cd86e53196e6229e5e59d872b0f0fdd4595827158c829d66f0fcabe883af",
+    "quality": 75
+  },
+  "mobile-assets/vfx/block_shield.png": {
+    "hash": "3133086c90017f312ffeaed7e809f4239bf373171d6b7cbc978c219efebd54a7",
+    "quality": 75
+  },
+  "mobile-assets/vfx/daniel_fist.png": {
+    "hash": "175b74bd59adb4d4f7f883908e247540be0ca39d0a9ba823f5cced37fb5c43f0",
+    "quality": 75
+  },
+  "mobile-assets/vfx/evelina_projectile.png": {
+    "hash": "8ed0ce908a677ef99063bd563442efb63935058aea7e96d77d0ef7ba73957c16",
+    "quality": 75
+  },
+  "mobile-assets/vfx/fatal_card.png": {
+    "hash": "1903be2cfd349fc5417a36f93389c3b078ccd38c76682e2d5f2f1c39b0c47568",
+    "quality": 75
+  },
+  "mobile-assets/vfx/fatal_grade.png": {
+    "hash": "7c415416d1ab61d6ee0e544b2ec64f53028ae61f30c4197e9d98e73c43ad0fc7",
+    "quality": 75
+  },
+  "mobile-assets/vfx/fatal_heart.png": {
+    "hash": "fb96f37504a85a96b779c8702355f36180053df46d62950ce07120850198bf1d",
+    "quality": 75
+  },
+  "mobile-assets/vfx/fire.png": {
+    "hash": "a8d8f12075ae59ebb66c7813b1cbbe254fe58297781d3d64d0badaab5f130e0a",
+    "quality": 75
+  },
+  "mobile-assets/vfx/georgi_projectile.png": {
+    "hash": "c69cf8e29550a491d7472fe33ad471676e8919de4e76c0945df3989a197d72ac",
+    "quality": 75
+  },
+  "mobile-assets/vfx/green_explosion.png": {
+    "hash": "b44c66132734de26834e9ac93b62b8104d65763c2d9583f20680dced5a7cb3a9",
+    "quality": 75
+  },
+  "mobile-assets/vfx/green_portal.png": {
+    "hash": "216967491ee6f981d030fea77612f92a31b9a104d48183c160120222b4dfe60d",
+    "quality": 75
+  },
+  "mobile-assets/vfx/green_slash.png": {
+    "hash": "a4bfc0e40af2d78a6f7275f4e4ab2b6c60cf2736b5cba2d9fe905d0c65604647",
+    "quality": 75
+  },
+  "mobile-assets/vfx/ground_impact.png": {
+    "hash": "6ce0abddbd7b6e0dd0eae455c68f222bc208ff5945e34b045465b51e097bcea8",
+    "quality": 75
+  },
+  "mobile-assets/vfx/hit_impact.png": {
+    "hash": "ebd6e8e3083b3d685901ba4bd6ac712df994b5483946b92a06b075b1cd395dfc",
+    "quality": 75
+  },
+  "mobile-assets/vfx/hristian_projectile.png": {
+    "hash": "a99da437ea50325c5ba5db19bd20b120116882fa40e5e6e6ac4fb4eb32f91d9b",
+    "quality": 75
+  },
+  "mobile-assets/vfx/ivana_projectile.png": {
+    "hash": "08ab6bf3647bbcb9c1763540b163688c4eda2d8f7ae8cd54a29320e08d3bc1a7",
+    "quality": 75
+  },
+  "mobile-assets/vfx/lightning.png": {
+    "hash": "b55f60def86111bbb29771511636d53ed3120a9b7b8200795d09de1d020a1cce",
+    "quality": 75
+  },
+  "mobile-assets/vfx/madzharova_projectile.png": {
+    "hash": "2d93c2c9d10b053502264e95b05b6a8a5cda14e3012b3e09aea032a899ec17a9",
+    "quality": 75
+  },
+  "mobile-assets/vfx/purple_awakening_aura.png": {
+    "hash": "886a16bc51c017d5ad802cf06e69343778911b77b3bed24d3a2ed44a47c2a24c",
+    "quality": 75
+  },
+  "mobile-assets/vfx/purple_explosion.png": {
+    "hash": "6421760c2bce0d4e4d839f75e944cf5cee80314769d58f0362f7add3c25b472e",
+    "quality": 75
+  },
+  "mobile-assets/vfx/purple_heart_projectile.png": {
+    "hash": "27ec0fef120464ceb813a37296f00c38fe25113e4197657a12f6942f26d3b97b",
+    "quality": 75
+  },
+  "mobile-assets/vfx/purple_portal.png": {
+    "hash": "25678c14bf34c41dc4e27083111fb98974269bd8ec85e9e9cb3924963abf05b2",
+    "quality": 75
+  },
+  "mobile-assets/vfx/purple_slash.png": {
+    "hash": "117a32ed95a66be5a0a988a69abecefb3456a31f4e2809d72bca053e30314022",
+    "quality": 75
+  },
+  "mobile-assets/vfx/red_awakening_aura.png": {
+    "hash": "6362e7f10e33a60ff02dd7095cede2f19e4163a27c1a1875d0fc8f5fba996f17",
+    "quality": 75
+  },
+  "mobile-assets/vfx/red_card_projectile.png": {
+    "hash": "3e3c42ce825f144575cd18c885639f2492bc07b74964808addae22053a42f2e1",
+    "quality": 75
+  },
+  "mobile-assets/vfx/red_explosion.png": {
+    "hash": "296dac3b14f55d4d9921d9f4477254ad70fff15a2430c374881e177e45f3ded4",
+    "quality": 75
+  },
+  "mobile-assets/vfx/red_grade.png": {
+    "hash": "b7afdbbd28384ab3c83066a060f42e5054074b5070abfc569375feccd89e1b38",
+    "quality": 75
+  },
+  "mobile-assets/vfx/red_portal.png": {
+    "hash": "90b54fce3daec3242cb60d79af8698d9bb33aaee378ef3aa62b39c3e00eeb36a",
+    "quality": 75
+  },
+  "mobile-assets/vfx/red_slash.png": {
+    "hash": "cff49763ecd1ee590d4126659d0602f945692ec98a4a674e76765888c37a0be6",
+    "quality": 75
+  },
+  "mobile-assets/vfx/roulette.png": {
+    "hash": "034200bb94c01239ea4f0f9a94d1f92fd486272adb2d17374e83a8f877cc7c26",
+    "quality": 75
+  },
+  "mobile-assets/vfx/smoke.png": {
+    "hash": "b654ea12d7666ddc448984d21d1365819b2fa4861d62e7d4d76843d3a1efb2b7",
+    "quality": 75
+  },
+  "mobile-assets/vfx/viktor_explosion.png": {
+    "hash": "d80e0b15b430fdaae39adac26285f6d09a78a8405293b6d0165575044b97aaf6",
+    "quality": 75
+  },
+  "mobile-assets/vfx/viktor_jet.png": {
+    "hash": "629cfdcef14f3a060a7457f9cb9a299206bc3580f63bc1d8a2b2db73f502cdc0",
+    "quality": 75
+  },
+  "mobile-assets/vfx/yanita_projectile.png": {
+    "hash": "0e11d0a0aff6c61b298d31988e315e5eba8332d37030c6cb8a1e82ca7989ca25",
+    "quality": 75
+  },
+  "mobile-assets/viktor/block.png": {
+    "hash": "b317bff3f0f31646f393abb76e91da2aef986521ac8e2ec62c1699d182ee8cc0",
+    "quality": 75
+  },
+  "mobile-assets/viktor/crouch.png": {
+    "hash": "2bf2ff1a4adc0ef763a1fdba828361a0a5a15e65ac6923f9af91d83476f42434",
+    "quality": 75
+  },
+  "mobile-assets/viktor/dash.png": {
+    "hash": "52f432a8be14086f14833ef90f6f888cb6199d1d487c862f162b5c3c699c4188",
+    "quality": 75
+  },
+  "mobile-assets/viktor/daze.png": {
+    "hash": "c2d81e894761869e5c512f376a7648dd93ad4453e8bd0dd54cb73d7331518ee6",
+    "quality": 75
+  },
+  "mobile-assets/viktor/death.png": {
+    "hash": "b6b901071ecca9d2b1d406f43b210b84ad857426fc1c6c4765a2120336d6ebc7",
+    "quality": 75
+  },
+  "mobile-assets/viktor/execution.png": {
+    "hash": "3567358849c97594083c255d1a9525fbb4a6a55f226b775f33086816482209cf",
+    "quality": 75
+  },
+  "mobile-assets/viktor/fall.png": {
+    "hash": "575169692c2eb1b7e68ef43bdac92de4ff5b9b2d4269c0bba16cfd3ae4ea6631",
+    "quality": 75
+  },
+  "mobile-assets/viktor/fatal_blow.png": {
+    "hash": "038523c2fda5de68c4af3ff52904cca12a37211ca4e2a1e22ddbb10dec607571",
+    "quality": 75
+  },
+  "mobile-assets/viktor/heavy.png": {
+    "hash": "bc13a85ca9f505ef6215b88dfc363707b284fa4dff1b454e936cea45b05ec3f6",
+    "quality": 75
+  },
+  "mobile-assets/viktor/hit.png": {
+    "hash": "4d2c7306958828f7d3050f3016e694ae963c2459f3eb86b9b8dc4bd75064bb92",
+    "quality": 75
+  },
+  "mobile-assets/viktor/idle.png": {
+    "hash": "043b3ad52cd8036519eca3f42a505d9eec7141d31ac57b5fdc04b1425e23c78b",
+    "quality": 75
+  },
+  "mobile-assets/viktor/jump.png": {
+    "hash": "335dbab1ee88740fea778da7163b4dfbc0aa87bd5536c7e6c8028e7820b0078f",
+    "quality": 75
+  },
+  "mobile-assets/viktor/kick.png": {
+    "hash": "77364999ea857d116893a20335f64faca43392d457a4d2e9dfadad91bdca0993",
+    "quality": 75
+  },
+  "mobile-assets/viktor/light.png": {
+    "hash": "ee271849cee1b0f2d3a117f0a3a4c0b5d67436d8bee267246dae039c0ea96b5c",
+    "quality": 75
+  },
+  "mobile-assets/viktor/retreat.png": {
+    "hash": "e067a26166977ead2d46330955590c2e2487cc2be5f48a77dd0c6a1db58d966f",
+    "quality": 75
+  },
+  "mobile-assets/viktor/rise.png": {
+    "hash": "468e2179694df0e02839e219cb71f6b8f4de1d5600f7e76a158277079b1ee64b",
+    "quality": 75
+  },
+  "mobile-assets/viktor/selection.png": {
+    "hash": "9ad672f3aab1621e044c931312214ef254542e6d37fe622a4374fbd42c0199dc",
+    "quality": 75
+  },
+  "mobile-assets/viktor/special.png": {
+    "hash": "b49d34d8d840a5dfb03ffadc38e1f8dd35bbdb556eb1a45cfaf9a9f2043c64fe",
+    "quality": 75
+  },
+  "mobile-assets/viktor/ultimate.png": {
+    "hash": "cc8c28632e32d585c048dd39503df7a68889dc387b29be6a26f1e83c49918114",
+    "quality": 75
+  },
+  "mobile-assets/viktor/uppercut.png": {
+    "hash": "90110026f0da1f1451f357bf2c8d00e9e570f9326698c32d5b63064678465beb",
+    "quality": 75
+  },
+  "mobile-assets/viktor/victory.png": {
+    "hash": "ce64212b15baf743bf586b3625098aad59c8729746e7ed252ee177ed8a3c567f",
+    "quality": 75
+  },
+  "mobile-assets/viktor/walk.png": {
+    "hash": "61ca00466d2173c459f0c9e348ac8318eae8bd35be37ac8699bb215bbc11ce3c",
+    "quality": 75
+  },
+  "mobile-assets/yanita/air.png": {
+    "hash": "3c156fa3aecf2812910d6462285e791f57d4af90d1040a7a798e4c2ee40bc216",
+    "quality": 75
+  },
+  "mobile-assets/yanita/block.png": {
+    "hash": "278a06a047cb74c3b276314d646651ffe992c5ec2b01a83e9169ca3dd6bf359a",
+    "quality": 75
+  },
+  "mobile-assets/yanita/crouch.png": {
+    "hash": "cfa9369ffd3530bf5d276d03d87d4a02e2a88b3352d3f7f88ef66f7a19fdfb4b",
+    "quality": 75
+  },
+  "mobile-assets/yanita/dash.png": {
+    "hash": "35cc3b5492a7431cb5be0d42292e6eba5ddd6c08fb34aa16de348f0fe94bb49c",
+    "quality": 75
+  },
+  "mobile-assets/yanita/daze.png": {
+    "hash": "962036e526f2d46c3cd4477ee079f6114ac14ba8fb1107a3280daed5ca438f0b",
+    "quality": 75
+  },
+  "mobile-assets/yanita/death.png": {
+    "hash": "fe2f8117b356be73bcce81137b0bb93f112195f57fb106731449ebd1f74d24eb",
+    "quality": 75
+  },
+  "mobile-assets/yanita/execution.png": {
+    "hash": "1e667606ba6690bb4a806fc1f443079eb036969c94f8f2c23d6427f9dcd79629",
+    "quality": 75
+  },
+  "mobile-assets/yanita/fall.png": {
+    "hash": "10179c3d4f92149be962a1c2946eb03e5bf0cb212f460c9a1e3e1580c60c4ce5",
+    "quality": 75
+  },
+  "mobile-assets/yanita/fatal_blow.png": {
+    "hash": "1e667606ba6690bb4a806fc1f443079eb036969c94f8f2c23d6427f9dcd79629",
+    "quality": 75
+  },
+  "mobile-assets/yanita/heavy.png": {
+    "hash": "7fbedf4d22b7dff491a4250ec1a5b208ed6e02c753a1b0fd98f17a3420c2c822",
+    "quality": 75
+  },
+  "mobile-assets/yanita/hit.png": {
+    "hash": "cbde6595923e0d41313f68816d9dcf9bf3b0aadd6099f0ed351bc346f22b117c",
+    "quality": 75
+  },
+  "mobile-assets/yanita/idle.png": {
+    "hash": "55c8728d7cba686716da4d6b905df48a42a324b4efb8ebd17228fcdee76f76fd",
+    "quality": 75
+  },
+  "mobile-assets/yanita/jump.png": {
+    "hash": "e718e712fd3912f74d32b4712bdd80b72dae0a4b6b5e3d68f1f6cd8f6c4cf050",
+    "quality": 75
+  },
+  "mobile-assets/yanita/kick.png": {
+    "hash": "b4435314b39e4cc47d03238cc75cf8da93aa65e6c2dd2aec2286403e8be947b1",
+    "quality": 75
+  },
+  "mobile-assets/yanita/light.png": {
+    "hash": "3462e0e1aafeafb805d058b87042beafb713119805455dcccee4258b020d05ff",
+    "quality": 75
+  },
+  "mobile-assets/yanita/low.png": {
+    "hash": "033c0e1c90ec4d971568096eb72623ecafd2f2c0a910f080233b55024e735b35",
+    "quality": 75
+  },
+  "mobile-assets/yanita/retreat.png": {
+    "hash": "ad5cc60ee207eaa3d53d879c57e0731622b29f6e19c432d821c95e1f24e34371",
+    "quality": 75
+  },
+  "mobile-assets/yanita/rise.png": {
+    "hash": "0c16ee4dd4525419f69fe9a29f701034b523c551da35b411f89a656a32c9afe4",
+    "quality": 75
+  },
+  "mobile-assets/yanita/selection.png": {
+    "hash": "69cc1f08db029f42bb59d160cd1888892de5d2c135a3a31bf859dc9662b957aa",
+    "quality": 75
+  },
+  "mobile-assets/yanita/special.png": {
+    "hash": "c52b21221c7199686525163d3ca5e9b3cc140e628f528f4d35165fbddac26cdb",
+    "quality": 75
+  },
+  "mobile-assets/yanita/ultimate.png": {
+    "hash": "1e667606ba6690bb4a806fc1f443079eb036969c94f8f2c23d6427f9dcd79629",
+    "quality": 75
+  },
+  "mobile-assets/yanita/uppercut.png": {
+    "hash": "fb61181b12ef454d0bf85428eadba9e8385496409feab39570fcbde4341e3aa8",
+    "quality": 75
+  },
+  "mobile-assets/yanita/victory.png": {
+    "hash": "1be736c0a2293ead744f50bcaf5e087967c4018bf7af115fd6fead4b08af8ace",
+    "quality": 75
+  },
+  "mobile-assets/yanita/walk.png": {
+    "hash": "7ce60bbc1283b8433c5df35ad5c17692668a953dcb6e9fd7ded815b780f7eba1",
+    "quality": 75
+  },
+  "mobile-assets/yanita/walk_back.png": {
+    "hash": "3a5a5f56c6d9b9f50409d4cbae3e9b9aa8dec3c0ed599ef813b75b3bbf90f97a",
+    "quality": 75
+  }
+}
