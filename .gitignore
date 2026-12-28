@@ -3,3 +3,6 @@ node_modules/
 netlify-public/
 dist/
 source-art/
+cloudflare/engine.mjs
+cloudflare/public/
+.wrangler/

@@ -1,5 +1,5 @@
 // Authenticated WebSocket stream; combat remains authoritative on the shared engine.
-import {action} from './online-server.mjs';
+import {action} from './online-rooms.mjs';
 export function attachSocket(socket,{auto=true,now=Date.now}={}){
  let session=null,previous=null,generation=-1,lastIn=now(),lastSend=0,count=0,windowStart=now(),closed=false;
  const send=value=>{if(socket.readyState!==1)return false;if(socket.bufferedAmount>262144){if(socket.bufferedAmount>1048576)socket.close(1013,'Slow connection');return false;}try{socket.send(JSON.stringify(value));return true;}catch{return false;}};
