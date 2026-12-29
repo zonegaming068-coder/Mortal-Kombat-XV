@@ -1,3 +1,10 @@
+CURRENT SETUP
+
+The game is hosted on Cloudflare at https://mortal.vergov.workers.dev
+See CLOUDFLARE-START.txt (English) or CLOUDFLARE-START-BG.txt (Bulgarian) for how it works and how to deploy.
+To run it locally: npm install, then npm start, then open http://localhost:8000.
+The Phaser mode and Vite were removed. Notes below that mention Phaser describe older releases.
+
 RODA-KOMBAT 10.4.2 — MOBILE EDITION
 See MOBILE-START-BG.txt for mobile startup, installation, controls and test limitations.
 
@@ -23,18 +30,18 @@ missing or is not a valid WebP.
 
 RODA-KOMBAT 10.4.1 — OPENING CINEMATIC
 
-On each fresh page load: Dear 10v class... appears first, Mr. Vergov presents... appears beneath it after 2 seconds, then the Mortal Kombat intro video begins after another 2 seconds. The cinematic automatically opens the existing selection menu. Enter, Space, Escape or SKIP INTRO skip the cinematic. Both index.html and phaser.html include the same intro. No changes to game.js, phaser-mode.js, assets or the original menu.
+On each fresh page load: Dear 10v class... appears first, Mr. Vergov presents... appears beneath it after 2 seconds, then the Mortal Kombat intro video begins after another 2 seconds. The cinematic automatically opens the existing selection menu. Enter, Space, Escape or SKIP INTRO skip the cinematic. No changes to game.js, phaser-mode.js, assets or the original menu.
 
 RODA-KOMBAT 10.4 — FATAL BLOW BETA
 
-Extract the whole archive and open index.html (offline Canvas). Optional native Phaser: npm install && npm run dev, then open /phaser.html.
+Extract the whole archive and open index.html (offline Canvas).
 B — Fatal Blow: available at 30% HP or less, grounded, no energy cost. Block, miss or interruption: 10 seconds of active fight cooldown after startup/recovery. Successful hit spends the once-per-match use, retained between rounds. 320 maximum damage in three beats, timer and normal fight paused, camera zoom and cinematic bars, distinct character effects. CPU can use it. Training H toggles low HP and resets practice Fatal Blow, N toggles dummy guard. G and T no longer activate skills. Old Awakening/Last Breath assets preserved on disk but not loaded or used; removed buffs and healing. Existing Ultimate, normal Fatality, and Combat Evolution moves preserved. No Krushing Blow, Stage Fatality, Brutality or Friendship. Six mystery roster cards unchanged.
 Cinematic choreography: Royal Flush (Ivan), Heartbreaker (Blagovesta), Final Exam (Toma). These use existing fighter clips, existing VFX and procedural choreography; no newly generated fighter art, no unique new transformation sheet. Seven requested Toma replacement animations and nine dedicated Fatal Blow sheets remain pending. No MacBook M1 or native Phaser performance certification.
 Run npm test for mock DOM/Canvas tests. See TEST-10.4.txt for results. Historical notes below refer to earlier releases only; use the current move list in game.
 
 RODA-KOMBAT 10.3 — COMBAT EVOLUTION
 
-Extract the whole ZIP and open index.html (offline Canvas). Optional Phaser: npm install && npm run dev, then open /phaser.html.
+Extract the whole ZIP and open index.html (offline Canvas).
 Old controls remain unchanged. New controls: S+J low, S+K uppercut (launches both fighters for follow-up), S+L sweep (knockdown), J/K/L in the air (air strike), Shift+S low guard, V enhanced projectile (40 energy), X combo breaker (50 energy, in hit stun from 2+ hits or a launch), C throw escape (220ms before impact), J late in rise for wake-up strike. Flawless Block: fresh guard within 105ms of impact (zero chip).
 After a successful strike, press a different attack after 60% of the first move to cancel recovery (max 3 cancels per chain). Consecutive hits during stun or juggle scale by 12 percentage points per hit, floor 40%. Counter damage bonus 20% for striking an opponent during startup. Combo HUD shows hits and total damage. Sweep makes victim temporarily immune while falling/rising; wake-up can interrupt late rise.
 New moves temporarily reuse light/heavy/kick/special sheets; art, roster and arenas unchanged. No new AI, cinematic moves or progression in this release. Existing 7 pending Toma animations are unchanged.
@@ -50,7 +57,6 @@ All combat, Fall/Rise and final Death behavior preserved from 8.0.
 RODA-KOMBAT 7.0 — CRIMSON ECLIPSE / REMASTERED MOTION
 
 Extract the entire ZIP and open index.html. Canvas edition works offline without npm.
-Optional Phaser 3 edition: npm install && npm run dev; open /phaser.html.
 Controls: A/D walk, W jump, S crouch, J/K/L light/heavy/kick, Shift block, Q special, E dash, R ultimate, F grab/execution, G awakening, T last breath, Esc pause, Enter rematch.
 
 Changes from 5.0:
@@ -143,7 +149,7 @@ Four new generated Hit and Death sheets. Three source poses rejected for edge co
 - Ivan's card projectile transforms Blagovesta into a spiral of flame and cards; skeletal fragments land on the floor.
 - Two new 60-frame victim transformation sheets and two 32-frame signature projectile sheets. Original normal death, first-round fall/rise, arenas and character selection remain in the assets/project. New execution sequences use original fighter poses and composited artwork.
 - Ivan victory now uses a fan of cards, throw, orbit and new flame/roulette layers. The original character design is retained.
-- Cinematic holds, pause/resume and persistent remains are covered by the updated smoke tests. Standard Canvas entry point: index.html; optional native Phaser entry point: phaser.html via Vite.
+- Cinematic holds, pause/resume and persistent remains are covered by the updated smoke tests. Standard Canvas entry point: index.html.
 
 8.9: CINEMATIC FINISH MOTION
 - During FINISH HIM/HER, winner approaches if there is room, and the victim staggers using original fall poses.
