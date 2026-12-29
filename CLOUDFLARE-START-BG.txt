@@ -14,6 +14,14 @@
 
 КАК СЕ КАЧВА НОВА ВЕРСИЯ
 
+Автоматично:
+- Всеки push към клона current-upload в GitHub качва играта.
+- Прави го GitHub Actions. Стъпките са в .github/workflows/deploy.yml.
+- Нужни са две тайни (secrets) в GitHub хранилището: CLOUDFLARE_API_TOKEN и CLOUDFLARE_ACCOUNT_ID.
+- Добави ги в GitHub от Settings > Secrets and variables > Actions.
+- Разделът Actions в GitHub показва дали качването е успяло.
+
+Ръчно:
 1. Инсталирай Node.js 24.
 2. Изпълни: npm install
 3. Влез в акаунта веднъж: npx cf auth login

@@ -1,0 +1,30 @@
+name: Deploy
+
+on:
+  push:
+    branches: [current-upload]
+  workflow_dispatch:
+
+concurrency: deploy
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    env:
+      CF_SEND_TELEMETRY: "false"
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      # cf refuses to start unless the assets directory already exists.
+      - run: npm run build:cloudflare
+      - run: npx cf build
+      # Only this step sees the credentials, so package install scripts and
+      # the build cannot read them.
+      - run: npx cf deploy --prebuilt
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

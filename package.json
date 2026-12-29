@@ -16,8 +16,9 @@
     "test:evelina": "node tests/evelina-10725.mjs",
     "test:ivana": "node tests/ivana-10726.mjs",
     "test:yanita": "node tests/yanita-10728.mjs",
-    "deploy": "cf deploy",
-    "dev": "cf dev"
+    "build:cloudflare": "node tools/build-cloudflare.mjs",
+    "deploy": "npm run build:cloudflare && cf deploy",
+    "dev": "npm run build:cloudflare && cf dev"
   },
   "dependencies": {
     "ws": "^8.18.3"

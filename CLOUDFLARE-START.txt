@@ -14,6 +14,14 @@ HOW IT WORKS
 
 HOW TO DEPLOY
 
+Automatic:
+- Every push to the current-upload branch on GitHub deploys the game.
+- GitHub Actions does it. The steps are in .github/workflows/deploy.yml.
+- It needs two secrets in the GitHub repository: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+- Add them on GitHub under Settings > Secrets and variables > Actions.
+- The Actions tab on GitHub shows if a deploy worked.
+
+By hand:
 1. Install Node.js 24.
 2. Run: npm install
 3. Sign in once: npx cf auth login
