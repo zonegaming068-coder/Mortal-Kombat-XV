@@ -15,7 +15,7 @@
 КАК СЕ КАЧВА НОВА ВЕРСИЯ
 
 Автоматично:
-- Всеки push към клона current-upload в GitHub качва играта.
+- Всеки push към клона main в GitHub качва играта.
 - Прави го GitHub Actions. Стъпките са в .github/workflows/deploy.yml.
 - Нужни са две тайни (secrets) в GitHub хранилището: CLOUDFLARE_API_TOKEN и CLOUDFLARE_ACCOUNT_ID.
 - Добави ги в GitHub от Settings > Secrets and variables > Actions.

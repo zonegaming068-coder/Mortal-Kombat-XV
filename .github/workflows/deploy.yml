@@ -2,7 +2,7 @@ name: Deploy
 
 on:
   push:
-    branches: [current-upload]
+    branches: [main]
   workflow_dispatch:
 
 concurrency: deploy

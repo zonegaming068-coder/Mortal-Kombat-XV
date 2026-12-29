@@ -15,7 +15,7 @@ HOW IT WORKS
 HOW TO DEPLOY
 
 Automatic:
-- Every push to the current-upload branch on GitHub deploys the game.
+- Every push to the main branch on GitHub deploys the game.
 - GitHub Actions does it. The steps are in .github/workflows/deploy.yml.
 - It needs two secrets in the GitHub repository: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
 - Add them on GitHub under Settings > Secrets and variables > Actions.
