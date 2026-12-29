@@ -3886,5 +3886,93 @@
   "mobile-assets/yanita/walk_back.png": {
     "hash": "3a5a5f56c6d9b9f50409d4cbae3e9b9aa8dec3c0ed599ef813b75b3bbf90f97a",
     "quality": 75
+  },
+  "assets/dariya/block.png": {
+    "hash": "908214339535a1cc85ed0fb5d0137fce85cdefc644f531be4d4af5b683f55b41",
+    "quality": 75
+  },
+  "assets/dariya/crouch.png": {
+    "hash": "4a887e59cfd3822f4edd5f4303f2fa4d4f44df1a7807599de5047df6e9a55598",
+    "quality": 75
+  },
+  "assets/dariya/dash.png": {
+    "hash": "d41e680570c5d0b717ec462ace6b8a816c34ddefa52be94a9419251399a31d92",
+    "quality": 75
+  },
+  "assets/dariya/death.png": {
+    "hash": "1414e52e6a8f8d9476ca9701016c5bb963884aff588db9d7b25faefdd4d877c6",
+    "quality": 75
+  },
+  "assets/dariya/fall.png": {
+    "hash": "c6fab9d7d5690fb7be99b640bb75a87d40af7e0ddbf229ee6c36db6613522fa2",
+    "quality": 75
+  },
+  "assets/dariya/fatal_blow.png": {
+    "hash": "dacd101015c9d11fcac91223d6648061b1bd9796cfa42083ae0c6d72d7dc8c83",
+    "quality": 75
+  },
+  "assets/dariya/heavy_attack.png": {
+    "hash": "a5ee54a089e2cbee55124872b2854edc301b94d25727fd1ab993ffa9bf611460",
+    "quality": 75
+  },
+  "assets/dariya/hit.png": {
+    "hash": "000e5c501d0cefa396b4dd5c894a167faa37724957dce45dd217358fc5a9941b",
+    "quality": 75
+  },
+  "assets/dariya/idle.png": {
+    "hash": "e92e31c4c2bcb2df271bff26a1b1acba874db70f73a5df9dd64fa1c549bdeaf9",
+    "quality": 75
+  },
+  "assets/dariya/jump.png": {
+    "hash": "0b9b78b8e0c5c560e0a652186e35c9a819428ffc864c581780ff7f61b7e4d1db",
+    "quality": 75
+  },
+  "assets/dariya/jump_attack.png": {
+    "hash": "4967626c41db246f293c3a8ab5f7151e128f5bab10442dfdd5daea218ce5341e",
+    "quality": 75
+  },
+  "assets/dariya/kick.png": {
+    "hash": "fd92f4e3c2aa38191bd36173cf1634cd56746ef97fcea91f41ee9a5e669e45bb",
+    "quality": 75
+  },
+  "assets/dariya/light_attack.png": {
+    "hash": "eeec112cf280084eda6a4b253f40e4145f6605f2e9ff212e2bd6cad82432fbc6",
+    "quality": 75
+  },
+  "assets/dariya/low_attack.png": {
+    "hash": "4f8409f4486fc1443ed48dea6713470d64dacc4103dcb5bc5af5c824e51d22c1",
+    "quality": 75
+  },
+  "assets/dariya/projectile.png": {
+    "hash": "381e79d0983ee19c5c2ae084698f0d23b10ba7176313b4a58248481580dd13e8",
+    "quality": 75
+  },
+  "assets/dariya/retreat.png": {
+    "hash": "09d844d29124aa9c666a4f7bbf5f10b22ae90e0cba52e0dc04290ce0446da9d9",
+    "quality": 75
+  },
+  "assets/dariya/rise.png": {
+    "hash": "3d3c5c7c8df46f2c18c57c87e55507fc0a4e3a2255847dbecd85ee01b1591af3",
+    "quality": 75
+  },
+  "assets/dariya/selection.png": {
+    "hash": "2e33926dfddf4da708ca00df0ec54b8cc9c0fb5a2f5a6077ff9de82cb9fdc9e5",
+    "quality": 75
+  },
+  "assets/dariya/throw.png": {
+    "hash": "ebb22f205ff215f041ef47e2788ba44c7734522ba26faf7bf38a17b8f6f9fb85",
+    "quality": 75
+  },
+  "assets/dariya/uppercut.png": {
+    "hash": "63001cb888320cb88d08dd612c1c3738d533a3d2235f6fe20b883fdddc11de9d",
+    "quality": 75
+  },
+  "assets/dariya/victory.png": {
+    "hash": "99ef38364c2c99cedf12e62d09c20eaf9a4ead45833b835b9dd6a331dac97cc1",
+    "quality": 75
+  },
+  "assets/dariya/walk.png": {
+    "hash": "a8a253112c14322701abb0100718884863f2400eb5fcdf35a0fc32e6d1fc88ab",
+    "quality": 75
   }
 }
