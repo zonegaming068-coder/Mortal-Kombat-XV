@@ -6,3 +6,9 @@ source-art/
 cloudflare/engine.mjs
 cloudflare/public/
 .wrangler/
+
+.dev.vars*
+!.dev.vars.example
+.env*
+!.env.example
+.cloudflare/
