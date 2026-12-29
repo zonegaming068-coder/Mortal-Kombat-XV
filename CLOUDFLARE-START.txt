@@ -1,0 +1,48 @@
+CLOUDFLARE HOSTING
+
+The game is live at https://mortal.vergov.workers.dev
+It runs on the Cloudflare free plan.
+
+HOW IT WORKS
+
+- One Cloudflare Worker serves everything: the game files and the multiplayer rooms.
+- The rooms live in memory, in one Durable Object. It runs the same room code as the local Node server.
+- Players talk to the rooms over a WebSocket. The status bar shows LIVE when the WebSocket works.
+- A deploy restarts the rooms. Matches in progress are lost.
+- The files in cloudflare/public and cloudflare/engine.mjs are generated on every build. Do not edit them.
+- The server engine is built from online-source.mjs. When game.js changes, regenerate online-source.mjs as before.
+
+HOW TO DEPLOY
+
+Automatic:
+- Every push to the main branch on GitHub deploys the game.
+- GitHub Actions does it. The steps are in .github/workflows/deploy.yml.
+- It needs two secrets in the GitHub repository: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID.
+- Add them on GitHub under Settings > Secrets and variables > Actions.
+- The Actions tab on GitHub shows if a deploy worked.
+
+By hand:
+1. Install Node.js 24.
+2. Run: npm install
+3. Sign in once: npx cf auth login
+4. Run: npm run deploy
+5. Wait one minute, then reload the game.
+
+HOW TO RUN IT LOCALLY
+
+- npm run dev starts the Cloudflare version at http://localhost:8787. It works on this computer only.
+- npm start starts the Node server at http://localhost:8000. Use this one to test from a phone on the same Wi-Fi.
+
+SETTINGS
+
+- cloudflare.config.ts holds the Worker name. The name is the first part of the address.
+- wrangler.config.ts holds the build command and the folder to publish.
+
+FREE PLAN LIMITS
+
+- The limits are per day. They reset at 00:00 UTC.
+- The room server can take 100,000 requests a day. Twenty WebSocket messages count as one request.
+- A class of 30 playing a few matches each stays far below the limit.
+- If the limit is reached, multiplayer stops until the reset. Single player keeps working.
+- If the status bar shows HTTP instead of LIVE, the WebSocket is blocked. That player uses the limit much faster.
+- Usage is shown in the Cloudflare dashboard, under Workers & Pages.

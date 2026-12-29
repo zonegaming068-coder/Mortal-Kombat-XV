@@ -3,7 +3,7 @@ RODA-KOMBAT 10.4.2 — MOBILE EDITION
 Бърз тест на iPhone / Android в една и съща Wi-Fi мрежа:
 1. Разархивирай ZIP на Mac.
 2. Отвори Terminal в разархивираната папка (с index.html).
-3. Изпълни: python3 -m http.server 8000 --bind 0.0.0.0
+3. Изпълни: npm install, после npm start
 4. В друг Terminal: ipconfig getifaddr en0
    Ако няма адрес, виж Wi-Fi IP в System Settings > Network > Wi-Fi > Details.
 5. На телефона отвори Safari / Chrome: http://АДРЕСЪТ-НА-MAC:8000/index.html
@@ -13,16 +13,16 @@ RODA-KOMBAT 10.4.2 — MOBILE EDITION
    Не отваряй порта към публичния интернет.
 
 Инсталиране за игра без включен Mac:
-Качи съдържанието на MOBILE-WEB пакета на статичен HTTPS хостинг (index.html в root).
-Отвори HTTPS адреса на телефона. Изчакай зареждането, натисни SAVE OFFLINE и изчакай
+Играта е качена на https://mortal.vergov.workers.dev (виж CLOUDFLARE-START-BG.txt).
+Отвори този адрес на телефона. Изчакай зареждането, натисни SAVE OFFLINE и изчакай
 Offline ready. На iPhone: Safari > Share > Add to Home Screen. На Android: Chrome >
 Install app / Add to Home screen. Пусни от иконата. Offline кешът може да бъде изчистен
 от операционната система при липса на място. Това не е IPA или APK.
 
 Обикновеният HTTP адрес в локалната мрежа не е secure context за service worker:
 офлайн инсталацията не работи там. Възпроизвеждането на играта по мрежата е възможно.
-Пълният ZIP поддържа старото PC управление. Мобилният WEB ZIP използва само намалените
-графични ресурси; не съдържа оригиналната HD графика или Phaser режима.
+На телефон играта зарежда намалените графични ресурси. На компютър зарежда HD графиката
+и поддържа старото PC управление.
 
 Управление: стрелки + BLOCK, LIGHT, HEAVY, KICK, SPECIAL, DASH, ULT, GRAB, BOOST,
 BREAK, ESCAPE, FATAL, PAUSE. Задръж надолу и натисни HEAVY за uppercut; надолу+LIGHT

@@ -54,9 +54,9 @@
 #online-panel .online-fighter[aria-pressed="true"]{border:2px solid #f1bf79;box-shadow:0 0 16px #dc8b4644}
 #online-panel .online-fighter[aria-pressed="true"] img{opacity:1}
 #online-panel .online-fighter[aria-pressed="true"]:after{content:"✓";position:absolute;top:3px;right:3px;background:#e6b878;color:#1e0e12;padding:2px 5px;font-size:11px}
-#online-panel .online-arena-preview{height:clamp(86px,13vw,128px);display:flex;align-items:flex-end;padding:7px;background:linear-gradient(0deg,#080509c9,transparent 85%),url('assets/arenas/casino.png') center/cover;border:1px solid #83584a}
-#online-panel .online-arena-preview[data-arena="1"]{background-image:linear-gradient(0deg,#080509c9,transparent 85%),url('assets/arenas/cathedral.png')}
-#online-panel .online-arena-preview[data-arena="2"]{background-image:linear-gradient(0deg,#080509c9,transparent 85%),url('assets/arenas/terrace.png')}
+#online-panel .online-arena-preview{height:clamp(86px,13vw,128px);display:flex;align-items:flex-end;padding:7px;background:linear-gradient(0deg,#080509c9,transparent 85%),url('assets/arenas/casino.webp') center/cover;border:1px solid #83584a}
+#online-panel .online-arena-preview[data-arena="1"]{background-image:linear-gradient(0deg,#080509c9,transparent 85%),url('assets/arenas/cathedral.webp')}
+#online-panel .online-arena-preview[data-arena="2"]{background-image:linear-gradient(0deg,#080509c9,transparent 85%),url('assets/arenas/terrace.webp')}
 #online-panel #online-arena{width:100%;background:#110b12e8;color:#f9e2bf;border:1px solid #b18259;font-size:14px;padding:8px;min-height:36px}
 #online-panel #online-arena-note{font-size:11px;margin:5px 0 0}
 #online-panel #online-ready{display:block;width:100%;margin:12px 0 0;min-height:48px;font-size:16px;letter-spacing:.16em}
