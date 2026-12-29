@@ -1,24 +1,13 @@
-import { build } from 'vite';
-import { cpSync, existsSync } from 'node:fs';
+import { cpSync, existsSync, mkdirSync, rmSync } from 'node:fs';
 import { resolve } from 'node:path';
 
 console.log('Building Mortal Kombat XV...');
 
-await build({
-  base: '/',
-  build: {
-    outDir: 'netlify-public',
-    emptyOutDir: true,
-    rollupOptions: {
-      input: {
-        main: resolve('index.html'),
-        phaser: resolve('phaser.html')
-      }
-    }
-  }
-});
+rmSync('netlify-public', { recursive: true, force: true });
+mkdirSync('netlify-public');
 
 const files = [
+  'index.html',
   'assets',
   'mobile-assets',
   'animation-manifest.js',
