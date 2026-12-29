@@ -9,8 +9,6 @@
     "test": "node tests/current-roster.mjs",
     "start": "node online-server.mjs",
     "test:online": "node tests/online-test.mjs",
-    "build:netlify": "node tools/netlify-build.mjs",
-    "test:netlify": "node tests/netlify-test.mjs",
     "test:transport": "node tests/transport-test.mjs",
     "test:legacy": "node tests/smoke-test.cjs && node tests/toma-extra.cjs && node tests/combat-evolution.cjs && node tests/fatal-blow.cjs",
     "test:georgi": "node tests/georgi-10721.mjs",
@@ -22,8 +20,6 @@
     "dev": "cf dev"
   },
   "dependencies": {
-    "@netlify/server": "*",
-    "phaser": "3.90.0",
     "ws": "^8.18.3"
   },
   "devDependencies": {
